@@ -1,3 +1,3 @@
-* __Beyza YÜKSEL - Computer Engineering
-* __Eda Gül SÜMER - Computer Engineering
-* __Burcu Biter - Industry/Computer Engineering
+* Beyza YÜKSEL - Computer Engineering 
+* Eda Gül SÜMER - Computer Engineering
+* Burcu BİTER - Industry/Computer Engineering
