@@ -1,1 +1,1 @@
-![Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/_new/file:///C:/Users/BEYZA/Desktop/workplan_.jpeg)
+![Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/_new/C:/Users/BEYZA/Desktop/workplan_.jpeg)
