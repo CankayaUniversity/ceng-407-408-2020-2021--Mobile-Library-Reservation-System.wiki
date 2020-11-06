@@ -3,6 +3,7 @@
 # Literature Review: Mobile Library Reservation System
 
 Beyza YÜKSEL, Burcu BİTER, Eda Gül SÜMER
+
 Department of Computer Engineering, Cankaya University
 
 ## Abstract
@@ -11,12 +12,16 @@ In today's world, mobile applications are one of the most used technologies with
 
 With this literature review, we aim to learn how to design an innovative system, to identify the difficulties we may encounter along the way, to define the different aspects from other applications in order to develop the most useful mobile application, and to present a summary of previous studies.
 
+Keywords: Online Library Reservation, Online Library Booking, QR Code, Mobile Application
+
 
 ## Özet
 
 Günümüz dünyasında akıllı telefonların yaygınlaşmasıyla birlikte mobil uygulamalar en çok kullanılan teknolojilerden biridir. Alışveriş, eğitim, oyun, eğlence, finans, iletişim ve sağlık gibi birçok alanda mobil uygulamalar hayatımıza eşlik ediyor. Günlük akışta insanlar için zaman çok önemlidir. Mobil uygulamalar, internet ve akıllı telefonlar gibi hemen hemen herkesin kolaylıkla ulaşabileceği imkanlarla operasyonlarımızı hızlandırmaktadır. Halk kütüphaneleri ve üniversite kütüphanelerinin önünde kuyruklar görmüş olabilirsiniz, özellikle sınav zamanlarında çalışmak için bir yer arayan öğrenciler. Oysa bir mobil uygulama olsaydı ve gelmeden önce kendilerine yer olup olmadığını görseler güzel olurdu. Bu proje, kullanıcıların önceden rezervasyon yaptırarak kütüphane kuyruğunda beklemelerini engellemeyi ve çalışmak istedikleri masayı seçmelerini sağlamayı amaçlamaktadır. Ayrıca mobil uygulamada her rezervasyon için özel olarak QR kodu oluşturulur. Bu sayede kullanıcıların kütüphane kartı kullanmasına gerek kalmayacaktır. Kullanıcıların rezervasyon saatine uygunluğu, kütüphane giriş ve çıkışlarında QR kod okuyucuya okudukları QR kodlar ile kontrol edilecektir. 
 
 Bu literatür taraması ile yenilikçi bir sistemin nasıl tasarlanacağını öğrenmeyi, yol boyunca karşılaşabileceğimiz zorlukları tespit etmeyi, en kullanışlı mobil uygulamayı geliştirmek için diğer uygulamalardan farklı yönleri tanımlamayı ve önceki çalışmaların özet sunmayı hedefliyoruz. 
+
+Anahtar Kelimeler: Çevrimiçi Kütüphane Rezervasyonu, QR Kodu, Mobil Uygulama
 
 
 ## Introduction
