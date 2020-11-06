@@ -79,25 +79,25 @@ We have researched projects that have the characteristics of our project, which 
 
 ### a) Hong Kong University of Science and Techology Library in China 
 
-With the mobile application made for the library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[5]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[6]** 
+With the mobile application made for the library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[8]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[9]** 
 
 Similar aspects of the HKST library to our application are that you can make reservations from the library with the mobile application. The difference from our project is that qr codes are not personal. Since codes are specific to study rooms, they are not updated for every reservation. Moreover, in the HKST library application, there is no confidentiality of personal information, since when users scan the codes in their study rooms, they can see the information of other bookers. As a solution to this, we plan to increase the security by ensuring the confidentiality of personal information thanks to the QR codes to be generated in our project.
 
 ### b) ODEON E-ticket - ODEON Cinemas in United Kingdom
  
-ODEON is an application that offers e-tickets to major cinemas for online reservations. These e-tickets are currently available at ODEON Luxe Leicester Square and ODEON Metrocentre. The e-ticket booking confirmation page and confirmation email contain a 2D barcode (QR code), so you don't need to buy your tickets at the movie booth or ATM. E-tickets are easier and faster, so all the user has to do is print the booking confirmation or email and bring it to the cinema. Alternatively, the user can view their ticket via their phone's email or Apple wallet. By showing this to the staff at the guest service point, you can scan it and the user is accepted on the screen. The user can optionally buy tickets from the movie booth or ATM. **[7]**
+ODEON is an application that offers e-tickets to major cinemas for online reservations. These e-tickets are currently available at ODEON Luxe Leicester Square and ODEON Metrocentre. The e-ticket booking confirmation page and confirmation email contain a 2D barcode (QR code), so you don't need to buy your tickets at the movie booth or ATM. E-tickets are easier and faster, so all the user has to do is print the booking confirmation or email and bring it to the cinema. Alternatively, the user can view their ticket via their phone's email or Apple wallet. By showing this to the staff at the guest service point, you can scan it and the user is accepted on the screen. The user can optionally buy tickets from the movie booth or ATM. **[10]**
 
 Making reservations with qr code in the Odeon e-ticket mobile application and verifying this code by scanning on the phone is very similar to our project. The difference of this project from our project is that it was made for cinemas.
 
 ### c) Hospital Reservation System in Turkey 
 
-It is a mobile application of "Central Physician Appointment System" offered by the Ministry of Health in Turkey. There are two different mobile apps available for IOS **[8]** and Android. **[9]** The name of the Android application is "MHRS Mobile" and the name of the IOS application is "CDAS Mobile". Both the application itself and making an appointment are free. All state hospitals in Turkey, the Ministry of Health, Oral and Dental Health Centers and Hospitals for citizens, provided they make an appointment with the doctor they want, and select the appropriate date. You can find out the date and time of the appointment and whether your doctor is working at the hospital that day, and you can cancel your appointments that you cannot go to. 
+It is a mobile application of "Central Physician Appointment System" offered by the Ministry of Health in Turkey. There are two different mobile apps available for IOS **[11]** and Android. **[12]** The name of the Android application is "MHRS Mobile" and the name of the IOS application is "CDAS Mobile". Both the application itself and making an appointment are free. All state hospitals in Turkey, the Ministry of Health, Oral and Dental Health Centers and Hospitals for citizens, provided they make an appointment with the doctor they want, and select the appropriate date. You can find out the date and time of the appointment and whether your doctor is working at the hospital that day, and you can cancel your appointments that you cannot go to. 
 
 The fact that the hospital mobile application has a personalized reservation feature is similar to our project. Its distinctions are that there is no QR code in the reservation and it is a special project for hospitals.
  
 ### d) QR Code Train Ticket Booking in India
  
-UTS **[10]** is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[11]**
+UTS is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. **[13]** Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[14]**
 
 The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of QR codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
 
@@ -120,35 +120,37 @@ There are reservation systems for many different sectors in our country and in t
 [4]  Advantages of Firebase
      https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
 
-[5]  Hong Kong University Science and Technology Library Blog
+[5]  Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, 
+     Engineering & Technology, Vol. 1 Issue 9, November 2014
+
+[6]  Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria, Vol.5, 
+     No.12, 2014
+
+[7]  Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and 
+     Applications, Vol. 5, No. 3, 2014
+
+[8]  Hong Kong University Science and Technology Library Blog
      https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
 
-[6]  QR Codes for Study Room Booking System used by Hong Kong University Science and Technology Library
+[9]  QR Codes for Study Room Booking System used by Hong Kong University Science and Technology Library
      https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
 
-[7]  ODEON E-Tickets
+[10]  ODEON E-Tickets
      https://www.odeon.co.uk/e-ticket/
 
-[8]  CDAS Mobile Application for IOS
+[11]  CDAS Mobile Application for IOS
      https://apps.apple.com/tr/app/mhrs-mobil/id589804718 
                       
-[9]  MHRS Mobil Application for Android
+[12]  MHRS Mobil Application for Android
      https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs 
   
-[10] UTS - Centre for Railway Information Systems
+[13] UTS - Centre for Railway Information Systems
      https://apps.apple.com/in/app/uts/id1357055366   
 
-[11] QR Code for Train Ticket Booking
+[14] QR Code for Train Ticket Booking
 https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
 
-[12] Alkhaldi, Daniyah; Alkhaldi Dhai; Aldossary Hajer; Alsmadi Mutasem k.; Al-Marashdeh Ibrahim; Badawi Usama A.; Alshabanah Muneerah; Alrajhi Daniah, Developing and Implementing Web-based Online University Facilities Reservation System, International Journal of Applied Engineering Research ISSN 0973-4562 Volume 13, Number 9 (2018) pp. 6700-6708
 
-[13] Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and Applications, Vol. 5, No. 3, 2014
-
-[14] Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, Engineering & Technology, Vol. 1 Issue 9, November 2014
-
-[15] Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria, Vol.5, No.12, 2014
- 
 
 
 
