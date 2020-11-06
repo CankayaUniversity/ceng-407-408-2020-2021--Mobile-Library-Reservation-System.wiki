@@ -1,5 +1,9 @@
 ![Literature](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/LiteratureContents.PNG)
 
+# Literature Review: Mobile Library Reservation System
+
+Beyza YÜKSEL, Burcu BİTER, Eda Gül SÜMER
+Department of Computer Engineering, Cankaya University
 
 ## Abstract
 
@@ -89,37 +93,46 @@ There are reservation systems for many different sectors in our country and in t
 
 ## 4) References 
 
-[1]  https://en.wikipedia.org/wiki/QR_code 
+[1]  QR Code
+     https://en.wikipedia.org/wiki/QR_code 
 
-[2]  https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
+[2]  What Is React Native?
+     https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
 
-[3]  https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
+[3]  Visual Studio Code
+     https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
 
-[4]  https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
+[4]  Advantages of Firebase
+     https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
 
-[5]  https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
+[5]  Hong Kong University Science and Technology Library Blog
+     https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
 
-[6]  https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
+[6]  QR Codes for Room Booking
+     https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
 
-[7]  https://www.odeon.co.uk/e-ticket/
+[7]  ODEON E-Tickets
+     https://www.odeon.co.uk/e-ticket/
 
-[8]  https://apps.apple.com/tr/app/mhrs-mobil/id589804718 
+[8]  CDAS Mobile Application for IOS
+     https://apps.apple.com/tr/app/mhrs-mobil/id589804718 
                       
-[9]  https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs 
+[9]  MHRS Mobil Application for Android
+     https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs 
   
-[10] https://apps.apple.com/in/app/uts/id1357055366   
+[10] UTS - Centre for Railway Information Systems
+     https://apps.apple.com/in/app/uts/id1357055366   
 
-[11] https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
+[11] QR Code for Train Ticket Booking
+https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
 
-[12] Alkhaldi, Daniyah; Alkhaldi Dhai; Aldossary Hajer; Alsmadi Mutasem k.; Al-Marashdeh Ibrahim; Badawi Usama A.; Alshabanah Muneerah; Alrajhi Daniah, Developing and Implementing Web-based Online University Facilities
-Reservation System, International Journal of Applied Engineering Research ISSN 0973-4562 Volume 13, Number 9 (2018) pp. 6700-6708
+[12] Alkhaldi, Daniyah; Alkhaldi Dhai; Aldossary Hajer; Alsmadi Mutasem k.; Al-Marashdeh Ibrahim; Badawi Usama A.; Alshabanah Muneerah; Alrajhi Daniah, Developing and Implementing Web-based Online University Facilities Reservation System, International Journal of Applied Engineering Research ISSN 0973-4562 Volume 13, Number 9 (2018) pp. 6700-6708
 
 [13] Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and Applications, Vol. 5, No. 3, 2014
 
 [14] Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, Engineering & Technology, Vol. 1 Issue 9, November 2014
 
-[15] Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a
-Transportation Service in Nigeria, Vol.5, No.12, 2014
+[15] Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria, Vol.5, No.12, 2014
  
 
 
