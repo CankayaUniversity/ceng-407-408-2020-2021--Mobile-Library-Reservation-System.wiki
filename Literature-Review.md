@@ -7,17 +7,11 @@ In today's world, mobile applications are one of the most used technologies with
 
 With this literature review, we aim to learn how to design an innovative system, to identify the difficulties we may encounter along the way, to define the different aspects from other applications in order to develop the most useful mobile application, and to present a summary of previous studies.
 
-Keywords: Online Library Reservation, Online Library Booking, QR Code, Mobile Application
-
 ## ÖZET
 
 Günümüz dünyasında akıllı telefonların yaygınlaşmasıyla birlikte mobil uygulamalar en çok kullanılan teknolojilerden biridir. Alışveriş, eğitim, oyun, eğlence, finans, iletişim ve sağlık gibi birçok alanda mobil uygulamalar hayatımıza eşlik ediyor. Günlük akışta insanlar için zaman çok önemlidir. Mobil uygulamalar, internet ve akıllı telefonlar gibi hemen hemen herkesin kolaylıkla ulaşabileceği imkanlarla operasyonlarımızı hızlandırmaktadır. Halk kütüphaneleri ve üniversite kütüphanelerinin önünde kuyruklar görmüş olabilirsiniz, özellikle sınav zamanlarında çalışmak için bir yer arayan öğrenciler. Oysa bir mobil uygulama olsaydı ve gelmeden önce kendilerine yer olup olmadığını görseler güzel olurdu. Bu proje, kullanıcıların önceden rezervasyon yaptırarak kütüphane kuyruğunda beklemelerini engellemeyi ve çalışmak istedikleri masayı seçmelerini sağlamayı amaçlamaktadır. Ayrıca mobil uygulamada her rezervasyon için özel olarak QR kodu oluşturulur. Bu sayede kullanıcıların kütüphane kartı kullanmasına gerek kalmayacaktır. Kullanıcıların rezervasyon saatine uygunluğu, kütüphane giriş ve çıkışlarında QR kod okuyucuya okudukları QR kodlar ile kontrol edilecektir. 
 
 Bu literatür taraması ile yenilikçi bir sistemin nasıl tasarlanacağını öğrenmeyi, yol boyunca karşılaşabileceğimiz zorlukları tespit etmeyi, en kullanışlı mobil uygulamayı geliştirmek için diğer uygulamalardan farklı yönleri tanımlamayı ve önceki çalışmaların özet sunmayı hedefliyoruz. 
-
-Anahtar Kelimeler: Çevrimiçi Kütüphane Rezervasyonu, QR Kodu, Mobil Uygulama
-
-
 
 ## Introduction
 
@@ -112,6 +106,16 @@ There are reservation systems for many different sectors in our country and in t
 [10] https://apps.apple.com/in/app/uts/id1357055366   
 
 [11] https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
+
+[12] Alkhaldi, Daniyah; Alkhaldi Dhai; Aldossary Hajer; Alsmadi Mutasem k.; Al-Marashdeh Ibrahim; Badawi Usama A.; Alshabanah Muneerah; Alrajhi Daniah, Developing and Implementing Web-based Online University Facilities
+Reservation System, International Journal of Applied Engineering Research ISSN 0973-4562 Volume 13, Number 9 (2018) pp. 6700-6708
+
+[13] Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and Applications, Vol. 5, No. 3, 2014
+
+[14] Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, Engineering & Technology, Vol. 1 Issue 9, November 2014
+
+[15] Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a
+Transportation Service in Nigeria, Vol.5, No.12, 2014
  
 
 
