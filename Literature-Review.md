@@ -64,7 +64,7 @@ The fact that the hospital mobile application has a personalized reservation fea
 ### d) QR Code Train Ticket Booking in India
  
 UTS **[10]** is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[11]**
-The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of qr codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
+The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of QR codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
 
 ## 5) Conclusion 
 
