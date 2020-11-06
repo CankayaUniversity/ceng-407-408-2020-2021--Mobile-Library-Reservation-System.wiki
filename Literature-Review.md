@@ -53,7 +53,7 @@ We have researched projects that have the characteristics of our project, which 
 
 ### a) HKUST Library in China 
 
-With the mobile application made for the Library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library.**[5]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[6]** 
+With the mobile application made for the Library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[5]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[6]** 
 Similar aspects of the HKST library to our application are that you can make reservations from the library with the mobile application. The difference from our project is that qr codes are not personal. Since codes are specific to study rooms, they are not updated for every reservation. Moreover, in the Hkust library application, there is no confidentiality of personal information, since when users scan the codes in their study rooms, they can see the information of other bookers. As a solution to this, we plan to increase the security by ensuring the confidentiality of personal information thanks to the QR codes to be generated in our project.
 
 ### b) ODEON E-ticket - ODEON Cinemas in United Kingdom
