@@ -70,21 +70,22 @@ Firebase is a platform that adds new features every day by Google, and allows we
 
 We have researched projects that have the characteristics of our project, which is made in different countries of the world and for different sectors. We have observed that the project we will work on is similar in many areas. By examining these previous projects, we investigated what we can add to our project, the main ideas in existing projects and how we can continue these projects. You can see four main projects that are similar to our project below.
 
-### a) HKUST Library in China 
+### a) Hong Kong University of Science and Techology Library in China 
 
-With the mobile application made for the Library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[5]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[6]** 
+With the mobile application made for the library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[5]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[6]** 
 
-Similar aspects of the HKST library to our application are that you can make reservations from the library with the mobile application. The difference from our project is that qr codes are not personal. Since codes are specific to study rooms, they are not updated for every reservation. Moreover, in the Hkust library application, there is no confidentiality of personal information, since when users scan the codes in their study rooms, they can see the information of other bookers. As a solution to this, we plan to increase the security by ensuring the confidentiality of personal information thanks to the QR codes to be generated in our project.
+Similar aspects of the HKST library to our application are that you can make reservations from the library with the mobile application. The difference from our project is that qr codes are not personal. Since codes are specific to study rooms, they are not updated for every reservation. Moreover, in the HKST library application, there is no confidentiality of personal information, since when users scan the codes in their study rooms, they can see the information of other bookers. As a solution to this, we plan to increase the security by ensuring the confidentiality of personal information thanks to the QR codes to be generated in our project.
 
 ### b) ODEON E-ticket - ODEON Cinemas in United Kingdom
  
 ODEON is an application that offers e-tickets to major cinemas for online reservations. These e-tickets are currently available at ODEON Luxe Leicester Square and ODEON Metrocentre. The e-ticket booking confirmation page and confirmation email contain a 2D barcode (QR code), so you don't need to buy your tickets at the movie booth or ATM. E-tickets are easier and faster, so all the user has to do is print the booking confirmation or email and bring it to the cinema. Alternatively, the user can view their ticket via their phone's email or Apple wallet. By showing this to the staff at the guest service point, you can scan it and the user is accepted on the screen. The user can optionally buy tickets from the movie booth or ATM. **[7]**
 
-Making reservations with qr code in the Odeon E-ticket mobile application and verifying this code by scanning on the phone is very similar to our project. The difference of this project from our project is that it was made for cinemas.
+Making reservations with qr code in the Odeon e-ticket mobile application and verifying this code by scanning on the phone is very similar to our project. The difference of this project from our project is that it was made for cinemas.
 
 ### c) Hospital Reservation System in Turkey 
 
 It is a mobile application of "Central Physician Appointment System" offered by the Ministry of Health in Turkey. There are two different mobile apps available for IOS **[8]** and Android. **[9]** The name of the Android application is "MHRS Mobile" and the name of the IOS application is "CDAS Mobile". Both the application itself and making an appointment are free. All state hospitals in Turkey, the Ministry of Health, Oral and Dental Health Centers and Hospitals for citizens, provided they make an appointment with the doctor they want, and select the appropriate date. You can find out the date and time of the appointment and whether your doctor is working at the hospital that day, and you can cancel your appointments that you cannot go to. 
+
 The fact that the hospital mobile application has a personalized reservation feature is similar to our project. Its distinctions are that there is no QR code in the reservation and it is a special project for hospitals.
  
 ### d) QR Code Train Ticket Booking in India
