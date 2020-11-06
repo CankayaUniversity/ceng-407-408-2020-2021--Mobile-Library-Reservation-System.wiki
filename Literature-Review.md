@@ -73,14 +73,14 @@ There are reservation systems for many different sectors in our country and in t
 ## 6) References 
 
 [1]  https://en.wikipedia.org/wiki/QR_code 
-[2] https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
-[3] https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
-[4] https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
-[5] https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
-[6] https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
-[7] https://www.odeon.co.uk/e-ticket/
+[2]  https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
+[3]  https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
+[4]  https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
+[5]  https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
+[6]  https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
+[7]  https://www.odeon.co.uk/e-ticket/
 [8]  https://apps.apple.com/tr/app/mhrs-mobil/id589804718                       
-[9] https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs   
+[9]  https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs   
 [10] https://apps.apple.com/in/app/uts/id1357055366   
 [11] https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
  
