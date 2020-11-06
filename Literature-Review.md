@@ -68,6 +68,13 @@ Firebase is a platform that adds new features every day by Google, and allows we
 
 ## 2) Related Works
 
+The article "Online Hotel Reservation System", one of the authors of which is Bemile Richard, mentions that people can make reservations quickly and easily through an online website. In this way, people will not have to look for vacancies from hotel to hotel in times of high demand and in congested times. **[5]** Taking the example from this article, we decided to make a mobile library reservation system where people can make reservations quickly and easily instead of looking for vacancies in libraries. Here, we are planning to fill this gap by developing our project as mobile instead of web based.
+
+In the article "Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria", which includes Oleyede M.O, people who prefer transportation with bus agencies today are asked to be able to book safely. **[6]** For this, it is aimed to make reservations easily, quickly and reliably from anywhere with internet and to provide access to correct information through the website. We aim to develop a library reservation system that is fast, easy, reliable and to minimize human errors by taking the example from this article.
+
+According to what Fadi and Nael mentioned in their article "Students Attendance System Using QR Code", students' attendance to the class is checked in various ways. It is mentioned here that various authentications are made through face recognition, fingerprint sensor and bluetooth connection. QR code method is recommended to control the presence of students in classrooms. **[7]** This example sheds light on library entry and exit processes with the QR code we want to use in our project. We want to integrate this method with the reservation system.
+
+
 We have researched projects that have the characteristics of our project, which is made in different countries of the world and for different sectors. We have observed that the project we will work on is similar in many areas. By examining these previous projects, we investigated what we can add to our project, the main ideas in existing projects and how we can continue these projects. You can see four main projects that are similar to our project below.
 
 ### a) Hong Kong University of Science and Techology Library in China 
