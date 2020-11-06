@@ -1,6 +1,8 @@
 # Literature Review: Mobile Library Reservation System
 
-Beyza YÜKSEL -201611066 , Burcu BİTER - 2015, Eda Gül SÜMER 201611050
+* Beyza YÜKSEL - 201611066 
+* Burcu BİTER - 20152015 
+* Eda Gül SÜMER - 201611050
 
 Department of Computer Engineering, Cankaya University
 
