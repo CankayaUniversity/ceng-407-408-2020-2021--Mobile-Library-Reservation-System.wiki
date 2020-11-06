@@ -7,11 +7,13 @@ In today's world, mobile applications are one of the most used technologies with
 
 With this literature review, we aim to learn how to design an innovative system, to identify the difficulties we may encounter along the way, to define the different aspects from other applications in order to develop the most useful mobile application, and to present a summary of previous studies.
 
+
 ## Özet
 
 Günümüz dünyasında akıllı telefonların yaygınlaşmasıyla birlikte mobil uygulamalar en çok kullanılan teknolojilerden biridir. Alışveriş, eğitim, oyun, eğlence, finans, iletişim ve sağlık gibi birçok alanda mobil uygulamalar hayatımıza eşlik ediyor. Günlük akışta insanlar için zaman çok önemlidir. Mobil uygulamalar, internet ve akıllı telefonlar gibi hemen hemen herkesin kolaylıkla ulaşabileceği imkanlarla operasyonlarımızı hızlandırmaktadır. Halk kütüphaneleri ve üniversite kütüphanelerinin önünde kuyruklar görmüş olabilirsiniz, özellikle sınav zamanlarında çalışmak için bir yer arayan öğrenciler. Oysa bir mobil uygulama olsaydı ve gelmeden önce kendilerine yer olup olmadığını görseler güzel olurdu. Bu proje, kullanıcıların önceden rezervasyon yaptırarak kütüphane kuyruğunda beklemelerini engellemeyi ve çalışmak istedikleri masayı seçmelerini sağlamayı amaçlamaktadır. Ayrıca mobil uygulamada her rezervasyon için özel olarak QR kodu oluşturulur. Bu sayede kullanıcıların kütüphane kartı kullanmasına gerek kalmayacaktır. Kullanıcıların rezervasyon saatine uygunluğu, kütüphane giriş ve çıkışlarında QR kod okuyucuya okudukları QR kodlar ile kontrol edilecektir. 
 
 Bu literatür taraması ile yenilikçi bir sistemin nasıl tasarlanacağını öğrenmeyi, yol boyunca karşılaşabileceğimiz zorlukları tespit etmeyi, en kullanışlı mobil uygulamayı geliştirmek için diğer uygulamalardan farklı yönleri tanımlamayı ve önceki çalışmaların özet sunmayı hedefliyoruz. 
+
 
 ## Introduction
 
@@ -52,6 +54,7 @@ Visual Studio Code is a source code editor developed by Microsoft for Windows, L
 
 Firebase is a platform that adds new features every day by Google, and allows web and mobile applications to keep user inputs and data in real-time and synchronously without the need for the developer to deal with the server side. **[4]** A management panel is required where it can easily manage operations such as keeping recording session information, analyzing the usage data of applications, sending notifications to the user and testing the application at the same time to make new announcements. Firebase is a free-to-use platform that can meet all these needs.
 
+
 ## 2) Related Works
 
 We have researched projects that have the characteristics of our project, which is made in different countries of the world and for different sectors. We have observed that the project we will work on is similar in many areas. By examining these previous projects, we investigated what we can add to our project, the main ideas in existing projects and how we can continue these projects. You can see four main projects that are similar to our project below.
@@ -78,6 +81,7 @@ The fact that the hospital mobile application has a personalized reservation fea
 UTS **[10]** is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[11]**
 
 The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of QR codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
+
 
 ## 3) Conclusion 
 
