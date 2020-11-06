@@ -116,7 +116,7 @@ There are reservation systems for many different sectors in our country and in t
 [5]  Hong Kong University Science and Technology Library Blog
      https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
 
-[6]  QR Codes for Room Booking
+[6]  QR Codes for Study Room Booking System used by Hong Kong University Science and Technology Library
      https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
 
 [7]  ODEON E-Tickets
