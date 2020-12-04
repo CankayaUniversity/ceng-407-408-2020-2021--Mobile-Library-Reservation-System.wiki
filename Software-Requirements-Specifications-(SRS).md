@@ -238,5 +238,18 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.5 List Libraries Function
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
+                                        **Figure 8: List Libraries Use Case**
+
+**Introduction:** It allows users to view the library list.
+
+**Input:** Click “List Library” button
+
+**Process:** When a library member makes a reservation, it uses library listing.
+
+**Output:** Library List
+
+
+
 
 
