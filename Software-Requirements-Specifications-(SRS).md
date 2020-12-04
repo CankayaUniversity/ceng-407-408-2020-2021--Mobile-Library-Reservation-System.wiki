@@ -85,6 +85,27 @@ Date: 04/12/2020
 
 * [3.7 Other Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#37-other-requirements)
 
+
+### List of Figures
+Figure 1: Flow for Library Member
+Figure 2: Flow for Librarian
+Figure 3: Flow for Admin
+Figure 4: Sign Up Use Case
+Figure 5: Sign In Use Case
+Figure 6: Sign Out Use Case
+Figure 7: Send Message Use Case
+Figure 8: List Libraries Use Case
+Figure 9: Select Date and Time Slot Use Case
+Figure 10: List Reservation Use Case
+Figure 11: Cancel Reservation Use Case
+Figure 12: Change Account Details Use Case
+Figure 13: Make ReservationUse Case
+Figure 14: QR Code Use Case
+Figure 15: List Users Use Case
+Figure 16: Add Library Use Case
+Figure 17: Delete Library Use Case
+Figure 18: Change Library Status Use Case
+
 # Abstract
 
 This document contains the software requirements specification of the Mobile Library Reservation System project, which has the mission of users to create membership through the mobile application and to keep and change the reservation information on the firebase.
