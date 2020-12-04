@@ -152,6 +152,7 @@ The mission of the project is to enable users who are members of the library to 
 - To avoid wasting time by reducing queuing in libraries.
 - To encourage compliance with reservations by creating a punishment system
 - Ensuring data privacy and security
+
 While developing this project in line with our purposes, we prefer React Native language to be used on both IOS and Android devices. We will keep the information on Google Firebase.
 
 ## 1.3 Definitions, Abbreviations, Acronyms
