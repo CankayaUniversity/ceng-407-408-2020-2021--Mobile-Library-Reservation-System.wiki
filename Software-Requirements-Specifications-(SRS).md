@@ -430,6 +430,9 @@ The system will not have an adaptive feature.
 
 The product will be specially designed for mobile phones. It will be supported by all operating systems found on mobile phones. In other words, our online MLRS application will be portable on all mobile phones with IOS or Android operating systems.
 
+## 3.7 Other Requirements 
+ 
+No other requirements.
 
 
 
