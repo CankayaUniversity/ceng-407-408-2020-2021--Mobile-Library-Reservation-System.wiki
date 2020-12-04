@@ -207,7 +207,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignUp.PNG)
 
-	                               **Figure 4: Sign Up Use Case**
+	                               Figure 4: Sign Up Use Case
 
 **Introduction:** User enters personal information to the system for registration to the reservation system.
 
@@ -222,7 +222,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.PNG)
 
-	                               ** Figure 5: Sign In Use Case **
+	                                Figure 5: Sign In Use Case
 
 **Introduction:** It is the login process to log into the system.
 
@@ -235,7 +235,7 @@ Functions in this section are common  for library members, librarians and admin.
 #### 3.2.1.3 Sign Out Function
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignOut.PNG)
-	                               **Figure 6: Sign Out Use Case**
+	                               Figure 6: Sign Out Use Case
 
 **Introduction:** It is the process of logging out of the system.
 
@@ -249,7 +249,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SendMessage.PNG)
 
-                                       **Figure 7: Send Message Use Case**
+                                       Figure 7: Send Message Use Case
 
 **Introduction:** Users are informed about the changes made on the system.
 
@@ -263,7 +263,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
 
-                                        **Figure 8: List Libraries Use Case**
+                                        Figure 8: List Libraries Use Case
 
 **Introduction:** It allows users to view the library list.
 
@@ -277,7 +277,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SelectDateAndTimeSlot.PNG)
 
-                                       **Figure 9: Select Date and Time Slot Use Case**
+                                       Figure 9: Select Date and Time Slot Use Case
 
 **Introduction:** Date and time slots are selected to view empty desks.
 
@@ -291,7 +291,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
 
-                                      ** Figure 10: List Reservation Use Case**
+                                      Figure 10: List Reservation Use Case
 
 **Introduction:** Date and time slots are selected in order to view empty desks.
 
@@ -305,7 +305,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/CancelReservation.PNG)
 
-                                      ** Figure 11: Cancel Reservation Use Case**
+                                      Figure 11: Cancel Reservation Use Case
 
 **Introduction:** Reservation is canceled.
 
@@ -317,7 +317,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.9 Change Account Details Function
 
-                                    **Figure 12: Change Account Details Use Case**
+                                    Figure 12: Change Account Details Use Case
 
 **Introduction:** Library members and librarians can change the user's account details.
 
@@ -331,7 +331,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.1 Make Reservation Function
 
-                                     **Figure 13: Make ReservationUse Case**
+                                     Figure 13: Make ReservationUse Case
 
 **Introduction:** It is the process of making a reservation for the selected desk by applying the necessary filters.
 
@@ -343,7 +343,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.2 QR Code Function
 
-                                      **Figure 14: QR Code Use Case**
+                                      Figure 14: QR Code Use Case
 
 **Introduction:** Rezervasyon yapıldıktan sonra QR code oluşturulmasıdır.
 
@@ -357,7 +357,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.3.1 List Users Function
 
-                                       **Figure 15: List Users Use Case**
+                                       Figure 15: List Users Use Case
 
 **Introduction:** It is the process of showing the list of registered users in the database of the system.
 
@@ -370,7 +370,7 @@ Functions in this section are common  for library members, librarians and admin.
 ### 3.2.2  Admin Functions 
 
 #### 3.2.2.1 Add Library Function
-                                       **Figure 16: Add Library Use Case**
+                                       Figure 16: Add Library Use Case
 
 **Introduction:** It is the process of adding a new library to the library list in the database of the system.
 
@@ -381,7 +381,7 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Current Library List
 
 #### 3.2.2.2 Delete Library Function 
-                                       **Figure 17: Delete Library Use Case**
+                                       Figure 17: Delete Library Use Case
 **Introduction:** It is the process of deleting the library determined from the library list in the database of the system and sending an information message about the subject to the user.
 
 **Input:** Click "Delete Library"
@@ -392,7 +392,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.3  Change Library Status Function
 
-                                     **Figure 18: Change Library Status Use Case**
+                                     Figure 18: Change Library Status Use Case
 **Introduction:** It is the process of informing the users about the status of the library (open, closed, change of time) via message on certain days.
 
 **Input:** Library Open or Close, Date and Time Slot
