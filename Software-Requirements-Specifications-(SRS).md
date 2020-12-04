@@ -23,26 +23,6 @@
 
 [2.1.2 User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#212-user-interfaces)
 
-[2.1.2.1 Initial Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#2121-initial-screen)
-
-[2.1.2.2 Sign Up Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#2122-sign-up-screen)
-
-[2.1.2.3 Sign In Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#2123-sign-in-screen)
-
-[2.1.2.4 Menu Screen for All User Types](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#2124-menu-screen-for-all-user-types)
-
-[A) Menu Screen For Library Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#a-menu-screen-for-library-member)
-
-[User Profile Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#user-profile-screen)
-
-[Reservation Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#reservation-screen)
-
-[View All Reservations Screen](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#view-all-reservations-screen)
-
-[B) Menu Screen For Admin](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#b-menu-screen-for-admin)
-
-](C) Menu Screen For Librarian[https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#c-menu-screen-for-librarian)
-
 [2.1.3 Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#213-hardware-interfaces)
 
 [2.1.4 Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#214-software-interfaces)
@@ -77,41 +57,12 @@
 
 [3.2.1 Common Functions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#321-common-functions)
 
-[3.2.1.1 Sign Up Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3211-sign-up-function)
-
-[3.2.1.2 Sign In Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3212-sign-in-function)
-
-[3.2.1.3 Sign Out Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3213-sign-out-function)
-
-[3.2.1.4 Send Message Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3214-send-message-function)
-
-[3.2.1.5 List Libraries Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3215-list-libraries-function)
-
-[3.2.1.6 Select Date and Time Slot Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3216-select-date-and-time-slot-function)
-
-[3.2.1.7 List Reservation Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3217-list-reservation-function)
-
-[3.2.1.8 Cancel Reservation Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3218-cancel-reservation-function)
-
-[3.2.1.9 Change Account Details Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3219-change-account-details-function)
 
 [3.2.2 Library Member Functions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#322-library-member-functions)
 
-[3.2.2.1 Make Reservation Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3221-make-reservation-function)
-
-[3.2.2.2 QR Code Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3222-qr-code-function)
-
 [3.2.3 Librarian Functions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#323--librarian-functions)
 
-[3.2.3.1 List Users Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3231-list-users-function)
-
 [3.2.2 Admin Functions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#322--admin-functions)
-
-[3.2.2.1 Add Library Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3221-add-library-function
-
-[3.2.2.2 Delete Library Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3222-delete-library-function)
-
-[3.2.2.3 Change Library Status Function](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#3223--change-library-status-function)
 
 [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#33-performance-requirements)
 
