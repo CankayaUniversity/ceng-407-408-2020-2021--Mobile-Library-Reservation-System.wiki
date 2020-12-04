@@ -13,9 +13,13 @@ Keywords: Mobile Library Reservation, Software Requirements Specification, Libra
 # 1 Introduction 
 
 The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
-1.1 Purpose 
+
+# 1.1 Purpose 
+
 This document provides a technical description of all software requirements of the Mobile Library Reservation System. The document will not only define the product functions, user interfaces, product functions, user characteristics, system constraints, and specific system requirements, but also serve as a basis for the Software Design Document that will be prepared according to IEEE 830 [1]. This SRS is prepared to establish communication between the acquirers, users (Admin, Librarian, Library Members), and the software development team.
-1.2 Scope
+
+# 1.2 Scope
+
 The mission of the project is to enable users who are members of the library to make reservations online through the mobile application and to check the availability of the library selected from the listed libraries and make it easier for them to make reservations. In order to make a reservation, users must complete their membership process and log into the system. When the users enter the mobile application, they select one of the libraries in their city. Then, they check the occupancy rate and make a reservation for their desired study desk in case of any space in the desired date and time slot. When the reservation is made, a special QR code is assigned to the users by the system. Users can enter the library by having the QR code read into the system at the library entrance. MLRS will be accessible only to registered users. Thanks to this application, users will be able to access the libraries of their city online. The objectives of the project are:
 - To create an effective communication channel between the library and its members.
 - To make reservations quickly and easily.
@@ -25,7 +29,9 @@ The mission of the project is to enable users who are members of the library to 
 - To encourage compliance with reservations by creating a punishment system
 - Ensuring data privacy and security
 While developing this project in line with our purposes, we prefer React Native language to be used on both IOS and Android devices. We will keep the information on Google Firebase.
-1.3 Definitions, Abbreviations, Acronyms
+
+## 1.3 Definitions, Abbreviations, Acronyms
+
 SRS: Software Requirements Specification
 SDD: Software Design Document
 MLRS: Mobile Library Reservation System
@@ -58,38 +64,38 @@ This section describes the general factors affecting MLRS and their requirements
 
 User interfaces will be provided for the IOS and Android mobile operating systems. 
  
-### 2.1.2.1 Initial Screen
+#### 2.1.2.1 Initial Screen
 
 This screen is the first screen that users encounter. There are two options for users on this screen. The first option is the "Sign Up" to register to the system. The second option is the "Sign In" that will allow them to log into the system and reach the main screen.
 
-### 2.1.2.2 Sign Up Screen
+#### 2.1.2.2 Sign Up Screen
 
 There are text boxes where users who will perform membership transactions can enter their name, surname, birthdate, email address, phone number and password. After the necessary information is filled, the registration is made by clicking the "Sign Up" button. With the data validation feature, a warning message is given to the user for incomplete or incorrect information entered. If the registration is successful, an information message is given that the registration was successful.
  
-### 2.1.2.3 Sign In Screen
+#### 2.1.2.3 Sign In Screen
 
 This screen is accessed by clicking the "Sign In" button. On this screen, users enter their email address and password and access their main screen. If the email address or password entered is incorrect, a warning message will be given to users. Main screen differs for admin, librarian and library members using this system.
 
-### 2.1.2.4 Menu Screen for All User Types
+#### 2.1.2.4 Menu Screen for All User Types
 
-### A) Menu Screen For Library Member
+##### A) Menu Screen For Library Member
 
 Library members can access this screen by logging in from the "Sign In" screen. On this screen, there is a menu for users registered to the library. In this menu, the following options are available for the user.
 - View User Profile
 -  List Libraries
 - View All Reservations
 
-### User Profile Screen
+###### User Profile Screen
 
 Users can access this screen by clicking the "View Profile" on the menu screen. This screen contains information entered by users on the "Sign Up" screen. Users can change their information on this screen.
 Reservation Screen
 Users can access this screen by clicking on the "List Libraries" on the menu screen. After selecting the library they want, they filter the study desks with date and time slots. After the user chooses the study desk, the reservation process is completed. If the user's reservation is successful, an information message is sent to the user and a special QR code is created for this reservation on this screen. The user can enter the library by scanning this code into the system at the library entrance where the reservation is made.
 
-### View All Reservations Screen
+###### View All Reservations Screen
 
 Users can access this screen by clicking on the option to "View All Reservations" on the main screen. Users can see their list of all reservations and cancel their created reservations. In order to cancel the reservation, there is a "Cancel Reservation" button next to the reservation. The reservation system will be closed for 10 days from the library for users who do not make any 3 reservations within the scope of the penalty system.
 
-### B) Menu Screen For Admin
+##### B) Menu Screen For Admin
 
 Admin can access this screen by logging in from the "Sign In" screen. There are the following options on the Admin's menu screen.
 - Deleting the library from the system
@@ -97,7 +103,7 @@ Admin can access this screen by logging in from the "Sign In" screen. There are 
 - Viewing library lists
 - Changing library availability statuses
 
-#### C) Menu Screen For Librarian
+##### C) Menu Screen For Librarian
 
 Librarians can access this screen by logging in from the "Sign In" screen. The following options are available on the librarian's menu screen.
 - View All Reservations in the Library
