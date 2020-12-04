@@ -146,6 +146,54 @@ If the librarians are not registered in the system, they can register. If librar
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Admin.PNG)
-                                     **Figure 2: Flow for Admin** 
+                                     **Figure 3: Flow for Admin** 
 
 The admins are registered with the application. Admins can change and update their password as wishes. When they log in to the application, they are directed to the menu screen. Admin can view the whole library list. By selecting the relevant library, they can change library  status. After making the change, the system informs the user via a message. Admin is responsible for adding a new library to the list or deleting an existing library from the list. When they perform the library deletion, the system informs the user via a message.
+
+## 2.3 User Characteristics 
+
+The system has three types of users: Library Members, Librarian, Admin.
+
+### 2.3.1 Library Member
+
+They are people who use the application and its services. In order to benefit from the application services, the person must be registered and logged in the system. Library members represent everyone who is a member to use the library, mostly students, teachers or researchers.
+
+### 2.3.2  Librarian
+
+Librarian is the person who ensures the security of the library by controlling the entrance and exit. They check the QR code scanning process at the entrance of the library when library members come to the library. The librarian can see all the reservation details on the system. Then can cancel the reservation upon request of the library member.
+
+### 2.3.3 Admin  
+
+The admin has a mobile phone and appears as a registered user in the application. The admin sees the whole library list in the database. Admin can add new libraries to the library list or remove existing libraries from the library list. For any problem or special day, holiday, admin changes library status. Admin can notify all users by email that a library cannot serve for a certain reason.
+
+## 2.4 Constraints  
+
+The software development team obeys the IEEE standards [1, 2, 3] for the software development process stated at the references section, which manipulates the whole requirements process.
+Related hardware and software limitations were stated in sections 2.1.3, 2.1.4, 2.1.5, 2.1.6.  
+
+## 2.5 Assumptions and Dependencies 
+
+### 2.5.1 Dependencies
+
+All user will have the appropriate hardware and software configuration stated in sections 2.1.3,  2.1.4, 2.1.5. 
+
+### 2.5.2 Assumptions 
+
+The system users use should support IOS and Android System.
+Each assigned QR code is personal and cannot be assigned to someone else.
+QR code check should be done by manually or by another hardware at the library. 
+
+# 3 Specific Requirements  
+
+## 3.1 External Interface Requirements   
+
+There are no external interface requirements. 
+
+## 3.2 Functional Requirements
+
+### 3.2.1 Common Functions
+
+Functions in this section are common  for library members, librarians and admin.
+
+#### 3.2.1.1 Sign Up Function
+
