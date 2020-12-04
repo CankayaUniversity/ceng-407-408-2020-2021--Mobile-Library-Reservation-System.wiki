@@ -281,8 +281,28 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.7 List Reservation Function
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
+                                      ** Figure 10: List Reservation Use Case**
 
+**Introduction:** Date and time slots are selected in order to view empty desks.
 
+**Input:** Date, Time Slot
 
+**Process:** After users reach the library list, they select the date and time slot and display the empty work tables.
 
+**Output:** List of Empty Study Desk
 
+#### 3.2.1.8 Cancel Reservation Function
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/CancelReservation.PNG)
+                                      ** Figure 11: Cancel Reservation Use Case**
+
+**Introduction:** Reservation is canceled.
+
+**Input:** List Reservations
+
+**Process:** Library members can cancel reservations that have already been made. Librarian is notified of cancellation. Librarians can cancel the reservation made by the library member. The cancellation information is reported to the library member.
+
+**Output:** Reservation Cancellation
+
+#### 3.2.1.9 Change Account Details Function
