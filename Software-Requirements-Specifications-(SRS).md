@@ -222,7 +222,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.PNG)
 
-	                               **Figure 5: Sign In Use Case**
+	                               ** Figure 5: Sign In Use Case **
 
 **Introduction:** It is the login process to log into the system.
 
