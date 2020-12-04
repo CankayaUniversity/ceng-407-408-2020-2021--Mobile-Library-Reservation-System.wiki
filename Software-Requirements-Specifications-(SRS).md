@@ -249,8 +249,11 @@ Functions in this section are common  for library members, librarians and admin.
                                        **Figure 7: Send Message Use Case**
 
 **Introduction:** Users are informed about the changes made on the system.
+
 **Input:** Conditions that users should be informed about the changes made in the system
+
 **Process:** A message is sent to the users as a result of the changes made in the system. This use case will be used in other functionality such as make reservations, cancel reservations and update library status. Finds customer’s email from the database and sends mail to the customer.
+
 **Output:** Message
 
 #### 3.2.1.5 List Libraries Function
