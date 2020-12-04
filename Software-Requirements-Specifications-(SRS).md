@@ -16,11 +16,11 @@ Keywords: Mobile Library Reservation, Software Requirements Specification, Libra
 
 The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
 
-# 1.1 Purpose 
+## 1.1 Purpose 
 
 This document provides a technical description of all software requirements of the Mobile Library Reservation System. The document will not only define the product functions, user interfaces, product functions, user characteristics, system constraints, and specific system requirements, but also serve as a basis for the Software Design Document that will be prepared according to IEEE 830 [1]. This SRS is prepared to establish communication between the acquirers, users (Admin, Librarian, Library Members), and the software development team.
 
-# 1.2 Scope
+## 1.2 Scope
 
 The mission of the project is to enable users who are members of the library to make reservations online through the mobile application and to check the availability of the library selected from the listed libraries and make it easier for them to make reservations. In order to make a reservation, users must complete their membership process and log into the system. When the users enter the mobile application, they select one of the libraries in their city. Then, they check the occupancy rate and make a reservation for their desired study desk in case of any space in the desired date and time slot. When the reservation is made, a special QR code is assigned to the users by the system. Users can enter the library by having the QR code read into the system at the library entrance. MLRS will be accessible only to registered users. Thanks to this application, users will be able to access the libraries of their city online. The objectives of the project are:
 - To create an effective communication channel between the library and its members.
@@ -84,7 +84,7 @@ This screen is accessed by clicking the "Sign In" button. On this screen, users 
 
 Library members can access this screen by logging in from the "Sign In" screen. On this screen, there is a menu for users registered to the library. In this menu, the following options are available for the user.
 - View User Profile
--  List Libraries
+- List Libraries
 - View All Reservations
 
 ###### User Profile Screen
@@ -124,11 +124,12 @@ For the use of Mobile Library Reservation System, a mobile phone that can run th
 * React Native (JavaScript framework)
 * Firebase 
 
-
 ### 2.1.5 Communication Interfaces
 
 In order to use the Mobile Library Reservation System, users must have any accessible mobile network.
-2.1.6 Memory Constraints 
+
+### 2.1.6 Memory Constraints 
+
 The Mobile Library Reservation System can be accessed from any phone that is connected to the internet and supports IOS or Android.
 
 ### 2.1.7 Operations 
@@ -263,7 +264,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.5 List Libraries Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListLibraries.PNG)
 
                                         Figure 8: List Libraries Use Case
 
@@ -319,7 +320,9 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.9 Change Account Details Function
 
-                                    Figure 12: Change Account Details Use Case
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ChangeAccountDetails.PNG)
+
+                               Figure 12: Change Account Details Use Case
 
 **Introduction:** Library members and librarians can change the user's account details.
 
@@ -333,7 +336,8 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.1 Make Reservation Function
 
-                                     Figure 13: Make ReservationUse Case
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/MakeReservation.PNG)
+                                  Figure 13: Make Reservation Use Case
 
 **Introduction:** It is the process of making a reservation for the selected desk by applying the necessary filters.
 
@@ -344,7 +348,7 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Confirmation Message
 
 #### 3.2.2.2 QR Code Function
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/CreateQRCode.PNG)
                                       Figure 14: QR Code Use Case
 
 **Introduction:** Rezervasyon yapıldıktan sonra QR code oluşturulmasıdır.
@@ -358,8 +362,8 @@ Functions in this section are common  for library members, librarians and admin.
 ### 3.2.3  Librarian Functions
 
 #### 3.2.3.1 List Users Function
-
-                                       Figure 15: List Users Use Case
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListUsers.PNG)
+                                 Figure 15: List Users Use Case
 
 **Introduction:** It is the process of showing the list of registered users in the database of the system.
 
@@ -372,6 +376,7 @@ Functions in this section are common  for library members, librarians and admin.
 ### 3.2.2  Admin Functions 
 
 #### 3.2.2.1 Add Library Function
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/AddLibrary.PNG)
                                        Figure 16: Add Library Use Case
 
 **Introduction:** It is the process of adding a new library to the library list in the database of the system.
@@ -383,7 +388,8 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Current Library List
 
 #### 3.2.2.2 Delete Library Function 
-                                       Figure 17: Delete Library Use Case
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/DeleteLibrary.PNG)
+                                  Figure 17: Delete Library Use Case
 **Introduction:** It is the process of deleting the library determined from the library list in the database of the system and sending an information message about the subject to the user.
 
 **Input:** Click "Delete Library"
@@ -393,7 +399,7 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Current library list and Message
 
 #### 3.2.2.3  Change Library Status Function
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ChangeLibraryStatus.PNG)
                                      Figure 18: Change Library Status Use Case
 **Introduction:** It is the process of informing the users about the status of the library (open, closed, change of time) via message on certain days.
 
