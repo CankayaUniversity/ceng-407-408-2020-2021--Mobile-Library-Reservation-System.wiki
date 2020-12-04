@@ -138,6 +138,14 @@ Users must be registered to use the system. If the user is not registered in the
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/LibraryMember.PNG)
                                      **Figure 1: Flow for Library Member** 
 
+After users download the application, there will be options to register or log in to the application.
+After users register to the system, there are different options according to the functions of the users on the menu screen of the application.
+There is a session duration that allows users to log out of the system automatically after a certain period of time.
+There is a certain penalty system for users who do not comply with their transactions in the application.
+Disposable and user-specific QR codes are generated automatically by the system for our users who make reservations through the application. Thanks to these codes, users will be able to reach the library shortly before the appointment time without waiting in line for the library and easily scan these codes to the library staff and use the library. At the same time, users will save time.
+If users do any action related to the system incorrectly or incompletely, warning messages specific to users actions will appear on the system.
+Users using the application are provided with a clear, easy, understandable and user-friendly interface.
+
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Librarian.PNG)
                                      **Figure 2: Flow for Librarian** 
@@ -259,6 +267,18 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Library List
 
 #### 3.2.1.6 Select Date and Time Slot Function
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SelectDateAndTimeSlot.PNG)
+                                       **Figure 9: Select Date and Time Slot Use Case**
+
+**Introduction:** Date and time slots are selected to view empty desks.
+
+**Input:** Date, Time Slot
+
+**Process:** After users reach the library list, they select the date and time slot and display the empty work tables.
+
+**Output:** List of Empty Study Desk
+
 
 
 
