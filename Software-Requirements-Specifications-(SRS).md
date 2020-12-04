@@ -306,3 +306,140 @@ Functions in this section are common  for library members, librarians and admin.
 **Output:** Reservation Cancellation
 
 #### 3.2.1.9 Change Account Details Function
+
+                                    **Figure 12: Change Account Details Use Case**
+
+**Introduction:** Library members and librarians can change the user's account details.
+
+**Input:** View User Profile
+
+**Process:** If the library member or librarian user makes changes to the account changes, the changes are processed in the database.
+
+**Output:** Changes in User Account Details
+
+## 3.2.2 Library Member Functions
+
+#### 3.2.2.1 Make Reservation Function
+
+                                     **Figure 13: Make ReservationUse Case**
+
+**Introduction:** It is the process of making a reservation for the selected desk by applying the necessary filters.
+
+**Input:** List Libraries, Choose Date and Time Slot
+
+**Process:** Libraries are listed. The appropriate date and time slot are selected. The study desk in the library is chosen. Reservation is made. The reservation information is sent to the user by message.
+
+**Output:** Confirmation Message
+
+#### 3.2.2.2 QR Code Function
+
+                                      **Figure 14: QR Code Use Case**
+
+**Introduction:** Rezervasyon yapıldıktan sonra QR code oluşturulmasıdır.
+
+**Input:**  Make Reservation 
+
+**Process:** Kullanıcının sırasıyla seçtiği kütüphane, tarih, time slot ve çalışma masası bilgilerini içeren QR kod oluşturulur.
+
+**Output:** QR Code
+
+### 3.2.3  Librarian Functions
+
+#### 3.2.3.1 List Users Function
+
+                                       **Figure 15: List Users Use Case**
+
+**Introduction:** It is the process of showing the list of registered users in the database of the system.
+
+**Input:**  Click "Users List"
+
+**Process:** Library members are listed.
+
+**Output:** Library Members List
+
+### 3.2.2  Admin Functions 
+
+#### 3.2.2.1 Add Library Function
+                                       **Figure 16: Add Library Use Case**
+
+**Introduction:** It is the process of adding a new library to the library list in the database of the system.
+
+**Input:** Library Name, Library Table Numbers, Library Capacity, Working Hours
+
+**Process:** Adding new library information to the database by filling out an information form for the new library.
+
+**Output:** Current Library List
+
+#### 3.2.2.2 Delete Library Function 
+                                       **Figure 17: Delete Library Use Case**
+**Introduction:** It is the process of deleting the library determined from the library list in the database of the system and sending an information message about the subject to the user.
+
+**Input:** Click "Delete Library"
+
+**Process:** The data of the selected library is deleted from the database. As a result of this process, an information message is sent to the users.
+
+**Output:** Current library list and Message
+
+#### 3.2.2.3  Change Library Status Function
+
+                                     **Figure 18: Change Library Status Use Case**
+**Introduction:** It is the process of informing the users about the status of the library (open, closed, change of time) via message on certain days.
+
+**Input:** Library Open or Close, Date and Time Slot
+
+**Process:** Changes made for the selected library are saved in the database and status change messages are sent to the users.
+
+**Output:** Message
+
+## 3.3 Performance Requirements 
+
+A mobile phone or tablet that can run the current versions of IOS and Android operating systems is recommended for good use. In addition, internet access is required to use and download the application.
+
+## 3.4 Security Requirements 
+
+For us, the security and private information of our users is extremely important. Therefore, the registration information of all registered users will not be visible to any other registered or unregistered users. Only the Admin can view this information and, if necessary, can only use the email address to reach the user.
+
+## 3.5 Design Constraints
+
+## 3.6 Software System Attributes 
+
+### 3.6.1 Reliability 
+
+* We have a penalty system to ensure the reliability of the system. Thanks to this system, this penalty system will be activated when users using the MLRS application do not come to the reservations made by a certain number.
+* Each user who makes a reservation in the library has a single use QR code. The fact that these codes are both personal and disposable increases the trust of our users who use the system.
+
+### 3.6.2 Usability
+
+### 3.6.3 Availability 
+
+Mobile Library Reservation System will be available in the App Store for mobile phones with IOS operating system and in Google Play Store for mobile phones with Android operating system. Internet access is required to access these shopping applications from mobile phones.
+
+### 3.6.4 Security
+
+For the security of the system, users must be registered in the system, and these registered users will be logged on by the system after a certain period of time.
+
+### 3.6.5 Maintainability
+
+We aim to make our product even more useful by updating the first product made to ensure the sustainability of our application.
+
+### 3.6.6 Adaptability
+
+The system will not have an adaptive feature.
+
+### 3.6.7 Portability 
+
+The product will be specially designed for mobile phones. It will be supported by all operating systems found on mobile phones. In other words, our online MLRS application will be portable on all mobile phones with IOS or Android operating systems.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
