@@ -39,7 +39,7 @@ IDE: Integrated Development Environment
 ## 1.4 Reference
 [1] IEEE Std 1016-1998, Recommended Practice for Software Design Description.
 
-``## 1.5 Overview 
+## 1.5 Overview 
 In the first part of this document we explained why SRS is necessary and gave a brief description about the project. The remaining chapters and their contents are listed below.
 In section 2, we explained product perspective, product functions, user characteristics, system constraints, assumptions and dependencies.
 In section 3, we explain specific requirements for the project. External requirements, functional requirements, performance requirements, security requirements and design constraints will be explained. Also, we mention software system attributes in this section.
