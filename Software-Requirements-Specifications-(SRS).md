@@ -1,8 +1,10 @@
-Software Requirements Specification
-Mobile Library Reservation System
+## Software Requirements Specification
+## Mobile Library Reservation System
 
 Beyza YÜKSEL-201611066
+
 Burcu BİTER-201512015
+
 Eda Gül SÜMER-201611050
 
 Date: 04/12/2020
