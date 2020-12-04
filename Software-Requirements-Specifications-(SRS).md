@@ -329,7 +329,9 @@ All user will have the appropriate hardware and software configuration stated in
 ### 2.5.2 Assumptions 
 
 The system users use should support IOS and Android System.
+
 Each assigned QR code is personal and cannot be assigned to someone else.
+
 QR code check should be done by manually or by another hardware at the library. 
 
 # 3 Specific Requirements  
@@ -572,6 +574,7 @@ For us, the security and private information of our users is extremely important
 ## 3.5 Design Constraints
 
 React Native will be used as a programming language so object oriented programming paradigm is adopted.
+
 The system require an internet connection.
 
 ## 3.6 Software System Attributes 
@@ -582,6 +585,8 @@ The system require an internet connection.
 * Each user who makes a reservation in the library has a single use QR code. The fact that these codes are both personal and disposable increases the trust of our users who use the system.
 
 ### 3.6.2 Usability
+
+It has a user-friendly interface that is easy to use.
 
 ### 3.6.3 Availability 
 
