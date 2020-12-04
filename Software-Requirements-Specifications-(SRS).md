@@ -205,7 +205,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.1 Sign Up Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignUp.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignUp.PNG)
 
 	                               **Figure 4: Sign Up Use Case**
 
@@ -220,7 +220,7 @@ Functions in this section are common  for library members, librarians and admin.
 #### 3.2.1.2 Sign In Function
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.PNG)
 
 	                               **Figure 5: Sign In Use Case**
 
@@ -234,8 +234,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.3 Sign Out Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignOut.png)
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignOut.PNG)
 	                               **Figure 6: Sign Out Use Case**
 
 **Introduction:** It is the process of logging out of the system.
