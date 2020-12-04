@@ -198,7 +198,7 @@ Functions in this section are common  for library members, librarians and admin.
 #### 3.2.1.1 Sign Up Function
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignUp.png)
-	                               Figure 4: Sign Up Use Case
+	                               **Figure 4: Sign Up Use Case**
 
 **Introduction:** User enters personal information to the system for registration to the reservation system.
 **Input:** Name, Surname, Birthdate, Email, Phone Number, Password
@@ -209,7 +209,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.png)
-	                               Figure 5: Sign In Use Case
+	                               **Figure 5: Sign In Use Case**
 
 **Introduction:** It is the login process to log into the system.
 **Input:** Email, Password
@@ -219,9 +219,11 @@ Functions in this section are common  for library members, librarians and admin.
 #### 3.2.1.3 Sign Out Function
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignOut.png)
-	                               Figure 6: Sign Out Use Case
+	                               **Figure 6: Sign Out Use Case**
 
 **Introduction:** It is the process of logging out of the system.
 **Input:** -
 **Process:** The user is enabled to exit the system and return to the Initial Screen .
 **Output:** Initial Screen
+
+#### 3.2.1.4 Send Message Function
