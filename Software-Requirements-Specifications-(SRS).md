@@ -21,9 +21,9 @@
 <!-- UL -->
 * [2.1 Product Perpective](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#22-product-perpective)
 
-[2.1.1 System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#211-system-interfaces)
+* * [2.1.1 System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#211-system-interfaces)
 
-[2.1.2 User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#212-user-interfaces)
+* * [2.1.2 User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#212-user-interfaces)
 
 [2.1.3 Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#213-hardware-interfaces)
 
