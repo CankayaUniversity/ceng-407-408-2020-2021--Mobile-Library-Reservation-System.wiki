@@ -88,7 +88,9 @@ Library members can access this screen by logging in from the "Sign In" screen. 
 ###### User Profile Screen
 
 Users can access this screen by clicking the "View Profile" on the menu screen. This screen contains information entered by users on the "Sign Up" screen. Users can change their information on this screen.
-Reservation Screen
+
+###### Reservation Screen
+
 Users can access this screen by clicking on the "List Libraries" on the menu screen. After selecting the library they want, they filter the study desks with date and time slots. After the user chooses the study desk, the reservation process is completed. If the user's reservation is successful, an information message is sent to the user and a special QR code is created for this reservation on this screen. The user can enter the library by scanning this code into the system at the library entrance where the reservation is made.
 
 ###### View All Reservations Screen
