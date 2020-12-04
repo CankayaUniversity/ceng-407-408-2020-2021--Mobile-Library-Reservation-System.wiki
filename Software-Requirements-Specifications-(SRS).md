@@ -54,3 +54,79 @@ This section describes the general factors affecting MLRS and their requirements
 
 ### 2.1.1 System Interfaces
 
+### 2.1.2 User Interfaces
+
+User interfaces will be provided for the IOS and Android mobile operating systems. 
+ 
+### 2.1.2.1 Initial Screen
+
+This screen is the first screen that users encounter. There are two options for users on this screen. The first option is the "Sign Up" to register to the system. The second option is the "Sign In" that will allow them to log into the system and reach the main screen.
+
+### 2.1.2.2 Sign Up Screen
+
+There are text boxes where users who will perform membership transactions can enter their name, surname, birthdate, email address, phone number and password. After the necessary information is filled, the registration is made by clicking the "Sign Up" button. With the data validation feature, a warning message is given to the user for incomplete or incorrect information entered. If the registration is successful, an information message is given that the registration was successful.
+ 
+### 2.1.2.3 Sign In Screen
+
+This screen is accessed by clicking the "Sign In" button. On this screen, users enter their email address and password and access their main screen. If the email address or password entered is incorrect, a warning message will be given to users. Main screen differs for admin, librarian and library members using this system.
+
+### 2.1.2.4 Menu Screen for All User Types
+
+### A) Menu Screen For Library Member
+
+Library members can access this screen by logging in from the "Sign In" screen. On this screen, there is a menu for users registered to the library. In this menu, the following options are available for the user.
+- View User Profile
+-  List Libraries
+- View All Reservations
+
+### User Profile Screen
+
+Users can access this screen by clicking the "View Profile" on the menu screen. This screen contains information entered by users on the "Sign Up" screen. Users can change their information on this screen.
+Reservation Screen
+Users can access this screen by clicking on the "List Libraries" on the menu screen. After selecting the library they want, they filter the study desks with date and time slots. After the user chooses the study desk, the reservation process is completed. If the user's reservation is successful, an information message is sent to the user and a special QR code is created for this reservation on this screen. The user can enter the library by scanning this code into the system at the library entrance where the reservation is made.
+
+### View All Reservations Screen
+
+Users can access this screen by clicking on the option to "View All Reservations" on the main screen. Users can see their list of all reservations and cancel their created reservations. In order to cancel the reservation, there is a "Cancel Reservation" button next to the reservation. The reservation system will be closed for 10 days from the library for users who do not make any 3 reservations within the scope of the penalty system.
+
+### B) Menu Screen For Admin
+
+Admin can access this screen by logging in from the "Sign In" screen. There are the following options on the Admin's menu screen.
+- Deleting the library from the system
+- Adding a new library to the library list in the system
+- Viewing library lists
+- Changing library availability statuses
+
+#### C) Menu Screen For Librarian
+
+Librarians can access this screen by logging in from the "Sign In" screen. The following options are available on the librarian's menu screen.
+- View All Reservations in the Library
+- View Library Members Profile
+- Change Library Members’ Account Details
+
+### 2.1.3 Hardware Interfaces
+
+For the use of Mobile Library Reservation System, a mobile phone that can run the current versions of IOS and Android mobile operating systems is required.
+
+### 2.1.4 Software Interfaces 
+
+* IOS or Android operating system
+* React Native (JavaScript framework)
+* Firebase 
+
+
+### 2.1.5 Communication Interfaces
+
+In order to use the Mobile Library Reservation System, users must have any accessible mobile network.
+2.1.6 Memory Constraints 
+The Mobile Library Reservation System can be accessed from any phone that is connected to the internet and supports IOS or Android.
+
+### 2.1.7 Operations 
+
+Users must be registered to use the system. If the user is not registered in the system, s/he can only view the Sign in screen. Registration is required to view the library list and reservation section.
+
+## 2.2 Product Functions
+
+
+
+
