@@ -2,9 +2,9 @@
 <!--Links-->
 [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#abstract)
 
-[1 Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#1-introduction)
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#1-introduction)
 
-* [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#11-purpose)
+  [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#11-purpose)
 
 * [1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Requirements-Specifications-(SRS)#12-scope)
 
