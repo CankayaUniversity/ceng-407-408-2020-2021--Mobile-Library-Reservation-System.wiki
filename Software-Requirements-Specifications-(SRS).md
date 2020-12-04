@@ -258,6 +258,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 **Output:** Library List
 
+#### 3.2.1.6 Select Date and Time Slot Function
 
 
 
