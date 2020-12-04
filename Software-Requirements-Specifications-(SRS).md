@@ -140,4 +140,12 @@ Users must be registered to use the system. If the user is not registered in the
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Librarian.PNG)
-                                     **Figure 1: Flow for Librarian** 
+                                     **Figure 2: Flow for Librarian** 
+
+If the librarians are not registered in the system, they can register. If librarians are registered, they can log in. When they forget their password, they can change their password via email. When registration is done successfully, librarians are directed to the Sign In screen. After logging in, librarians see the menu screen. The menu screen consists of two sections. The librarian can list all users and view the profiles of the users. At the same time, the librarian can see all reservations and cancel the reservations. They can cancel the reservation by selecting the information (date and time slot) of the reservation they want to cancel. In this case, it gives information to the user by sending a message.
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Admin.PNG)
+                                     **Figure 2: Flow for Admin** 
+
+The admins are registered with the application. Admins can change and update their password as wishes. When they log in to the application, they are directed to the menu screen. Admin can view the whole library list. By selecting the relevant library, they can change library  status. After making the change, the system informs the user via a message. Admin is responsible for adding a new library to the list or deleting an existing library from the list. When they perform the library deletion, the system informs the user via a message.
