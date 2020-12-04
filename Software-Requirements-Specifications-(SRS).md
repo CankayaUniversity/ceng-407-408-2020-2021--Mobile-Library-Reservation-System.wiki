@@ -201,8 +201,11 @@ Functions in this section are common  for library members, librarians and admin.
 	                               **Figure 4: Sign Up Use Case**
 
 **Introduction:** User enters personal information to the system for registration to the reservation system.
+
 **Input:** Name, Surname, Birthdate, Email, Phone Number, Password
+
 **Process:** It is checked whether there is a user with this mail address in the database. If this email address is not available in the database, the new user information is saved in the database. This process cannot be completed if the email address is already registered in the database.
+
 **Output: **The warning that the registration is successful or there is a registered user is returned.
 
 #### 3.2.1.2 Sign In Function
@@ -212,8 +215,11 @@ Functions in this section are common  for library members, librarians and admin.
 	                               **Figure 5: Sign In Use Case**
 
 **Introduction:** It is the login process to log into the system.
+
 **Input:** Email, Password
+
 **Process:** The email address and password entered by the user are checked from the database. If the information is correct, the user is directed to the menu screen. If the information is incorrect, a warning message is given.
+
 **Output:** Menu Screen
 
 #### 3.2.1.3 Sign Out Function
@@ -222,8 +228,11 @@ Functions in this section are common  for library members, librarians and admin.
 	                               **Figure 6: Sign Out Use Case**
 
 **Introduction:** It is the process of logging out of the system.
+
 **Input:** -
+
 **Process:** The user is enabled to exit the system and return to the Initial Screen .
+
 **Output:** Initial Screen
 
 #### 3.2.1.4 Send Message Function
