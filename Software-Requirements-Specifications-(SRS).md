@@ -6,9 +6,7 @@
 
 - [Example 1 Heading](###Example%201%20Heading)
 
-### Example 1 Heading
 
-Example of heading with space
 
 This document contains the software requirements specification of the Mobile Library Reservation System project, which has the mission of users to create membership through the mobile application and to keep and change the reservation information on the firebase.
 
@@ -452,7 +450,9 @@ No other requirements.
 
 
 
+### Example 1 Heading
 
+Example of heading with space
 
 
 
