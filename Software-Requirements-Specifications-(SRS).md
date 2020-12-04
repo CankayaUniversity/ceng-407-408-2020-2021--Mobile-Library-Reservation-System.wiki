@@ -439,6 +439,9 @@ For us, the security and private information of our users is extremely important
 
 ## 3.5 Design Constraints
 
+React Native will be used as a programming language so object oriented programming paradigm is adopted.
+The system require an internet connection.
+
 ## 3.6 Software System Attributes 
 
 ### 3.6.1 Reliability 
