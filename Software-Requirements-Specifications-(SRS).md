@@ -139,3 +139,5 @@ Users must be registered to use the system. If the user is not registered in the
                                      **Figure 1: Flow for Library Member** 
 
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Librarian.PNG)
+                                     **Figure 1: Flow for Librarian** 
