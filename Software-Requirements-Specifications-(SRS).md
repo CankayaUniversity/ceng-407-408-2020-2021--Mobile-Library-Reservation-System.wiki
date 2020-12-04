@@ -157,13 +157,21 @@ While developing this project in line with our purposes, we prefer React Native 
 ## 1.3 Definitions, Abbreviations, Acronyms
 
 SRS: Software Requirements Specification
+
 SDD: Software Design Document
+
 MLRS: Mobile Library Reservation System
+
 ORS: Online Reservation System
+
 QR: Quick Response
+
 IOS: IPhone/iPad OS
+
 OC: Online Chat
+
 OS: Operating System
+
 IDE: Integrated Development Environment 
 
 ## 1.4 Reference
@@ -173,7 +181,9 @@ IDE: Integrated Development Environment
 ## 1.5 Overview 
 
 In the first part of this document we explained why SRS is necessary and gave a brief description about the project. The remaining chapters and their contents are listed below.
+
 In section 2, we explained product perspective, product functions, user characteristics, system constraints, assumptions and dependencies.
+
 In section 3, we explain specific requirements for the project. External requirements, functional requirements, performance requirements, security requirements and design constraints will be explained. Also, we mention software system attributes in this section.
 
 # 2 Overall Description  
