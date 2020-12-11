@@ -1,12 +1,14 @@
 Welcome to the ceng-407-408-2020-2021--Mobile-Library-Reservation-System wiki!
 
-#  MOBILE LIBRARY RESERVATION SYSTEM
+## Project Name
  
-##  Advisor:
+# MOBILE LIBRARY RESERVATION SYSTEM
+ 
+##  Advisor
  
 *  Dr. Instructor Serdar ARSLAN
  
-##  Group Members:
+##  Group Members
 
 *  Beyza YÜKSEL - 201611066
 *  
