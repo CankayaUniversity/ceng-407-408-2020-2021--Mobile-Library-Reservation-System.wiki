@@ -1,1 +1,0 @@
-[WEB PAGES](https://reservationsystem.wixsite.com/my-site)
