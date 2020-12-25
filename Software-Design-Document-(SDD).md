@@ -25,19 +25,19 @@ Mobile Library Reservation System is a mobile application that allows people to 
 
 ## 1.3 Definitions, Acronyms, Abbreviations
 
-User: Any user character that is yet to register to the system.
+**User:** Any user character that is yet to register to the system.
 
-Admin: The user character that supervised the system and a registered administration user.
+**Admin:** The user character that supervised the system and a registered administration user.
 
-Librarian: Librarian is the person who observes the library members studying in the library and logging into the library read their QR codes into the system.
+**Librarian:** Librarian is the person who observes the library members studying in the library and logging into the library read their QR codes into the system.
 
-Library Member: Any character that is registered to the system and thus, is able to benefit from the services of the system.
+**Library Member:** Any character that is registered to the system and thus, is able to benefit from the services of the system.
 
-QR Code: It is a special matrix barcode type that can be read from the cameras of mobile devices.
+**QR Code:** It is a special matrix barcode type that can be read from the cameras of mobile devices.
 
-Database: The database where the registered users of the system are stored with their personal information.
+**Database:** The database where the registered users of the system are stored with their personal information.
 
-Class Diagram: A modeling language that is used in the software development process.
+**Class Diagram:** A modeling language that is used in the software development process.
 
 
 ## 1.4 References
