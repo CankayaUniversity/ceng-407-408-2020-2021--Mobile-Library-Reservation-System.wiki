@@ -220,7 +220,7 @@ Figure 14  :  Library Member - Choose Table UI
 
 #### 5.2.1.9 Library Member - List Reservation Page
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_ReservationList.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_ReservationList%20.PNG)
 
 Figure 15  :  Library Member - List Reservation UI
 
@@ -298,7 +298,7 @@ Figure 26 :  Librarian Sequence Diagram
 Figure 27 :  Admin Sequence Diagram
 
 
-7.Database Design
+# 7.Database Design
 
 ## 7.1 ER Diagram
 
