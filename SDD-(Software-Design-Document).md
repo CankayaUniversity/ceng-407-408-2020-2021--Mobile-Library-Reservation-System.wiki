@@ -1,11 +1,11 @@
 ## Software Design Document
 ## Mobile Library Reservation System
 
-Beyza YÜKSEL-201611066
+Beyza YÜKSEL - 201611066
 
-Burcu BİTER-201512015
+Burcu BİTER - 201512015
 
-Eda Gül SÜMER-201611050
+Eda Gül SÜMER - 201611050
 
 Date: 25/12/2020
 
