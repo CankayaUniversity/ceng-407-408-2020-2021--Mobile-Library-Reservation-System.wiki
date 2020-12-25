@@ -48,8 +48,18 @@ Mobile Library Reservation System is a mobile application that allows people to 
 ## 1.4 References
 
 [1] IEEE Std 1016-1998, Recommended Practice for Software Design Description.
- 
+
 [2] IEEE Std 1058-1998, IEEE Standard for Software Project Management Plans.
+
+[3] "Creately" [Online]. Available: https://creately.com/. [Accessed: 21 December 2020].
+
+[4] "Lucidchart" [Online]. Available: https://lucidchart.com/. [Accessed: 21 December 2020].
+
+[5] "Figma" [Online]. Available: https://www.figma.com/. [Accessed: 21 December 2020].
+
+[6] "Drawio" [Online]. Available: https://app.diagrams.net/. [Accessed: 21 December 2020].
+
+Creatly.com[3] is used for class diagram in section 2.1. lucidchart.com[4] is used for activity diagram in section 2.2. Figma.com[5] is used for designing user interfaces in section 5.2.  Draw.io[6] is used for sequence diagram section 6.1 and database design in section 7.
 
 
 ## 1.5 Overview
@@ -150,14 +160,11 @@ Every user of this application must have the appropriate software and hardware c
 
 ## 3.1 Software Architecture
 
-MLRS Mobile Application software will be designed according to the Figure 6.
-
-The application will have a serverless backend and can be accessed from Android and iOS software-based devices. The database can hold 380 AWEB members’ information which includes their personal, business information, and their CVs.
-
+MLRS Mobile Application software will be designed according to Figure 6. The application can be accessed from Android and iOS software-based devices. The database can hold information  of all registered users. The database includes basic information of library members, librarians and admin, all libraries empty and reserved tables, all of the details of reservations, cancelled reservations and reservations QR codes.
 
 ## 3.2 Hardware Architecture
 
-Devices that run on Android and iOS software need to have enough storage to operate the Library Reservation System Mobile Application.
+Devices that run on Android and IOS software need to have enough storage to operate the Library Reservation System Mobile Application and a QR code reader in the library.
 
 
 # 4. System Interfaces
