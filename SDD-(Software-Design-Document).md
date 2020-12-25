@@ -250,7 +250,7 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ## 7.2 Database Diagram
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/DB_Diagram.jpeg)
 
 Figure 23 : Database Diagram
 
