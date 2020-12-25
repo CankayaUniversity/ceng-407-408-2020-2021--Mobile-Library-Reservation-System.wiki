@@ -144,9 +144,10 @@ Figure 6 : Architecture Design
 
 ## 3.1 Software Architecture
 
-MLRS Mobile Application software will be designed according to the Figure 1.
+MLRS Mobile Application software will be designed according to the Figure 6.
 
 The application will have a serverless backend and can be accessed from Android and iOS software-based devices. The database can hold 380 AWEB members’ information which includes their personal, business information, and their CVs.
+
 
 ## 3.2 Hardware Architecture
 
