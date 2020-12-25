@@ -252,7 +252,7 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+Figure 23 : Database Diagram
 
 
 
