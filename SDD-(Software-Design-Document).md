@@ -25,12 +25,17 @@ Online Library Reservation System Mobile Application is an application that allo
 
 ## 1.3 Definitions, Acronyms, Abbreviations
 USER: Any character that is yet to register to the system.
+
 ADMIN: The character that supervised the system and id also a registered user himself/herself.
+
 LIBRARIAN: The librarian is the person in the library who provides the environment for reading QR code.
+
 LIBRARY MEMBER: Any character that is registered to the system and thus, is able to benefit from the services of the system.
+
 QR CODE: Qr code is the code assigned to the person when the reservation is made. Code readers can be entered and exited.
 
 DATABASE: The database where the registered users of the system are stored with their personal information.
+
 UML DIAGRAM: A modeling language that is used in the software development process.
 
 
