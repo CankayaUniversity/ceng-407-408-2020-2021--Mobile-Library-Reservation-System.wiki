@@ -70,9 +70,13 @@ Chapter 7 contains the design of the database.
 
 ### 2.1.1 Class Diagram
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-----------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.PNG)
 
-## 2.2 Design Elements
+Figure X : Class Diagram
+
+The connections between the entities of the mobile application are shown in Figure 1. Library Member, Librarian and Admin are inherited from the User class because they are different characters that have some common properties. Also, they have different functions and common functions of their own. Reserved library, reservation date, time slot and table number are kept in reservation class. Each reservation has one QR code. The library class contains the name, address and capacity information of the libraries. Admin checks on the system whether the new library is added, the existing library is removed or the library is open / closed.
+
+## 2.2 Activity Diagrams
 
 ### 2.2.1 View and Edit the profile
 
@@ -158,71 +162,105 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 #### 5.2.1.1 Home Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Initial.PNG)
+
+Figure 1  :  Home UI
 
 #### 5.2.1.2 Sign Up Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignUp.PNG)
+
+Figure 2  :  Sign Up UI
 
 #### 5.2.1.3 Sign In Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignIn.PNG)
+
+Figure 3  :  Sign In UI
 
 #### 5.2.1.4 Library Member - Menu Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_Menu.PNG)
+
+Figure 4  :  Library Member - Menu UI
 
 #### 5.2.1.5 Library Member - Edit Profile Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_EditProfile.PNG)
+
+Figure 5  :  Library Member - Edit Profile UI
 
 #### 5.2.1.6 Library Member - List Libraries Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ListLibraries.PNG)
+
+Figure 6  :  Library Member - List Libraries UI
 
 #### 5.2.1.7 Library Member- Select Date and Time Slot Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_SelectDateandTimeSlot.PNG)
+
+Figure 7  :  Library Member - Choose Table UI
 
 #### 5.2.1.8 Library Member - Choose Table Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ChooseTable.PNG)
+
+Figure 8  :  Library Member - Choose Table UI
 
 #### 5.2.1.9 Library Member - List Reservation Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_ReservationList.PNG)
+
+Figure 9  :  Library Member - List Reservation UI
 
 #### 5.2.1.10 Library Member - QR Code Page 
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_QRCode.PNG)
+
+Figure 10  :  Library Member - QR Code UI
 
 #### 5.2.1.11 Library Member - Cancel Reservation Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_CancelReservation.PNG)
+
+Figure 11  :  Library Member - Cancel Reservation UI
 
 #### 5.2.1.12 Admin - Menu Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_Menu.PNG)
+
+Figure 12  :  Admin - Menu UI
 
 #### 5.2.1.13 Admin - List Libraries Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ListLibraries.PNG)
+
+Figure 13  :  Admin - List Libraries UI
 
 #### 5.2.1.14 Admin - Delete Library Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_DeleteLibrary.PNG)
+
+Figure 14  :  Admin - Change Library Status UI
 
 #### 5.2.1.15 Admin - Change Library Status Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ChangeLibraryStatus.PNG)
+
+Figure 15  :  Admin - Change Library Status UI
 
 #### 5.2.1.16 Admin - Add Library Page
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_AddLibrary.PNG)
 
-#### 5.2.1.17 Librarian - Menu
+Figure 16  :  Admin - Add Library UI
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+#### 5.2.1.17 Librarian - Menu Page
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Librarian_Menu.PNG)
+
+Figure 17  :  Librarian - Menu UI
 
 
 # 6.Process Design
@@ -231,15 +269,23 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ### 6.1.1 Library Member
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK------------------------------------------- part1-part2
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_LibraryMember1.jpeg)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_LibraryMember2.jpeg)
+
+Figure 18 - 19  :  Library Member Sequence Diagram
 
 ### 6.2.2 Librarian
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Sequence_Librarian.jpeg)
+
+Figure 20 :  Librarian Sequence Diagram
 
 ### 6.2.3 Admin
 
-// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Sequence_Admin.jpeg)
+
+Figure 21 :  Admin Sequence Diagram
 
 
 7.Database Design
