@@ -7,7 +7,7 @@ Burcu BİTER - 201512015
 
 Eda Gül SÜMER - 201611050
 
-Date: 25/12/2020
+Deadline: 25/12/2020
 
                                                  TABLE OF CONTENTS
 <!--Links-->
