@@ -40,9 +40,9 @@ Class Diagram: A modeling language that is used in the software development proc
 
 ## 1.4 References
 
-**[1]** IEEE Std 1016-1998, Recommended Practice for Software Design Description.
+**[**1**]** IEEE Std 1016-1998, Recommended Practice for Software Design Description.
  
-**[2]** IEEE Std 1058-1998, IEEE Standard for Software Project Management Plans.
+**[**2**]** IEEE Std 1058-1998, IEEE Standard for Software Project Management Plans.
 
 
 ## 1.5 Overview
