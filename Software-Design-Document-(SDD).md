@@ -10,6 +10,68 @@ Eda Gül SÜMER - 201611050
 Deadline: 25/12/2020
 
                                                  TABLE OF CONTENTS
+[1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#1-introduction)
+
+[1.1       Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#11-purpose)
+
+[1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#12-scope)
+
+[1.3 Definitions, Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#13-definitions-acronyms-abbreviations)
+
+[1.4 References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#14-references)
+[1.5 Overwiev](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#15-overview)
+[2.Design Considerations](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#2-design-considerations)
+[2.1 Application Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#21-application-design-approach)
+[2.1.1 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#211-class-diagram)
+
+
+[2.2 Activity Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#22-activity-diagrams)
+
+
+[2.2.1 View and Edit the Profile](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#221-view-and-edit-the-profile)
+
+[2.2.2 Make Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#222-make-reservation)
+[2.2.3 List - Cancel Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#223-listcancel-reservation)
+[2.2.4 Admin Add, Delete, Update Library](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#224-admin-add-delete-update-library)
+[2.3 Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#23-tools-used)
+[2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#24-constraints)
+[2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#25-assumptions-and-dependencies)
+[3.Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#3-architecture)
+[3.1 Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#31-software-architecture)
+
+[3.2 Hardware Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#32-hardware-architecture)
+[4. System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#4-system-interfaces)
+[4.1 External System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#4-system-interfaces)
+[5.User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5user-interface-design)
+[5.1 Navigation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#51-navigation)
+[5.2 Screen Definitions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52-screen-definitions)
+[5.2.1 Page descriptions](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#521-page-descriptions)
+[5.2.1.1 Home Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5211-home-page)
+[5.2.1.2 Sign Up Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5212-sign-up-page)
+[5.2.1.3 Sign In Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5213-sign-in-page)
+[5.2.1.4 Library Member - Menu Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5214-library-member---menu-page)
+[5.2.1.5 Library Member - Edit Profile Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5215-library-member---edit-profile-page)
+[5.2.1.6 Library Member - List Libraries Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5216-library-member---list-libraries-page)
+[5.2.1.7 Library Member- Select Date and Time Slot Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5217-library-member--select-date-and-time-slot-page)
+[5.2.1.8 Library Member - Choose Table Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5218-library-member---choose-table-page)
+[5.2.1.9 Library Member - List Reservation Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#5219-library-member---list-reservation-page)
+[5.2.1.10 Library Member - QR Code Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52110-library-member---qr-code-page)
+[5.2.1.11 Library Member - Cancel Reservation Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52111-library-member---cancel-reservation-page)
+[5.2.1.12 Admin - Menu Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52112-admin---menu-page)
+[5.2.1.13 Admin - List Libraries Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52113-admin---list-libraries-page)
+[5.2.1.14 Admin - Delete Library Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52114-admin---delete-library-page)
+[5.2.1.15 Admin - Change Library Status Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52115-admin---change-library-status-page)
+[5.2.1.16 Admin - Add Library Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#52116-admin---add-library-page)
+[5.2.1.17 Librarian - Menu Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Design-Document-(SDD)#52117-librarian---menu-page)
+[6.Process Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#6process-design)
+[6.1 Sequence Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#61-sequence-diagrams)
+[6.1.1 Library Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#611-library-member)
+[6.2.2 Librarian](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Design-Document-(SDD)#622-librarian)
+[6.2.3 Admin](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#623-admin)
+[7.Database Design]https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Design-Document-(SDD)#7database-design)
+[7.1 ER Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#71-er-diagram)
+[7.2 Database Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#72-database-diagram)
+
 
 
 
