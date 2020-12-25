@@ -39,6 +39,11 @@ Mobile Library Reservation System is a mobile application that allows people to 
 
 **Class Diagram:** A modeling language that is used in the software development process.
 
+**IEEE:** Institute of Electrics and Electronics Engineering
+
+**UML:** Unified Modeling Language
+
+**SRS:** Software Requirements Specifications
 
 ## 1.4 References
 
@@ -122,13 +127,14 @@ Creatly.com[3] is used for class diagram in section 2.1. lucidchart.com[4] is us
 
 ## 2.4 Constraints
 
-For the software development process specified in the references section, not only the software development team complies with the IEEE standard [1] [5] [6], but there are also rules governing the entire requirement process.
-The user can make a reservation up to 7 days in front of him / her.
+For the software development process specified in the references section, not only the software development team complies with the IEEE standard [1], but there are also rules governing the entire requirement process.
 
-The user can access and edit their own information.
+- The library members can make a reservation maximum 7 days in advance.
 
-Admin and librarian can view but not change users information.
+- The library member can access own information and edit own information.
 
+- Admin and librarian can view library member information but cannot change.
+ 
 All these issues are discussed in the sections below.
 
 ## 2.5 Assumptions and Dependencies
