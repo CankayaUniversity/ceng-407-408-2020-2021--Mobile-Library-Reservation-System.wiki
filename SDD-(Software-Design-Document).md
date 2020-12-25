@@ -15,28 +15,35 @@ Date: 25/12/2020
 
 
 # 1. Introduction
-This Software Design Descriptions (SDD) is a document that provides the details of how the software is built and how the hardware works properly along with the software. This report aims to inform and guide the user about the design of our software. The software design description and operating procedures of Online Library Reservation System mobile application will be presented in detail throughout the report.
+Software Design Descriptions (SDD)[1][2] is a document that provides the details of how the software is built and how the hardware works properly with the software. This report aims to inform and guide the software development team about the design of software. The software design description and operating procedures of Mobile Library Reservation System mobile application will be presented in detail throughout the report.
 
 ## 1.1. Purpose
-The purpose of our Online Library Reservation System software is that people can make reservations easily and quickly. None of us want to wait in the library for hours. The proposed software lists the libraries and provides the opportunity to check the occupancy rate and make reservations on mobile easily. In addition, the personal and confidential information of the users of our software will be protected against malicious factors. However, we hope to contribute to our users' fast and practical booking experience in the most user-friendly and convenient way for them.
+The purpose of developing the Mobile Library Reservation System is that people can make reservations easily and quickly. The proposed mobile application lists the libraries and provides the opportunity to check the occupancy rate and make reservations on mobile easily. We hope to contribute to our users' fast and practical booking experience in the most user-friendly and convenient way for them.
 
 ## 1.2 Scope
-Online Library Reservation System Mobile Application is an application that allows people to see the occupancy rate of any library they want and make reservations from any library without losing time. This SDD document contains full descriptions and features of this application. Using UML diagrams and use cases, the design of the whole project will be explained visually.
+Mobile Library Reservation System is a mobile application that allows people to see the occupancy rate of any library they want and make reservations from any library without losing time. This document contains full descriptions and features of this application. Using class diagrams, activity diagrams, sequence diagrams, ER diagram, database diagram and the design of user interfaces will be detailed in this document.
 
 ## 1.3 Definitions, Acronyms, Abbreviations
-USER: Any character that is yet to register to the system.
+User: Any character that is yet to register to the system.
 
-ADMIN: The character that supervised the system and id also a registered user himself/herself.
+Admin: The character that supervised the system and id also a registered user himself/herself.
 
-LIBRARIAN: The librarian is the person in the library who provides the environment for reading QR code.
+Librarian: The librarian is the person in the library who provides the environment for reading QR code.
 
-LIBRARY MEMBER: Any character that is registered to the system and thus, is able to benefit from the services of the system.
+Library Member: Any character that is registered to the system and thus, is able to benefit from the services of the system.
 
-QR CODE: Qr code is the code assigned to the person when the reservation is made. Code readers can be entered and exited.
+QR Code: Qr code is the code assigned to the person when the reservation is made. Code readers can be entered and exited.
 
-DATABASE: The database where the registered users of the system are stored with their personal information.
+Database: The database where the registered users of the system are stored with their personal information.
 
-UML DIAGRAM: A modeling language that is used in the software development process.
+Class Diagram: A modeling language that is used in the software development process.
+
+## 1.4 References
+
+**[1]** IEEE Std 1016-1998, Recommended Practice for Software Design Description.
+ 
+**[2]** IEEE Std 1058-1998, IEEE Standard for Software Project Management Plans.
+
 
 ## 1.5 Overview
 
@@ -114,6 +121,7 @@ All these issues are discussed in the sections below.
 
 Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 and iOS 14.3 .
 
+
 # 3. Architecture
 
 // RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
@@ -128,11 +136,13 @@ The application will have a serverless backend and can be accessed from Android 
 
 Devices that run on Android and iOS software need to have enough storage to operate the Library Reservation System Mobile Application.
 
+
 # 4. System Interfaces
 
 ## 4.1 External System Interfaces
 
 No external interfaces.
+
 
 # 5.User Interface Design
 
@@ -203,6 +213,41 @@ Since this application will be developed to be used on IOS and Android devices, 
 #### 5.2.1.15 Admin - Change Library Status Page
 
 // RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.16 Admin - Add Library Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.17 Librarian - Menu
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+
+# 6.Process Design
+
+## 6.1 Sequence Diagrams
+
+### 6.1.1 Library Member
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK------------------------------------------- part1-part2
+
+### 6.2.2 Librarian
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+### 6.2.3 Admin
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+
+7.Database Design
+
+
+
+
+
+
+
 
 
 
