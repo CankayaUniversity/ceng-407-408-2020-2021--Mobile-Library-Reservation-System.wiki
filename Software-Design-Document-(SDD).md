@@ -26,17 +26,17 @@ Deadline: 25/12/2020
 
 * [2.1 Application Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#21-application-design-approach)
 
-** [2.1.1 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#211-class-diagram)
+* * [2.1.1 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#211-class-diagram)
 
 * [2.2 Activity Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#22-activity-diagrams)
 
-** [2.2.1 View and Edit the Profile](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#221-view-and-edit-the-profile)
+* * [2.2.1 View and Edit the Profile](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#221-view-and-edit-the-profile)
 
-** [2.2.2 Make Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#222-make-reservation)
+* * [2.2.2 Make Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#222-make-reservation)
 
-** [2.2.3 List - Cancel Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#223-listcancel-reservation)
+* * [2.2.3 List - Cancel Reservation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#223-listcancel-reservation)
 
-** [2.2.4 Admin Add, Delete, Update Library](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#224-admin-add-delete-update-library)
+* * [2.2.4 Admin Add, Delete, Update Library](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#224-admin-add-delete-update-library)
 
 * [2.3 Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#23-tools-used)
 
