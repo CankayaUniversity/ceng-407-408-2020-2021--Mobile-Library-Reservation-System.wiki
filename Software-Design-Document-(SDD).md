@@ -72,7 +72,7 @@ Chapter 7 contains the design of the database.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.PNG)
 
-Figure 1 : Class Diagram
+                                 Figure 1 : Class Diagram
 
 The connections between the entities of the mobile application are shown in Figure 1. Library Member, Librarian and Admin are inherited from the User class because they are different characters that have some common properties. Also, they have different functions and common functions of their own. Reserved library, reservation date, time slot and table number are kept in reservation class. Each reservation has one QR code. The library class contains the name, address and capacity information of the libraries. Admin checks on the system whether the new library is added, the existing library is removed or the library is open / closed.
 
@@ -82,7 +82,7 @@ The connections between the entities of the mobile application are shown in Figu
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_EditProfile.jpeg)
 
-Figure 2 : View and Edit the Profile Activity Diagram
+                                 Figure 2 : View and Edit the Profile Activity Diagram
 
 Library Member can update his / her personal information by selecting the view profile option from the menu that appears after signing in.
 
@@ -92,7 +92,7 @@ After the Librarian sign in, he / she selects the list users option from the nex
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_MakeReservation.jpeg)
 
-Figure 3 : Make Reservation Activity Diagram
+                                 Figure 3 : Make Reservation Activity Diagram
 
 After signing in as a Library Member, it displays all libraries in the database by selecting the list library option from the menu option. After selecting the library, it reaches the list of available tables by selecting date and time slot. After choosing a table, it completes the process by saying Make Reservation.
 
@@ -102,7 +102,7 @@ If the process fails, a warning message is sent to the user and the Library Memb
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_ListReservation.jpeg)
 
-Figure 4 : List - Cancel Reservation Activity Diagram
+                                 Figure 4 : List - Cancel Reservation Activity Diagram
 
 After signing in as a Library Member, it displays all reservations by selecting the list reservation from the menu option. Library Member can cancel by selecting the reservation they want from the list. If this process is successful, a confirmation message is sent to Library Member. If the process is not successful, an error message is sent to the Library Member and the Library Member is redirected to the "List Reservation" page.
 
@@ -112,7 +112,7 @@ After the Librarian sign in, it displays all the reservations of the library whe
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_Admin.jpg)
 
-Figure 5 : Admin Add, Delete, Update Library Activity Diagram
+                                 Figure 5 : Admin Add, Delete, Update Library Activity Diagram
 
 After admin sign in, it reaches the menu page. Here, the admin can add a new library by selecting the Add library option from the menu option, or delete an existing library by selecting the delete option. Likewise, by clicking List Library from the menu option, it sorts the library list. The admin can change the status of the library he chooses here due to holidays or renovations. All changes made by admin are sent to all library members registered in the database via message.
 
