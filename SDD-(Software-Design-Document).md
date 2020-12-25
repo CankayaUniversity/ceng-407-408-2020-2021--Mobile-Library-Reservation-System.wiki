@@ -242,6 +242,14 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 7.Database Design
 
+## 7.1 ER Diagram
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+## 7.2 Database Diagram
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
 
 
 
