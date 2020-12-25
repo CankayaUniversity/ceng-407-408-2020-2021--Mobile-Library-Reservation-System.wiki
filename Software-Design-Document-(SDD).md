@@ -10,8 +10,7 @@ Eda Gül SÜMER - 201611050
 Deadline: 25/12/2020
 
                                                  TABLE OF CONTENTS
-<!--Links-->
-[Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Software-Design-Document-(SDD)#abstract)
+
 
 
 # 1. Introduction
