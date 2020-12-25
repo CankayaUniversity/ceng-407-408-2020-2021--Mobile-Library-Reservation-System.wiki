@@ -70,7 +70,7 @@ Chapter 7 contains the design of the database.
 
 ### 2.1.1 Class Diagram
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.png)
 
                                  Figure 1 : Class Diagram
 
