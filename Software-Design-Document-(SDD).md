@@ -12,11 +12,11 @@ Deadline: 25/12/2020
                                                  TABLE OF CONTENTS
 [1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#1-introduction)
 
-[1.1       Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#11-purpose)
+* [1.1       Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#11-purpose)
 
-[1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#12-scope)
+* [1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#12-scope)
 
-[1.3 Definitions, Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#13-definitions-acronyms-abbreviations)
+* [1.3 Definitions, Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#13-definitions-acronyms-abbreviations)
 
 [1.4 References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#14-references)
 
@@ -171,6 +171,8 @@ Figure 26: Sequence Diagram for Librarian
 Figure 27: Sequence Diagram for Admin
 
 Figure 28: ER Diagram for Mobile Library Reservation System
+
+Figure 29: Database for Application
 
 
 # 1. Introduction
