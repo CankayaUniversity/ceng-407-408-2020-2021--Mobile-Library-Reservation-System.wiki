@@ -51,16 +51,13 @@ Mobile Library Reservation System is a mobile application that allows people to 
 
 [2] IEEE Std 1058-1998, IEEE Standard for Software Project Management Plans.
 
-[3] "Creately" [Online]. Available: https://creately.com/. [Accessed: 21 December 2020].
+[3] "Creately" [Online]. Available: https://creately.com/. [Accessed: 22 December 2020].
 
-[4] "Lucidchart" [Online]. Available: https://lucidchart.com/. [Accessed: 21 December 2020].
+[4] "Lucidchart" [Online]. Available: https://lucidchart.com/. [Accessed: 24 December 2020].
 
 [5] "Figma" [Online]. Available: https://www.figma.com/. [Accessed: 21 December 2020].
 
-[6] "Drawio" [Online]. Available: https://app.diagrams.net/. [Accessed: 21 December 2020].
-
-Creatly.com[3] is used for class diagram in section 2.1. lucidchart.com[4] is used for activity diagram in section 2.2. Figma.com[5] is used for designing user interfaces in section 5.2.  Draw.io[6] is used for sequence diagram section 6.1 and database design in section 7.
-
+[6] "Draw.io" [Online]. Available: https://app.diagrams.net/. [Accessed: 22 December 2020].
 
 ## 1.5 Overview
 
