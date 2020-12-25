@@ -49,19 +49,19 @@ Class Diagram: A modeling language that is used in the software development proc
 
 ## 1.5 Overview
 
-Chapter 1 contains this document has served as an introduction to the software design description of our project.
+Chapter 1 contains an introduction to the software design description of the project.
 
-Chapter 2 contains problem that the project intends on resolving and the architecture of the system.
- 
-Chapter 3 contains on the block diagrams, which have been drawn based on the information gain that we have acquired throughout the Software Requirements Specification period of our project.
+Chapter 2 contains design considerations and design elements.
 
-Chapter 4 contains system Interfaces are provided.
- 
-Chapter 5 contains screen definitions are provided.
+Chapter 3 contains software and hardware architecture of the project.
 
-Chapter 6 contains  process design of the project is provided and  Each Use Case stated in the SRS Document will be provided.
+Chapter 4 contains system Interfaces.
 
-Chapter 7 contains describes Database Design.
+Chapter 5 contains design of user interface.
+
+Chapter 6 contains process design of the project and  sequence diagrams which will be provided in the SRS Document.
+
+Chapter 7 contains the design of the database.
 
 
 # 2. Design Considerations
@@ -249,6 +249,8 @@ Since this application will be developed to be used on IOS and Android devices, 
 // RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
 
 ## 7.2 Database Diagram
+
+
 
 // RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
 
