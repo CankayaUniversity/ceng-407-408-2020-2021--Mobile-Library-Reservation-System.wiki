@@ -40,7 +40,7 @@ Deadline: 25/12/2020
 
 * [2.3 Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#23-tools-used)
 
-*[2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#24-constraints)
+* [2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#24-constraints)
 
 * [2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/SDD-(Software-Design-Document)#25-assumptions-and-dependencies)
 
