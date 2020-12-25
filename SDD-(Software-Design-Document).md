@@ -246,7 +246,7 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ## 7.1 ER Diagram
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ER_Diagram.jpeg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ER_Diagram.JPG)
 
 Figure 22 : ER Diagram
 
