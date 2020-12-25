@@ -72,7 +72,7 @@ Chapter 7 contains the design of the database.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.PNG)
 
-Figure X : Class Diagram
+Figure 1 : Class Diagram
 
 The connections between the entities of the mobile application are shown in Figure 1. Library Member, Librarian and Admin are inherited from the User class because they are different characters that have some common properties. Also, they have different functions and common functions of their own. Reserved library, reservation date, time slot and table number are kept in reservation class. Each reservation has one QR code. The library class contains the name, address and capacity information of the libraries. Admin checks on the system whether the new library is added, the existing library is removed or the library is open / closed.
 
@@ -82,7 +82,7 @@ The connections between the entities of the mobile application are shown in Figu
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_EditProfile.jpeg)
 
-Figure X : View and Edit the Profile Activity Diagram
+Figure 2 : View and Edit the Profile Activity Diagram
 
 Library Member can update his / her personal information by selecting the view profile option from the menu that appears after signing in.
 
@@ -92,7 +92,7 @@ After the Librarian sign in, he / she selects the list users option from the nex
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_MakeReservation.jpeg)
 
-Figure X : Make Reservation Activity Diagram
+Figure 3 : Make Reservation Activity Diagram
 
 After signing in as a Library Member, it displays all libraries in the database by selecting the list library option from the menu option. After selecting the library, it reaches the list of available tables by selecting date and time slot. After choosing a table, it completes the process by saying Make Reservation.
 
@@ -102,7 +102,7 @@ If the process fails, a warning message is sent to the user and the Library Memb
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_ListReservation.jpeg)
 
-Figure X : List - Cancel Reservation Activity Diagram
+Figure 4 : List - Cancel Reservation Activity Diagram
 
 After signing in as a Library Member, it displays all reservations by selecting the list reservation from the menu option. Library Member can cancel by selecting the reservation they want from the list. If this process is successful, a confirmation message is sent to Library Member. If the process is not successful, an error message is sent to the Library Member and the Library Member is redirected to the "List Reservation" page.
 
@@ -112,13 +112,13 @@ After the Librarian sign in, it displays all the reservations of the library whe
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_Admin.jpg)
 
-Figure X : Admin Add, Delete, Update Library Activity Diagram
+Figure 5 : Admin Add, Delete, Update Library Activity Diagram
 
 After admin sign in, it reaches the menu page. Here, the admin can add a new library by selecting the Add library option from the menu option, or delete an existing library by selecting the delete option. Likewise, by clicking List Library from the menu option, it sorts the library list. The admin can change the status of the library he chooses here due to holidays or renovations. All changes made by admin are sent to all library members registered in the database via message.
 
 ## 2.3 Tools Used
 
-/////// DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+Creatly.com[3] is used for class diagram in section 2.1. lucidchart.com[4] is used for activity diagram in section 2.2. Figma.com[5] is used for designing user interfaces in section 5.2.  Draw.io[6] is used for sequence diagram section 6.1 and database design in section 7.
 
 ## 2.4 Constraints
 
@@ -140,7 +140,7 @@ Every user of this application must have the appropriate software and hardware c
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Architecture.png)
 
-Figure X : Architecture Design
+Figure 6 : Architecture Design
 
 ## 3.1 Software Architecture
 
@@ -174,103 +174,103 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Initial.PNG)
 
-Figure 1  :  Home UI
+Figure 7  :  Home UI
 
 #### 5.2.1.2 Sign Up Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignUp.PNG)
 
-Figure 2  :  Sign Up UI
+Figure 8  :  Sign Up UI
 
 #### 5.2.1.3 Sign In Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignIn.PNG)
 
-Figure 3  :  Sign In UI
+Figure 9  :  Sign In UI
 
 #### 5.2.1.4 Library Member - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_Menu.PNG)
 
-Figure 4  :  Library Member - Menu UI
+Figure 10  :  Library Member - Menu UI
 
 #### 5.2.1.5 Library Member - Edit Profile Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_EditProfile.PNG)
 
-Figure 5  :  Library Member - Edit Profile UI
+Figure 11 :  Library Member - Edit Profile UI
 
 #### 5.2.1.6 Library Member - List Libraries Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ListLibraries.PNG)
 
-Figure 6  :  Library Member - List Libraries UI
+Figure 12 :  Library Member - List Libraries UI
 
 #### 5.2.1.7 Library Member- Select Date and Time Slot Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_SelectDateandTimeSlot.PNG)
 
-Figure 7  :  Library Member- Select Date and Time Slot UI
+Figure 13  :  Library Member- Select Date and Time Slot UI
 
 #### 5.2.1.8 Library Member - Choose Table Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ChooseTable.PNG)
 
-Figure 8  :  Library Member - Choose Table UI
+Figure 14  :  Library Member - Choose Table UI
 
 #### 5.2.1.9 Library Member - List Reservation Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_ReservationList.PNG)
 
-Figure 9  :  Library Member - List Reservation UI
+Figure 15  :  Library Member - List Reservation UI
 
 #### 5.2.1.10 Library Member - QR Code Page 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_QRCode.PNG)
 
-Figure 10  :  Library Member - QR Code UI
+Figure 16  :  Library Member - QR Code UI
 
 #### 5.2.1.11 Library Member - Cancel Reservation Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_CancelReservation.PNG)
 
-Figure 11  :  Library Member - Cancel Reservation UI
+Figure 17  :  Library Member - Cancel Reservation UI
 
 #### 5.2.1.12 Admin - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_Menu.PNG)
 
-Figure 12  :  Admin - Menu UI
+Figure 18  :  Admin - Menu UI
 
 #### 5.2.1.13 Admin - List Libraries Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ListLibraries.PNG)
 
-Figure 13  :  Admin - List Libraries UI
+Figure 19  :  Admin - List Libraries UI
 
 #### 5.2.1.14 Admin - Delete Library Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_DeleteLibrary.PNG)
 
-Figure 14  :  Admin - Delete Library Status UI
+Figure 20  :  Admin - Delete Library Status UI
 
 #### 5.2.1.15 Admin - Change Library Status Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ChangeLibraryStatus.PNG)
 
-Figure 15  :  Admin - Change Library Status UI
+Figure 21  :  Admin - Change Library Status UI
 
 #### 5.2.1.16 Admin - Add Library Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_AddLibrary.PNG)
 
-Figure 16  :  Admin - Add Library UI
+Figure 22  :  Admin - Add Library UI
 
 #### 5.2.1.17 Librarian - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Librarian_Menu.PNG)
 
-Figure 17  :  Librarian - Menu UI
+Figure 23  :  Librarian - Menu UI
 
 
 # 6.Process Design
@@ -283,19 +283,19 @@ Figure 17  :  Librarian - Menu UI
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_LibraryMember2.jpeg)
 
-Figure 18 - 19  :  Library Member Sequence Diagram
+Figure 24-25  :  Library Member Sequence Diagram
 
 ### 6.2.2 Librarian
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_Librarian.jpeg)
 
-Figure 20 :  Librarian Sequence Diagram
+Figure 26 :  Librarian Sequence Diagram
 
 ### 6.2.3 Admin
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Sequence_Admin.jpeg)
 
-Figure 21 :  Admin Sequence Diagram
+Figure 27 :  Admin Sequence Diagram
 
 
 7.Database Design
@@ -304,13 +304,13 @@ Figure 21 :  Admin Sequence Diagram
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ER_Diagram.JPG)
 
-Figure 22 : ER Diagram
+Figure 28 : ER Diagram
 
 ## 7.2 Database Diagram
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/DB_Diagram.jpeg)
 
-Figure 23 : Database Diagram
+Figure 29 : Database Diagram
 
 
 
