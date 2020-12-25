@@ -40,7 +40,19 @@ UML DIAGRAM: A modeling language that is used in the software development proces
 
 ## 1.5 Overview
 
+Chapter 1 contains this document has served as an introduction to the software design description of our project.
 
+Chapter 2 contains problem that the project intends on resolving and the architecture of the system.
+ 
+Chapter 3 contains on the block diagrams, which have been drawn based on the information gain that we have acquired throughout the Software Requirements Specification period of our project.
+
+Chapter 4 contains system Interfaces are provided.
+ 
+Chapter 5 contains screen definitions are provided.
+
+Chapter 6 contains  process design of the project is provided and  Each Use Case stated in the SRS Document will be provided.
+
+Chapter 7 contains describes Database Design.
 
 
 # 2. Design Considerations
@@ -101,6 +113,106 @@ All these issues are discussed in the sections below.
 ## 2.5 Assumptions and Dependencies
 
 Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 and iOS 14.3 .
+
+# 3. Architecture
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+## 3.1 Software Architecture
+
+MLRS Mobile Application software will be designed according to the Figure 1.
+
+The application will have a serverless backend and can be accessed from Android and iOS software-based devices. The database can hold 380 AWEB members’ information which includes their personal, business information, and their CVs.
+
+## 3.2 Hardware Architecture
+
+Devices that run on Android and iOS software need to have enough storage to operate the Library Reservation System Mobile Application.
+
+# 4. System Interfaces
+
+## 4.1 External System Interfaces
+
+No external interfaces.
+
+# 5.User Interface Design
+
+## 5.1 Navigation
+
+Since this application will be developed to be used on IOS and Android devices, the application must be downloaded from Play Store or App Store. The user interfaces of the application will be discussed in more detail in section 5.2 .
+
+## 5.2 Screen Definitions
+
+### 5.2.1 Page descriptions
+
+#### 5.2.1.1 Home Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.2 Sign Up Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.3 Sign In Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.4 Library Member - Menu Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.5 Library Member - Edit Profile Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.6 Library Member - List Libraries Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.7 Library Member- Select Date and Time Slot Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.8 Library Member - Choose Table Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.9 Library Member - List Reservation Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.10 Library Member - QR Code Page 
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.11 Library Member - Cancel Reservation Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.12 Admin - Menu Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.13 Admin - List Libraries Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.14 Admin - Delete Library Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+#### 5.2.1.15 Admin - Change Library Status Page
+
+// RESIM DOLDURULACAKKKKKKKKKKKKKKKKKKKK-------------------------------------------
+
+
+
+
+
+
+
+
+
+
 
 
 
