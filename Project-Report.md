@@ -338,7 +338,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 **Process:** It is checked whether there is a user with this mail address in the database. If this email address is not available in the database, the new user information is saved in the database. This process cannot be completed if the email address is already registered in the database.
 
-**Output: **The warning that the registration is successful or there is a registered user is returned.
+**Output:** The warning that the registration is successful or there is a registered user is returned.
 
 ##### 3.3.2.1.2 Sign In Function
 
