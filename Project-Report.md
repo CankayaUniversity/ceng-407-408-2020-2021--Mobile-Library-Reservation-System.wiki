@@ -22,6 +22,8 @@ Deadline: 05/01/2021
                                  TABLE OF CONTENTS
 
 
+
+***
                                   LIST OF FIGURES
 
 Figure 1: Flow for Library Member
