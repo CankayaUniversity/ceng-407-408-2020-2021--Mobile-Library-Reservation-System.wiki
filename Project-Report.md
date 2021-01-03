@@ -114,5 +114,19 @@ UTS is the official iOS mobile application for the Indian railways. With this ap
 
 The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of QR codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
 
+## 2.4. CONCLUSION 
+There are reservation systems for many different sectors in our country and in the world. In our project, we specifically based the online library reservation system because we think there is a need in this domain. The library is the most preferred place for people to study. We will develop a mobile library reservation system to make it easier for people to access the library. Nowadays, libraries are entered by reading cards. These cards are required to be removed periodically and sometimes the cards can be lost. In order to solve these issues, our system helps people to go to the library with a single click with the qr code sent to their phone after booking. Thus, by turning the card problem into mobile, we avoid a hassle. Thanks to this reservation system, people will not have to wait in line for hours to enter the library. Through the mobile application, reservations can be made from the desired hall regardless of time and place. We have added the reward system to our reservation system in order to prevent abuse. People can cancel their reservation or write a note in case of being late. In this way, we aim to save time and provide great convenience to users by integrating mobile application and QR code usage.
+
+
+# 3.SOFTWARE REQUIREMENT SPECIFICATION
+
+## 3.1. INTRODUCTION 
+The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
+
+### 3.1.1. Purpose 
+This document provides a technical description of all software requirements of the Mobile Library Reservation System. The document will not only define the product functions, user interfaces, product functions, user characteristics, system constraints, and specific system requirements, but also serve as a basis for the Software Design Document that will be prepared according to IEEE 830 [1]. This SRS is prepared to establish communication between the acquirers, users (Admin, Librarian, Library Members), and the software development team.
+
+
+
 
 
