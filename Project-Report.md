@@ -4,12 +4,10 @@
 
 
 ***
-                             ##  Cankaya University
-
-                         ## Computer Engineering Department 
+##  Cankaya University
+## Computer Engineering Department 
 ***
-
-			        ### Prepared By:
+### Prepared By:
 
 * Beyza YÜKSEL - 201611066
 
@@ -17,7 +15,8 @@
 
 * Eda Gül SÜMER - 201611050
 
-                                   ### Advisor:
+### Advisor:
+
 * DR. SERDAR ARSLAN
 
 Deadline: 05/01/2021
