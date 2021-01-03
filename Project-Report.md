@@ -594,6 +594,12 @@ The product will be specially designed for mobile phones. It will be supported b
 No other requirements.
 
 
+# 4. SOFTWARE DESIGN DOCUMENT
+
+## 4.1. INTRODUCTION
+
+
+
 
 
 
