@@ -195,26 +195,26 @@ This screen is accessed by clicking the "Sign In" button. On this screen, users 
 
 ##### 3.2.1.2.4 Menu Screen for All User Types
 
-###### A) Menu Screen For Library Member
+##### A) Menu Screen For Library Member
 
 Library members can access this screen by logging in from the "Sign In" screen. On this screen, there is a menu for users registered to the library. In this menu, the following options are available for the user.
 - View User Profile
 - List Libraries
 - View All Reservations
 
-####### User Profile Screen
+###### User Profile Screen
 
 Users can access this screen by clicking the "View Profile" on the menu screen. This screen contains information entered by users on the "Sign Up" screen. Users can change their information on this screen.
 
-####### Reservation Screen
+###### Reservation Screen
 
 Users can access this screen by clicking on the "List Libraries" on the menu screen. After selecting the library they want, they filter the study desks with date and time slots. After the user chooses the study desk, the reservation process is completed. If the user's reservation is successful, an information message is sent to the user and a special QR code is created for this reservation on this screen. The user can enter the library by scanning this code into the system at the library entrance where the reservation is made.
 
-####### View All Reservations Screen
+###### View All Reservations Screen
 
 Users can access this screen by clicking on the option to "View All Reservations" on the main screen. Users can see their list of all reservations and cancel their created reservations. In order to cancel the reservation, there is a "Cancel Reservation" button next to the reservation. The reservation system will be closed for 10 days from the library for users who do not make any 3 reservations within the scope of the penalty system.
 
-###### B) Menu Screen For Admin
+##### B) Menu Screen For Admin
 
 Admin can access this screen by logging in from the "Sign In" screen. There are the following options on the Admin's menu screen.
 - Deleting the library from the system
@@ -222,7 +222,7 @@ Admin can access this screen by logging in from the "Sign In" screen. There are 
 - Viewing library lists
 - Changing library availability statuses
 
-###### C) Menu Screen For Librarian
+##### C) Menu Screen For Librarian
 
 Librarians can access this screen by logging in from the "Sign In" screen. The following options are available on the librarian's menu screen.
 - View All Reservations in the Library
