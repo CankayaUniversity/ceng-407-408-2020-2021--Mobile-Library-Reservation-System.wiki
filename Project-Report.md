@@ -700,7 +700,7 @@ After the admin signs in, it reaches the Menu page. Here, the admin can add a ne
 
 ### 4.2.3 Tools Used
 
-Creatly.com[3] is used for class diagram in section 2.1. lucidchart.com[4] is used for activity diagram in section 2.2. Figma.com[5] is used for designing user interfaces in section 5.2.  Draw.io[6] is used for sequence diagram section 6.1 and database design in section 7.
+Creatly.com[18] is used for class diagram in section 2.1. lucidchart.com[19] is used for activity diagram in section 2.2. Figma.com[20] is used for designing user interfaces in section 5.2.  Draw.io[21] is used for sequence diagram section 6.1 and database design in section 7.
 
 ### 4.2.4 Constraints
 
@@ -716,10 +716,10 @@ All these issues are discussed in the sections below.
 
 ### 4.2.5 Assumptions and Dependencies
 
-Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 and iOS 14.3 .
+Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 and iOS 14.3.
 
 
-## 4.3. Architecture
+## 4.3. ARCHITECTURE
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Architecture.png)
 
@@ -734,18 +734,18 @@ MLRS Mobile Application software will be designed according to Figure 6. The app
 Devices that run on Android and IOS software need to have enough storage to operate the Library Reservation System Mobile Application and a QR code reader in the library.
 
 
-## 4.4. System Interfaces
+## 4.4. SYSTEM INTERFACES
 
-## 4.1 External System Interfaces
+### 4.4.1 External System Interfaces
 
-No external interfaces.
+There is no external system interface.
 
 
-## 4.5.User Interface Design
+## 4.5..USER INTERFACE DESIGN
 
 ### 4.5.1 Navigation
 
-Since this application will be developed to be used on IOS and Android devices, the application must be downloaded from Play Store or App Store. The user interfaces of the application will be discussed in more detail in section 5.2 .
+Since this application will be developed to be used on IOS and Android devices, the application must be downloaded from Play Store or App Store. The user interfaces of the application will be discussed in more detail in section 5.2.
 
 ### 4.5.2 Screen Definitions
 
