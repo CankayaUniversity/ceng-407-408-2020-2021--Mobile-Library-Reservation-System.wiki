@@ -124,7 +124,7 @@ There are reservation systems for many different sectors in our country and in t
 The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
 
 ### 3.1.1. Purpose 
-This document provides a technical description of all software requirements of the Mobile Library Reservation System. The document will not only define the product functions, user interfaces, product functions, user characteristics, system constraints, and specific system requirements, but also serve as a basis for the Software Design Document that will be prepared according to IEEE 830 [1]. This SRS is prepared to establish communication between the acquirers, users (Admin, Librarian, Library Members), and the software development team.
+This document provides a technical description of all software requirements of the Mobile Library Reservation System. The document will not only define the product functions, user interfaces, product functions, user characteristics, system constraints, and specific system requirements, but also serve as a basis for the Software Design Document that will be prepared according to IEEE 830 **[15]** . This SRS is prepared to establish communication between the acquirers, users (Admin, Librarian, Library Members), and the software development team.
 
 ### 3.1.2 Scope
 
@@ -597,7 +597,7 @@ No other requirements.
 # 4. SOFTWARE DESIGN DOCUMENT
 
 ## 4.1. INTRODUCTION
-Software Design Descriptions (SDD)[1][2] is a document that provides the details of how the software is built and how the hardware works properly with the software. This report aims to inform and guide the software development team about the design of software. The software design description and operating procedures of Mobile Library Reservation System mobile application will be presented in detail throughout the report.
+Software Design Descriptions (SDD) **[16]** **[17]** is a document that provides the details of how the software is built and how the hardware works properly with the software. This report aims to inform and guide the software development team about the design of software. The software design description and operating procedures of Mobile Library Reservation System mobile application will be presented in detail throughout the report.
 
 ### 4.1.1. Purpose
 The purpose of developing the Mobile Library Reservation System is that people can make reservations easily and quickly. The proposed mobile application lists the libraries and provides the opportunity to check the occupancy rate and make reservations on mobile easily. We hope to contribute to our users' fast and practical booking experience in the most user-friendly and convenient way for them.
@@ -652,7 +652,7 @@ Chapter 7 contains the design of the database.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ClassDiagram.png)
 
-                                 Figure 1 : Class Diagram
+                                 Figure 19 : Class Diagram
 
 The connections between the entities of the mobile application are shown in Figure 1. Library Member, Librarian and Admin are inherited from the User class because they are different characters that have some common properties. Also, they have different functions and common functions of their own. Reserved library, reservation date, time slot and table number are kept in reservation class. Each reservation has one QR code. The library class contains the name, address and capacity information of the libraries. Admin checks on the system whether the new library is added, the existing library is removed or the library is open / closed.
 
@@ -662,7 +662,7 @@ The connections between the entities of the mobile application are shown in Figu
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_EditProfile.jpeg)
 
-                                 Figure 2 : View and Edit the Profile Activity Diagram
+                                 Figure 20 : View and Edit the Profile Activity Diagram
 
 Library members can update their own personal information by selecting the view profile option from the menu that appears after signing in.
 
@@ -673,7 +673,7 @@ After the librarian signs in, selects the list users option from the next menu. 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_MakeReservation.jpeg)
 
-                                 Figure 3 : Make Reservation Activity Diagram
+                                 Figure 21 : Make Reservation Activity Diagram
 
 After signing in as a library member,  the library member displays all libraries in the database by selecting the list library option from the Menu page. After selecting the library, it reaches the list of available tables by selecting date and time slot. After choosing a table, it completes the process by saying Make Reservation.
 If the process fails, a warning message is sent to the user and the library member is directed to the List Library page. If the transaction is successful, a QR code specific to the reservation is generated by the system. The details of the reservation are sent to the library member and librarian by the system
@@ -683,7 +683,7 @@ If the process fails, a warning message is sent to the user and the library memb
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_ListReservation.jpeg)
 
-                                 Figure 4 : List - Cancel Reservation Activity Diagram
+                                 Figure 22 : List - Cancel Reservation Activity Diagram
 
 After signing in as a library member, the library member displays all reservations by selecting the list reservation from the Menu page. Library members can cancel by selecting the reservation they want from the list. If this process is successful, a confirmation message is sent to library members. If the process is not successful, an error message is sent to the library member and the library member is redirected to the List Reservation page.
 
@@ -694,7 +694,7 @@ After the librarian signs in, the librarian displays all the reservations of the
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ActivityDiagram_Admin.jpg)
 
-                                 Figure 5 : Admin Add, Delete, Update Library Activity Diagram
+                                 Figure 23 : Admin Add, Delete, Update Library Activity Diagram
 
 After the admin signs in, it reaches the Menu page. Here, the admin can add a new library by selecting the Add library option from the Menu page, or delete an existing library by selecting the Delete Library option. Likewise, by clicking List Library from the Menu page, it sorts the library list. The admin can change the status of the library he chooses here due to holidays or renovations. All changes made by admin are sent to all library members registered in the database via message.
 
@@ -723,7 +723,7 @@ Every user of this application must have the appropriate software and hardware c
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Architecture.png)
 
-                                 Figure 6 : Architecture Design
+                                 Figure 24 : Architecture Design
 
 ### 4.3.1 Software Architecture
 
@@ -755,103 +755,103 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Initial.PNG)
 
-                                 Figure 7  :  Home UI
+                                 Figure 25  :  Home UI
 
 ##### 4.5.2.1.2 Sign Up Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignUp.PNG)
 
-                                 Figure 8  :  Sign Up UI
+                                 Figure 26  :  Sign Up UI
 
 ##### 4.5.2.1.3 Sign In Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_SignIn.PNG)
 
-                                 Figure 9  :  Sign In UI
+                                 Figure 27  :  Sign In UI
 
 ##### 4.5.2.1.4 Library Member - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_Menu.PNG)
 
-                                 Figure 10  :  Library Member - Menu UI
+                                 Figure 28  :  Library Member - Menu UI
 
 ##### 4.5.2.1.5 Library Member - Edit Profile Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_EditProfile.PNG)
 
-                                 Figure 11 :  Library Member - Edit Profile UI
+                                 Figure 29 :  Library Member - Edit Profile UI
 
 ##### 4.5.2.1.6 Library Member - List Libraries Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ListLibraries.PNG)
 
-                                 Figure 12 :  Library Member - List Libraries UI
+                                 Figure 30 :  Library Member - List Libraries UI
 
 ##### 4.5.2.1.7 Library Member- Select Date and Time Slot Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_SelectDateandTimeSlot.PNG)
 
-                                 Figure 13  :  Library Member- Select Date and Time Slot UI
+                                 Figure 31  :  Library Member- Select Date and Time Slot UI
 
 ##### 4.5.2.1.8 Library Member - Choose Table Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_MakeReservation_ChooseTable.PNG)
 
-                                 Figure 14  :  Library Member - Choose Table UI
+                                 Figure 32  :  Library Member - Choose Table UI
 
 ##### 4.5.2.1.9 Library Member - List Reservation Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_ReservationList%20.PNG)
 
-                                 Figure 15  :  Library Member - List Reservation UI
+                                 Figure 33  :  Library Member - List Reservation UI
 
 ##### 4.5.2.1.10 Library Member - QR Code Page 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_QRCode.PNG)
 
-                                 Figure 16  :  Library Member - QR Code UI
+                                 Figure 34  :  Library Member - QR Code UI
 
 ##### 4.5.2.1.11 Library Member - Cancel Reservation Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_LibraryMember_CancelReservation.PNG)
 
-                                 Figure 17  :  Library Member - Cancel Reservation UI
+                                 Figure 35  :  Library Member - Cancel Reservation UI
 
 ##### 4.5.2.1.12 Admin - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_Menu.PNG)
 
-                                 Figure 18  :  Admin - Menu UI
+                                 Figure 36  :  Admin - Menu UI
 
 ##### 4.5.2.1.13 Admin - List Libraries Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ListLibraries.PNG)
 
-                                 Figure 19  :  Admin - List Libraries UI
+                                 Figure 37  :  Admin - List Libraries UI
 
 ##### 4.5.2.1.14 Admin - Delete Library Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_DeleteLibrary.PNG)
 
-                                 Figure 20  :  Admin - Delete Library Status UI
+                                 Figure 38  :  Admin - Delete Library Status UI
 
 ##### 4.5.2.1.15 Admin - Change Library Status Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_ChangeLibraryStatus.PNG)
 
-                                 Figure 21  :  Admin - Change Library Status UI
+                                 Figure 39  :  Admin - Change Library Status UI
 
 ##### 4.5.2.1.16 Admin - Add Library Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Admin_AddLibrary.PNG)
 
-                                 Figure 22  :  Admin - Add Library UI
+                                 Figure 40  :  Admin - Add Library UI
 
 ##### 4.5.2.1.17 Librarian - Menu Page
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Librarian_Menu.PNG)
 
-                                 Figure 23  :  Librarian - Menu UI
+                                 Figure 41  :  Librarian - Menu UI
 
 
 ## 4.6.Process Design
@@ -864,19 +864,19 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_LibraryMember2.jpeg)
 
-                                 Figure 24-25  :  Library Member Sequence Diagram
+                                 Figure 42-43  :  Library Member Sequence Diagram
 
 #### 4.6.2.2 Librarian
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SequenceDiagram_Librarian.jpeg)
 
-                                 Figure 26 :  Librarian Sequence Diagram
+                                 Figure 44 :  Librarian Sequence Diagram
 
 #### 4.6.2.3 Admin
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Sequence_Admin.jpeg)
 
-                                 Figure 27 :  Admin Sequence Diagram
+                                 Figure 45 :  Admin Sequence Diagram
 
 
 ## 4.7.Database Design
@@ -885,13 +885,13 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ER_Diagram.JPG)
 
-                                 Figure 28 : ER Diagram
+                                 Figure 46 : ER Diagram
 
 ### 4.7.2 Database Diagram
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/DB_Diagram.jpeg)
 
-                                 Figure 29 : Database Diagram
+                                 Figure 47 : Database Diagram
 
 
 # 5.CONCLUSION          **************
