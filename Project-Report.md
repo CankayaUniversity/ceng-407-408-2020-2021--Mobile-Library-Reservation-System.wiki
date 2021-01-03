@@ -22,52 +22,98 @@ Deadline: 05/01/2021
                                  TABLE OF CONTENTS
 
 
-LIST OF FIGURES
+                                  LIST OF FIGURES
+
 Figure 1: Flow for Library Member
+
 Figure 2: Flow for Librarian
+
 Figure 3: Flow for Admin
+
 Figure 4: Sign Up Use Case
+
 Figure 5: Sign In Use Case
+
 Figure 6: Sign Out Use Case
+
 Figure 7: Send Message Use Case
+
 Figure 8: List Libraries Use Case
+
 Figure 9: Select Date and Time Slot Use Case
+
 Figure 10: List Reservation Use Case
+
 Figure 11: Cancel Reservation Use Case
+
 Figure 12: Change Account Details Use Case
+
 Figure 13: Make ReservationUse Case
+
 Figure 14: QR Code Use Case
+
 Figure 15: List Users Use Case
+
 Figure 16: Add Library Use Case
+
 Figure 17: Delete Library Use Case
+
 Figure 18: Change Library Status Use Case
+
 Figure 19 : Class Diagram
+
 Figure 20 : View and Edit the Profile Activity Diagram
+
 Figure 21 : Make Reservation Activity Diagram
+
 Figure 22 : List - Cancel Reservation Activity Diagram
+
 Figure 23 : Admin Add, Delete, Update Library Activity Diagram
+
 Figure 24: Architecture Design
+
 Figure 25:  Home UI
+
 Figure 26:  Sign Up UI
+
 Figure 27:  Sign In UI
+
 Figure 28:  Library Member - Menu UI
+
 Figure 29:  Library Member - Edit Profile UI
+
 Figure 30:  Library Member - List Libraries UI
+
 Figure 31:  Library Member- Select Date and Time Slot UI
+
 Figure 32:  Library Member - Choose Table UI
+
 Figure 33:  Library Member - List Reservation UI
+
 Figure 34:  Library Member - QR Code UI
+
 Figure 35:  Library Member - Cancel Reservation UI
+
 Figure 36:  Admin - Menu UI
+
 Figure 37:  Admin - List Libraries UI
+
 Figure 38:  Admin - Delete Library Status UI
+
 Figure 39:  Admin - Change Library Status UI
+
 Figure 40:  Admin - Add Library UI
+
 Figure 41:  Librarian - Menu UI
-Figure 42-43  :  Library Member Sequence Diagram
+
+Figure 42-43:  Library Member Sequence Diagram
+
 Figure 44:  Librarian Sequence Diagram
+
 Figure 45:  Admin Sequence Diagram
+
 Figure 46: ER Diagram
+
 Figure 47: Database Diagram
 
 
