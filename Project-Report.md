@@ -38,6 +38,7 @@ By examining these previous projects, we conducted our work by observing what we
 
 
 ##  1.4. CONTRIBUTION    ********
+This software system will perform easy library reservation by reading qr code. With the easy-to-use user interface of the system, the user can choose the library they want, and easily create a reservation by choosing the time zone and table they want. Then, with the qr code assigned to it, it can provide input and output without cardless time loss. This system allows working environment in the library.
 
 # 2. LITERATURE SEARCH
 ## 2.1. INTRODUCTION
