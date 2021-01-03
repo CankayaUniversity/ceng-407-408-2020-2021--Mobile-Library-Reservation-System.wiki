@@ -1,22 +1,26 @@
-## Project Report
+# Project Report
 
-## Mobile Library Reservation System
+# Mobile Library Reservation System
 
-                                 Cankaya University
 
-                           Computer Engineering Department   
+***
+
+                                ##  Cankaya University
+
+                           ##  Computer Engineering Department 
+***
 
 
 			             Prepared By:
 
-Beyza YÜKSEL - 201611066
+* Beyza YÜKSEL - 201611066
 
-Burcu BİTER - 201512015
+* Burcu BİTER - 201512015
 
-Eda Gül SÜMER - 201611050
+* Eda Gül SÜMER - 201611050
 
                                         Advisor:
-DR. SERDAR ARSLAN
+* DR. SERDAR ARSLAN
 
 Deadline: 05/01/2021
 
