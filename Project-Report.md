@@ -121,13 +121,6 @@ Figure 47: Database Diagram
 ##  1.1. PROBLEM STATEMENT  
 There is a reservation system in many areas of the world. The reservation systems in the library area are generally specific to that library. When people want to enter libraries, libraries are often full and people have to wait for the library to be empty. Since libraries are quiet and convenient to work, they are preferred by most people, and there are rows in front of the library. This event also creates a waste of time. The MLRS application prevents waste of time and enables people to easily make reservations and enter the library without waiting in line.
 
-##  1.2. RELATED WORKS
-There are projects that bear the characteristics of our project in different countries of the world and for different sectors .
-
-Online Hotel Reservation System, Development of Online Bus Ticket Reservation System for Transportation Service in Nigeria, Student Attendance System Using QR Code vb.
-
-By examining these previous projects, we conducted our work by observing what we can add to our project, the main ideas in the current projects and how we can continue with these projects. You can see the four main projects similar to our project below.
-
 ##  1.3. SOLUTION STATEMENT   ********
 
 
