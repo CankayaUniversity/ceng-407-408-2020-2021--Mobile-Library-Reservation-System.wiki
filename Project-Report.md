@@ -53,7 +53,7 @@ Date: 05/01/2021
 * [3.2. OVERALL DESCRIPTION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#32-overall-description)
 
-* [3.3 Specific Requirements
+* [3.3 SPECIFIC REQUIREMENTS
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#33-specific-requirements)
 
 [4. SOFTWARE DESIGN DOCUMENT
@@ -62,7 +62,7 @@ Date: 05/01/2021
 * [4.1. INTRODUCTION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#41-introduction)
 
-* [4.2. Design Considerations
+* [4.2. DESIGN CONSIDERATIONS
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#42-design-considerations)
 
 * [ 4.3. ARCHITECTURE
@@ -74,10 +74,10 @@ Date: 05/01/2021
 * [4.5.USER INTERFACE DESIGN
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#44-system-interfaces)
 
-* [ 4.6.Process Design
+* [ 4.6.PROCESS DESIGN
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#46process-design)
 
-* [4.7.Database Design
+* [4.7.DATABASE DESIGN
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
 
 [ 5.CONCLUSION
@@ -189,10 +189,10 @@ Figure 47: Database Diagram
 ##  1.1. PROBLEM STATEMENT  
 There is a reservation system in many areas of the world. The reservation systems in the library area are generally specific to that library. When people want to enter libraries, libraries are often full and people have to wait for the library to be empty. Since libraries are quiet and convenient to work, they are preferred by most people, and there are rows in front of the library. This event also creates a waste of time. The MLRS application prevents waste of time and enables people to easily make reservations and enter the library without waiting in line.
 
-##  1.3. SOLUTION STATEMENT   ********
+##  1.2. SOLUTION STATEMENT   ********
 
 
-##  1.4. CONTRIBUTION    ********
+##  1.3. CONTRIBUTION    ********
 This software system will perform easy library reservation by reading qr code. With the easy-to-use user interface of the system, the user can choose the library they want, and easily create a reservation by choosing the time zone and table they want. Then, with the qr code assigned to it, it can provide input and output without cardless time loss. This system allows working environment in the library.
 
 # 2. LITERATURE SEARCH
@@ -470,7 +470,7 @@ Each assigned QR code is personal and cannot be assigned to someone else.
 
 QR code check should be done by manually or by another hardware at the library. 
 
-## 3.3 Specific Requirements  
+## 3.3 SPECIFIC REQUIREMENTS  
 
 ### 3.3.1 External Interface Requirements   
 
@@ -800,7 +800,7 @@ Chapter 6 contains process design of the project and  sequence diagrams which wi
 Chapter 7 contains the design of the database.
 
 
-## 4.2. Design Considerations
+## 4.2. DESIGN CONSIDERATIONS
 
 ### 4.2.1 Application Design Approach
 
@@ -1010,7 +1010,7 @@ Since this application will be developed to be used on IOS and Android devices, 
                                  Figure 41  :  Librarian - Menu UI
 
 
-## 4.6.Process Design
+## 4.6.PROCESS DESIGN
 
 ### 4.6.1 Sequence Diagrams
 
@@ -1035,7 +1035,7 @@ Since this application will be developed to be used on IOS and Android devices, 
                                  Figure 45 :  Admin Sequence Diagram
 
 
-## 4.7.Database Design
+## 4.7.DATABASE DESIGN
 
 ### 4.7.1 ER Diagram
 
