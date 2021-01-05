@@ -1,6 +1,6 @@
-# Project Report
+## Project Report
 
-# Mobile Library Reservation System
+## Mobile Library Reservation System
 
 ### Prepared By:
 
@@ -14,7 +14,7 @@
 
 * DR. SERDAR ARSLAN
 
-Deadline: 05/01/2021
+Date: 05/01/2021
 
                                  TABLE OF CONTENTS
 
