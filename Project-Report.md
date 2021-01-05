@@ -2,9 +2,6 @@
 
 # Mobile Library Reservation System
 
-##  Cankaya University
-## Computer Engineering Department 
-
 ### Prepared By:
 
 * Beyza YÜKSEL - 201611066
