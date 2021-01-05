@@ -20,64 +20,64 @@ Date: 05/01/2021
 
 [1. INTRODUCTION]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report)
 
-*[1.1. PROBLEM STATEMENT
+* [1.1. PROBLEM STATEMENT
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#11-problem-statement)
 
-[1.2. SOLUTION STATEMENT
+* [1.2. SOLUTION STATEMENT
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#13-solution-statement---)
 
-[ 1.3. CONTRIBUTION
+* [ 1.3. CONTRIBUTION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#14-contribution----)
 
 [ 2. LITERATURE SEARCH
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#2-literature-search)
 
-[ 2.1. INTRODUCTION
+* [ 2.1. INTRODUCTION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#21-introduction)
 
-[ 2.2. BACKGROUND
+* [ 2.2. BACKGROUND
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#22-background)
 
-[2.3. RELATED WORKS
+* [2.3. RELATED WORKS
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#23-related-works)
 
-[ 2.4. CONCLUSION
+* [ 2.4. CONCLUSION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#24-conclusion)
 
 [3.SOFTWARE REQUIREMENT SPECIFICATION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#3software-requirement-specification)
 
-[ 3.1. INTRODUCTION
+* [ 3.1. INTRODUCTION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#31-introduction)
 
-[3.2. OVERALL DESCRIPTION
+* [3.2. OVERALL DESCRIPTION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#32-overall-description)
 
-[3.3 Specific Requirements
+* [3.3 Specific Requirements
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#33-specific-requirements)
 
 [4. SOFTWARE DESIGN DOCUMENT
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#4-software-design-document)
 
-[4.1. INTRODUCTION
+* [4.1. INTRODUCTION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#41-introduction)
 
-[4.2. Design Considerations
+* [4.2. Design Considerations
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#42-design-considerations)
 
-[ 4.3. ARCHITECTURE
+* [ 4.3. ARCHITECTURE
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#43-architecture)
 
-[4.4. SYSTEM INTERFACES
+* [4.4. SYSTEM INTERFACES
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#44-system-interfaces)
 
-[4.5..USER INTERFACE DESIGN
+* [4.5.USER INTERFACE DESIGN
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#44-system-interfaces)
 
-[ 4.6.Process Design
+* [ 4.6.Process Design
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#46process-design)
 
-[4.7.Database Design
+* [4.7.Database Design
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
 
 [ 5.CONCLUSION
