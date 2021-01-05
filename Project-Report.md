@@ -189,10 +189,10 @@ Figure 47: Database Diagram
 ##  1.1. PROBLEM STATEMENT  
 There is a reservation system in many areas of the world. The reservation systems in the library area are generally specific to that library. When people want to enter libraries, libraries are often full and people have to wait for the library to be empty. Since libraries are quiet and convenient to work, they are preferred by most people, and there are rows in front of the library. This event also creates a waste of time. The MLRS application prevents waste of time and enables people to easily make reservations and enter the library without waiting in line.
 
-##  1.2. SOLUTION STATEMENT   ********
+##  1.2. SOLUTION STATEMENT   
+The MLRS application allows people to easily book from the library. You can use our application by downloading it to your phone. By listing all the libraries in Ankara, you can check the occupancy rates. In this way, you can see the empty libraries and make reservations easily. You can make a reservation without wasting time by selecting the library you want. After making the reservation, a personal qr code is sent by our application. You can easily provide input and output by using this qr code.
 
-
-##  1.3. CONTRIBUTION    ********
+##  1.3. CONTRIBUTION   
 This software system will perform easy library reservation by reading qr code. With the easy-to-use user interface of the system, the user can choose the library they want, and easily create a reservation by choosing the time zone and table they want. Then, with the qr code assigned to it, it can provide input and output without cardless time loss. This system allows working environment in the library.
 
 # 2. LITERATURE SEARCH
