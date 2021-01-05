@@ -24,10 +24,10 @@ Date: 05/01/2021
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#11-problem-statement)
 
 * [1.2. SOLUTION STATEMENT
- ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#13-solution-statement---)
+ ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#13-solution-statement)
 
 * [ 1.3. CONTRIBUTION
-]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#14-contribution----)
+]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#14-contribution)
 
 [ 2. LITERATURE SEARCH
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#2-literature-search)
@@ -81,7 +81,7 @@ Date: 05/01/2021
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
 
 [ 5.CONCLUSION
-]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion----------)
+]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion)
 
 [REFERENCES ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#references)
 
