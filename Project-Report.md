@@ -20,7 +20,7 @@ Date: 05/01/2021
 
 [1. INTRODUCTION]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report)
 
-[1.1. PROBLEM STATEMENT
+*[1.1. PROBLEM STATEMENT
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#11-problem-statement)
 
 [1.2. SOLUTION STATEMENT
@@ -55,24 +55,34 @@ Date: 05/01/2021
 
 [3.3 Specific Requirements
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#33-specific-requirements)
+
 [4. SOFTWARE DESIGN DOCUMENT
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#4-software-design-document)
+
 [4.1. INTRODUCTION
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#41-introduction)
+
 [4.2. Design Considerations
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#42-design-considerations)
+
 [ 4.3. ARCHITECTURE
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#43-architecture)
+
 [4.4. SYSTEM INTERFACES
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#44-system-interfaces)
+
 [4.5..USER INTERFACE DESIGN
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#44-system-interfaces)
+
 [ 4.6.Process Design
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#46process-design)
+
 [4.7.Database Design
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
+
 [ 5.CONCLUSION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion----------)
+
 [REFERENCES ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#references)
 
 
@@ -887,7 +897,7 @@ Devices that run on Android and IOS software need to have enough storage to oper
 There is no external system interface.
 
 
-## 4.5..USER INTERFACE DESIGN
+## 4.5.USER INTERFACE DESIGN
 
 ### 4.5.1 Navigation
 
