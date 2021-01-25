@@ -1,1 +1,1 @@
-.
+[Click here to access the Ceng407 Presentation.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Ceng407-Presentation.pptx).
