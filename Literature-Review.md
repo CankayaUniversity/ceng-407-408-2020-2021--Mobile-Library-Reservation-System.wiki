@@ -54,51 +54,51 @@ The languages ​​most used in mobile application development are Swift, Kotli
 
 Dart and React Native ​​are languages ​​that are increasing in popularity today. The biggest advantage of React Native and Dart languages ​​is that they provide mobile application development on both IOS and Android operating systems. The React Native is quite similar to the JavaScript structure. While Dart can be developed as an IDE on Flutter, React Native can be developed over Visual Studio Code.
 
-### d) React Native 
+### d) Kotlin 
 
-React Native is the JavaScript framework used to create real and native mobile apps for IOS and Android. **[2]** There are many benefits that react native provides to us. We can update our applications remotely thanks to react native. It increases the speed to develop applications. The language that has been increasing in popularity since the first day of its release. Also, it allows development on many platforms after learning it once. Since we will implement our application on both IOS and Android platforms.Therefore, we chose react native to develop our project.
+Kotlin **[2]** is a cross-platform, statically typed, general-purpose programming language with type inference. Kotlin is designed to interoperate fully with Java, and the JVM version of Kotlin's standard library depends on the Java Class Library,**[3]** but type inference allows its syntax to be more concise. Kotlin mainly targets the JVM, but also compiles to JavaScript (for e.g. frontend web applications using React **[4]** ) or native code (via LLVM), e.g. for native iOS apps sharing business logic with Android apps. **[5]** Language development costs are borne by JetBrains, while the Kotlin Foundation protects the Kotlin trademark. **[6]**
 
-### e) VS Code  
+### e) Android Studio 
 
-Visual Studio Code is a source code editor developed by Microsoft for Windows, Linux and MacOS. **[3]** Includes debugging, embedded Git checking, syntax highlighting, smart code completion, snippets, and code reconstruction support. It is very fast and a good application for the usability of file management. It's very good at debugging. For example, you can set which computer you want to debug on your computer with more than one program installed. We decided to design our project on this platform because it provides convenience in many ways and is an ideal that we have used before.
+Android Studio is the official **[7]** integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. **[8]** It is available for download on Windows, macOS and Linux based operating systems or as a subscription based service in 2020. **[9]**  **[10]** It is a replacement for the Eclipse Android Development Tools (E-ADT) as the primary IDE for native Android application development.
 
 ### f) Firebase
 
-Firebase is a platform that adds new features every day by Google, and allows web and mobile applications to keep user inputs and data in real-time and synchronously without the need for the developer to deal with the server side. **[4]** A management panel is required where it can easily manage operations such as keeping recording session information, analyzing the usage data of applications, sending notifications to the user and testing the application at the same time to make new announcements. Firebase is a free-to-use platform that can meet all these needs.
+Firebase is a platform that adds new features every day by Google, and allows web and mobile applications to keep user inputs and data in real-time and synchronously without the need for the developer to deal with the server side. **[11]** A management panel is required where it can easily manage operations such as keeping recording session information, analyzing the usage data of applications, sending notifications to the user and testing the application at the same time to make new announcements. Firebase is a free-to-use platform that can meet all these needs.
 
 
 ## 2) Related Works
 
-The article "Online Hotel Reservation System", one of the authors of which is Bemile Richard, mentions that people can make reservations quickly and easily through an online website. In this way, people will not have to look for vacancies from hotel to hotel in times of high demand and in congested times. **[5]** Taking the example from this article, we decided to make a mobile library reservation system where people can make reservations quickly and easily instead of looking for vacancies in libraries. Here, we are planning to fill this gap by developing our project as mobile instead of web based.
+The article "Online Hotel Reservation System", one of the authors of which is Bemile Richard, mentions that people can make reservations quickly and easily through an online website. In this way, people will not have to look for vacancies from hotel to hotel in times of high demand and in congested times. **[12]** Taking the example from this article, we decided to make a mobile library reservation system where people can make reservations quickly and easily instead of looking for vacancies in libraries. Here, we are planning to fill this gap by developing our project as mobile instead of web based.
 
-In the article "Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria", which includes Oleyede M.O, people who prefer transportation with bus agencies today are asked to be able to book safely. **[6]** For this, it is aimed to make reservations easily, quickly and reliably from anywhere with internet and to provide access to correct information through the website. We aim to develop a library reservation system that is fast, easy, reliable and to minimize human errors by taking the example from this article.
+In the article "Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria", which includes Oleyede M.O, people who prefer transportation with bus agencies today are asked to be able to book safely. **[13]** For this, it is aimed to make reservations easily, quickly and reliably from anywhere with internet and to provide access to correct information through the website. We aim to develop a library reservation system that is fast, easy, reliable and to minimize human errors by taking the example from this article.
 
-According to what Fadi and Nael mentioned in their article "Students Attendance System Using QR Code", students' attendance to the class is checked in various ways. It is mentioned here that various authentications are made through face recognition, fingerprint sensor and bluetooth connection. QR code method is recommended to control the presence of students in classrooms. **[7]** This example sheds light on library entry and exit processes with the QR code we want to use in our project. We want to integrate this method with the reservation system.
+According to what Fadi and Nael mentioned in their article "Students Attendance System Using QR Code", students' attendance to the class is checked in various ways. It is mentioned here that various authentications are made through face recognition, fingerprint sensor and bluetooth connection. QR code method is recommended to control the presence of students in classrooms. **[14]** This example sheds light on library entry and exit processes with the QR code we want to use in our project. We want to integrate this method with the reservation system.
 
 
 We have researched projects that have the characteristics of our project, which is made in different countries of the world and for different sectors. We have observed that the project we will work on is similar in many areas. By examining these previous projects, we investigated what we can add to our project, the main ideas in existing projects and how we can continue these projects. You can see four main projects that are similar to our project below.
 
 ### a) Hong Kong University of Science and Techology Library in China 
 
-With the mobile application made for the library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[8]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[9]** 
+With the mobile application made for the library of the Hong Kong University of Science and Technology in China, reservations can be made for study rooms in the library. **[15]** In addition, there are QR codes in the study rooms to control the occupancy rate of these study rooms. You can reach the video description of this mobile application by clicking the reference number. **[16]** 
 
 Similar aspects of the HKST library to our application are that you can make reservations from the library with the mobile application. The difference from our project is that qr codes are not personal. Since codes are specific to study rooms, they are not updated for every reservation. Moreover, in the HKST library application, there is no confidentiality of personal information, since when users scan the codes in their study rooms, they can see the information of other bookers. As a solution to this, we plan to increase the security by ensuring the confidentiality of personal information thanks to the QR codes to be generated in our project.
 
 ### b) ODEON E-ticket - ODEON Cinemas in United Kingdom
  
-ODEON is an application that offers e-tickets to major cinemas for online reservations. These e-tickets are currently available at ODEON Luxe Leicester Square and ODEON Metrocentre. The e-ticket booking confirmation page and confirmation email contain a 2D barcode (QR code), so you don't need to buy your tickets at the movie booth or ATM. E-tickets are easier and faster, so all the user has to do is print the booking confirmation or email and bring it to the cinema. Alternatively, the user can view their ticket via their phone's email or Apple wallet. By showing this to the staff at the guest service point, you can scan it and the user is accepted on the screen. The user can optionally buy tickets from the movie booth or ATM. **[10]**
+ODEON is an application that offers e-tickets to major cinemas for online reservations. These e-tickets are currently available at ODEON Luxe Leicester Square and ODEON Metrocentre. The e-ticket booking confirmation page and confirmation email contain a 2D barcode (QR code), so you don't need to buy your tickets at the movie booth or ATM. E-tickets are easier and faster, so all the user has to do is print the booking confirmation or email and bring it to the cinema. Alternatively, the user can view their ticket via their phone's email or Apple wallet. By showing this to the staff at the guest service point, you can scan it and the user is accepted on the screen. The user can optionally buy tickets from the movie booth or ATM. **[17]**
 
 Making reservations with qr code in the Odeon e-ticket mobile application and verifying this code by scanning on the phone is very similar to our project. The difference of this project from our project is that it was made for cinemas.
 
 ### c) Hospital Reservation System in Turkey 
 
-It is a mobile application of "Central Physician Appointment System" offered by the Ministry of Health in Turkey. There are two different mobile apps available for IOS **[11]** and Android. **[12]** The name of the Android application is "MHRS Mobile" and the name of the IOS application is "CDAS Mobile". Both the application itself and making an appointment are free. All state hospitals in Turkey, the Ministry of Health, Oral and Dental Health Centers and Hospitals for citizens, provided they make an appointment with the doctor they want, and select the appropriate date. You can find out the date and time of the appointment and whether your doctor is working at the hospital that day, and you can cancel your appointments that you cannot go to. 
+It is a mobile application of "Central Physician Appointment System" offered by the Ministry of Health in Turkey. There are two different mobile apps available for IOS **[18]** and Android. **[19]** The name of the Android application is "MHRS Mobile" and the name of the IOS application is "CDAS Mobile". Both the application itself and making an appointment are free. All state hospitals in Turkey, the Ministry of Health, Oral and Dental Health Centers and Hospitals for citizens, provided they make an appointment with the doctor they want, and select the appropriate date. You can find out the date and time of the appointment and whether your doctor is working at the hospital that day, and you can cancel your appointments that you cannot go to. 
 
 The fact that the hospital mobile application has a personalized reservation feature is similar to our project. Its distinctions are that there is no QR code in the reservation and it is a special project for hospitals.
  
 ### d) QR Code Train Ticket Booking in India
  
-UTS is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. **[13]** Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[14]**
+UTS is the official iOS mobile application for the Indian railways. With this application, they can make reservations on the trains of Indian Railways using the Smartphones of daily train travellers. **[20]** Some of the features of this application are the ability to book tickets, cancel tickets, protecting your profile and managing frequent travel routes. Passengers can book tickets with or without paper. Paper tickets must be purchased at the box office. Whereas in case of Paperless ticket user's location will be captured to determine he/she is present in a valid ticketing area. Passengers can directly show his/her ticket from his/her smartphone to the TTE. In addition, an alternative to location control at limited stations where a user can scan a unique barcode (QR Code) located on the station premises to reserve their paperless ticket. **[21]**
 
 The similar aspect of the mobile reservation application made for Indian railways with our project is the generation of QR codes for reservations. The difference of this project from our project is that the reservation is made using the location information.
 
@@ -112,43 +112,57 @@ There are reservation systems for many different sectors in our country and in t
 [1]  QR Code
      https://en.wikipedia.org/wiki/QR_code 
 
-[2]  What Is React Native?
-     https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
+[2]  Kotlin
+"What is the correct English pronunciation of Kotlin?". 16 October 2019. Retrieved 9 November2019.
 
-[3]  Visual Studio Code
-     https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
+[3]  "kotlin-stdlib". kotlinlang.org. JetBrains. Retrieved 20 April 2018.
 
-[4]  Advantages of Firebase
+[4]  "Kotlin for JavaScript - Kotlin Programming Language". Kotlin. Retrieved 20 August 2020.
+
+[5]  "Kotlin for cross-platform mobile development". JetBrains: Developer Tools for Professionals and Teams. Retrieved 20 August 2020.
+
+[6]  "Kotlin Foundation - Kotlin Programming Language". Kotlin.
+
+[7]  Android Studio
+https://developer.android.com/studio/index.html
+
+[8]  Ducrohet, Xavier; Norbye, Tor; Chou, Katherine (May 15, 2013). "Android Studio: An IDE built for Android". Android Developers Blog. Google. Retrieved May 16, 2013.
+
+[9]  "Getting Started with Android Studio". Android Developers. Google. Retrieved May 14, 2013.
+
+[10]  Haslam, Oliver (May 16, 2013). "Download Android Studio IDE For Windows, OS X And Linux". Redmond Pie. Retrieved May 16, 2013.     
+
+[11]  Advantages of Firebase
      https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
 
-[5]  Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, 
+[12]  Bemile, Richard; Achampong, Akwasi; Danquah, Emmanuel, Online Hotel Reservation System, IJISET - International Journal of Innovative Science, 
      Engineering & Technology, Vol. 1 Issue 9, November 2014
 
-[6]  Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria, Vol.5, 
+[13]  Oloyede, M.O.;  Alaya S.M.; Adewole, K.S, Development of an Online Bus Ticket Reservation System for a Transportation Service in Nigeria, Vol.5, 
      No.12, 2014
 
-[7]  Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and 
+[14]  Masalha, Fadi; Hirzallah, Nael,  A Students Attendance System Using QR Code, (IJACSA) International Journal of Advanced Computer Science and 
      Applications, Vol. 5, No. 3, 2014
 
-[8]  Hong Kong University Science and Technology Library Blog
+[15]  Hong Kong University Science and Technology Library Blog
      https://library.ust.hk/blog/2010/11/15/my-account-for-mobile-devices/
 
-[9]  QR Codes for Study Room Booking System used by Hong Kong University Science and Technology Library
+[16]  QR Codes for Study Room Booking System used by Hong Kong University Science and Technology Library
      https://www.youtube.com/watch?reload=9&v=8nY3_1Cl7PE    
 
-[10]  ODEON E-Tickets
+[17]  ODEON E-Tickets
      https://www.odeon.co.uk/e-ticket/
 
-[11]  CDAS Mobile Application for IOS
+[18]  CDAS Mobile Application for IOS
      https://apps.apple.com/tr/app/mhrs-mobil/id589804718 
                       
-[12]  MHRS Mobil Application for Android
+[19]  MHRS Mobil Application for Android
      https://play.google.com/store/apps/details?id=tr.com.innova.fta.mhrs 
   
-[13] UTS - Centre for Railway Information Systems
+[20] UTS - Centre for Railway Information Systems
      https://apps.apple.com/in/app/uts/id1357055366   
 
-[14] QR Code for Train Ticket Booking
+[21] QR Code for Train Ticket Booking
 https://www.irctchelp.in/qr-code-for-train-ticket-booking/  
 
 
