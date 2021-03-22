@@ -1057,9 +1057,9 @@ We created LR, SRS and SDD documents for the project we will do in Ceng 407 cour
 
 [1] QR Code https://en.wikipedia.org/wiki/QR_code
 
-[2] What Is React Native? https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
+[2] Kotlin "What is the correct English pronunciation of Kotlin?". 16 October 2019. Retrieved 9 November2019.
 
-[3] Visual Studio Code https://tr.m.wikipedia.org/wiki/Visual_Studio_Code
+[3] Android Studio https://developer.android.com/studio/index.html
 
 [4] Advantages of Firebase https://gelecegiyazanlar.turkcell.com.tr/blog/firebase-nedir-avantajlari-nelerdir
 
