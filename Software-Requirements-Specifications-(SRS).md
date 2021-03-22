@@ -573,7 +573,7 @@ For us, the security and private information of our users is extremely important
 
 ## 3.5 Design Constraints
 
-React Native will be used as a programming language so object oriented programming paradigm is adopted.
+Kotlin will be used as a programming language so object oriented programming paradigm is adopted.
 
 The system require an internet connection.
 
