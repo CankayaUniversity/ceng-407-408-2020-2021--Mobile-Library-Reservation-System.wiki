@@ -256,7 +256,7 @@ For the use of Mobile Library Reservation System, a mobile phone that can run th
 ### 2.1.4 Software Interfaces 
 
 * IOS or Android operating system
-* React Native (JavaScript framework)
+* Kotlin
 * Firebase 
 
 ### 2.1.5 Communication Interfaces
