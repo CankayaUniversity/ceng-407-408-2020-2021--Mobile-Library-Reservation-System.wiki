@@ -221,15 +221,13 @@ QR code  is a type of matrix barcode (or two-dimensional barcode) first designed
 
 The languages ​​most used in mobile application development are Swift, Kotlin, Dart and React Native. The oldest of these languages ​​are the Swift and Kotlin languages. Since these languages ​​are older than other languages, resources are abundant about mobile apps and languages ​​related to them. Naturally, they provide great advantages for research. The disadvantage of these languages ​​is that applications can only be made on a mobile operating system. Swift only allows application development on IOS operating systems, while Kotlin only allows application development on Android operating systems. Kotlin is very similar to the Java structure. While Kotlin is developed as an IDE on Android Studio, Swift can be developed as an IDE over AppCode.
 
-Dart and React Native ​​are languages ​​that are increasing in popularity today. The biggest advantage of React Native and Dart languages ​​is that they provide mobile application development on both IOS and Android operating systems. The React Native is quite similar to the JavaScript structure. While Dart can be developed as an IDE on Flutter, React Native can be developed over Visual Studio Code.
+Dart and Kotlin ​​are languages ​​that are increasing in popularity today. The biggest advantage of React Native and Dart languages ​​is that they provide mobile application development on both IOS and Android operating systems. The Kotlin is quite similar to the Java structure. While Dart can be developed as an IDE on Flutter, React Native can be developed over Visual Studio Code.
 
-### d) React Native 
+### d) Kotlin
+Kotlin [2] is a cross-platform, statically typed, general-purpose programming language with type inference. Kotlin is designed to interoperate fully with Java, and the JVM version of Kotlin's standard library depends on the Java Class Library,[3] but type inference allows its syntax to be more concise. Kotlin mainly targets the JVM, but also compiles to JavaScript (for e.g. frontend web applications using React [4] ) or native code (via LLVM), e.g. for native iOS apps sharing business logic with Android apps. [5] Language development costs are borne by JetBrains, while the Kotlin Foundation protects the Kotlin trademark. [6]
 
-React Native is the JavaScript framework used to create real and native mobile apps for IOS and Android. **[2]** There are many benefits that react native provides to us. We can update our applications remotely thanks to react native. It increases the speed to develop applications. The language that has been increasing in popularity since the first day of its release. Also, it allows development on many platforms after learning it once. Since we will implement our application on both IOS and Android platforms.Therefore, we chose react native to develop our project.
-
-### e) VS Code  
-
-Visual Studio Code is a source code editor developed by Microsoft for Windows, Linux and MacOS. **[3]** Includes debugging, embedded Git checking, syntax highlighting, smart code completion, snippets, and code reconstruction support. It is very fast and a good application for the usability of file management. It's very good at debugging. For example, you can set which computer you want to debug on your computer with more than one program installed. We decided to design our project on this platform because it provides convenience in many ways and is an ideal that we have used before.
+### e) Android Studio
+Android Studio is the official [7] integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. [8] It is available for download on Windows, macOS and Linux based operating systems or as a subscription based service in 2020. [9] [10] It is a replacement for the Eclipse Android Development Tools (E-ADT) as the primary IDE for native Android application development.
 
 ### f) Firebase
 
