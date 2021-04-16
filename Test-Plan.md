@@ -27,6 +27,7 @@ Date: 16/04/2021
 * [2.4 Make Reservation (MR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#24-Make-Reservation(MR))
 * [2.5 List Reservation (LR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#25-List-Reservation(LR))
 * [2.6 Admin Main Menu (AMM) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#26-Admin-Main-Menu(AMM))
+
 [3.FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-FEATURES-NOT-TO-BE)
 [4.ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-ITEM- PASS/FAIL-CRITERIA)
 * [4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#41-Exit- CriteriaPage)
