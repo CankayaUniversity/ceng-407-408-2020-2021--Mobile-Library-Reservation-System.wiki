@@ -25,13 +25,13 @@ Date: 16/04/2021
 * [2.2 Sign Up (SU)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#22-sign-up-su)
 * [2.3 Sign In (SI) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#23-sign-in-si)
 * [2.4 Make Reservation (MR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#24-make-reservation-mr)
-* [2.5 List Reservation (LR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#25-List-Reservation(LR))
-* [2.6 Admin Main Menu (AMM) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#26-Admin-Main-Menu(AMM))
+* [2.5 List Reservation (LR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#25-list-reservation-lr)
+* [2.6 Admin Main Menu (AMM) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#26-admin-main-menu-amm)
 
-[3.FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-FEATURES-NOT-TO-BE)
+[3.FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-features-not-to-be-tested)
 
-[4.ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-ITEM-PASS/FAIL-CRITERIA)
-* [4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#41-Exit-CriteriaPage)
+[4.ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-item-passfail-criteria)
+* [4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#41-exit-criteria)
 
 
 
