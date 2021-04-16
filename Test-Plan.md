@@ -78,8 +78,58 @@ Under what conditions the testing of the product is considered successful is exp
 
 # 6 TEST DESIGN SPECIFICATIONS
 
-## 6.1Initial Page (IP)
+## 6.1 Initial Page (IP)
+
 ### 6.1.1 Subfeatures to be tested
+
+#### 6.1.1.1 Sign Up (IP.SU_BTN)
+The Sign Up button directs the user to the Sign Up page.
+
+#### 6.1.1.2 Sign In (IP.SI_BTN)
+The Sign In button directs the user to the Sign In page.
+
+###  6.1.2 Test Cases
+
+## 6.2 Sign In (SU)
+
+### 6.2.1 Subfeatures to be tested
+
+#### 6.2.1.1 Library Member (SU.LM)
+Admin and  Librarian are registered in the system by the admin, but the library member must be registered in the system.
+
+### 6.2.2 Test Cases
+
+
+## 6.3  Sign In (SI)
+
+### 6.3.1 Subfeatures to be tested
+#### 6.3.1.1 All Users (SI.AU)
+All users are required to login to the system. Users log in with email and password.
+
+### 6.3.2 Test Cases
+
+
+
+## 6.4 Make Reservation (MR)
+
+### 6.4.1 Subfeatures to be tested
+
+#### 6.4.1.1 Continue (MR.C_BTN)
+In the Make Reservation page, a library list appears to users. Users should choose a library from the list then click the Continue button to choose date and time slot.
+
+#### 6.4.1.2 Search Table (MR.ST_BTN)
+After the user chooses a library from the list and clicks the Continue button. Users should select date and time slots. Then the user clicks the Search Table button to scan empty tables.
+
+#### 6.4.1.3 Make Reservation(MR.MR_BTN)
+After the user chooses an empty table for reservation, clicks the Make Reservation Button. Then,  a QR is created for the reservation by the system.
+
+
+
+
+
+
+
+
 
 
 
