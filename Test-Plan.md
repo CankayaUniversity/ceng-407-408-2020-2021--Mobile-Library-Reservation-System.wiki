@@ -23,6 +23,15 @@ Date: 16/04/2021
 
 This test plan has been created to organize the testing processes to be applied for the Mobile Library Reservation System application. This document has been prepared in order to create a common language among the team members on the features to be tested or not, details about the test cases, workflow and methods planned to be tested.
 
+## 1.1 Version Control
+
+
+
+
+
+
+## 1.2 Overview
+In this document, we aim to test the functionality of the mobile application pages and to check whether they fulfill the promises we indicated in the SRS and SDD phase of the project. Each of the pages in the Mobile Library Reservation System application will be subjected to a test.
 
 
 
