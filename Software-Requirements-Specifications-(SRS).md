@@ -273,7 +273,7 @@ Users must be registered to use the system. If the user is not registered in the
 
 ## 2.2 Product Functions
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/LibraryMember.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/LibraryMember.PNG)
 
                                 Figure 1: Flow for Library Member 
 
@@ -286,14 +286,14 @@ If users do any action related to the system incorrectly or incompletely, warnin
 Users using the application are provided with a clear, easy, understandable and user-friendly interface.
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Librarian.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/Librarian.PNG)
 
                                 Figure 2: Flow for Librarian
 
 If the librarians are not registered in the system, they can register. If librarians are registered, they can log in. When they forget their password, they can change their password via email. When registration is done successfully, librarians are directed to the Sign In screen. After logging in, librarians see the menu screen. The menu screen consists of two sections. The librarian can list all users and view the profiles of the users. At the same time, the librarian can see all reservations and cancel the reservations. They can cancel the reservation by selecting the information (date and time slot) of the reservation they want to cancel. In this case, it gives information to the user by sending a message.
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/Admin.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/Admin.PNG)
 
                                 Figure 3: Flow for Admin 
 
@@ -348,7 +348,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.1 Sign Up Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignUp.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/SignUp.PNG)
 
                                 Figure 4: Sign Up Use Case
 
@@ -363,7 +363,7 @@ Functions in this section are common  for library members, librarians and admin.
 #### 3.2.1.2 Sign In Function
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignIn.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/SignIn.PNG)
 
                                 Figure 5: Sign In Use Case
 
@@ -377,7 +377,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.3 Sign Out Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SignOut.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/SignOut.PNG)
 
                                 Figure 6: Sign Out Use Case
 
@@ -391,7 +391,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.4 Send Message Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SendMessage.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/SendMessage.PNG)
 
                                 Figure 7: Send Message Use Case
 
@@ -405,7 +405,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.5 List Libraries Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListLibraries.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/ListLibraries.PNG)
 
                                 Figure 8: List Libraries Use Case
 
@@ -419,7 +419,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.6 Select Date and Time Slot Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/SelectDateAndTimeSlot.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/SelectDateAndTimeSlot.PNG)
 
                                 Figure 9: Select Date and Time Slot Use Case
 
@@ -433,7 +433,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.7 List Reservation Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListReservations.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/ListReservations.PNG)
 
                                 Figure 10: List Reservation Use Case
 
@@ -447,7 +447,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.8 Cancel Reservation Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/CancelReservation.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/CancelReservation.PNG)
 
                                 Figure 11: Cancel Reservation Use Case
 
@@ -461,7 +461,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.1.9 Change Account Details Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ChangeAccountDetails.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/ChangeAccountDetails.PNG)
 
                                 Figure 12: Change Account Details Use Case
 
@@ -477,7 +477,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.1 Make Reservation Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/MakeReservation.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/MakeReservation.PNG)
 
                                 Figure 13: Make Reservation Use Case
 
@@ -491,7 +491,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.2 QR Code Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/CreateQRCode.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/CreateQRCode.PNG)
 
                                 Figure 14: QR Code Use Case
 
@@ -507,7 +507,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.3.1 List Users Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ListUsers.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/ListUsers.PNG)
 
                                 Figure 15: List Users Use Case
 
@@ -523,7 +523,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.1 Add Library Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/AddLibrary.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/AddLibrary.PNG)
 
                                 Figure 16: Add Library Use Case
 
@@ -537,7 +537,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.2 Delete Library Function 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/DeleteLibrary.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/DeleteLibrary.PNG)
 
                                 Figure 17: Delete Library Use Case
 
@@ -551,7 +551,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 #### 3.2.2.3  Change Library Status Function
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/ChangeLibraryStatus.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/ChangeLibraryStatus.PNG)
 
                                 Figure 18: Change Library Status Use Case
 
