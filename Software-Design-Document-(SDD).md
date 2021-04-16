@@ -320,11 +320,11 @@ Every user of this application must have the appropriate software and hardware c
 
 ## 3.1 Software Architecture
 
-MLRS Mobile Application software will be designed according to Figure 6. The application can be accessed from Android and iOS software-based devices. The database can hold information  of all registered users. The database includes basic information of library members, librarians and admin, all libraries empty and reserved tables, all of the details of reservations, cancelled reservations and reservations QR codes.
+MLRS Mobile Application software will be designed according to Figure 6. The application can be accessed from Android software-based devices. The database can hold information  of all registered users. The database includes basic information of library members, librarians and admin, all libraries empty and reserved tables, all of the details of reservations, cancelled reservations and reservations QR codes.
 
 ## 3.2 Hardware Architecture
 
-Devices that run on Android and IOS software need to have enough storage to operate the Library Reservation System Mobile Application and a QR code reader in the library.
+Devices that run on Android software need to have enough storage to operate the Library Reservation System Mobile Application and a QR code reader in the library.
 
 
 # 4. System Interfaces
@@ -338,7 +338,7 @@ No external interfaces.
 
 ## 5.1 Navigation
 
-Since this application will be developed to be used on IOS and Android devices, the application must be downloaded from Play Store or App Store. The user interfaces of the application will be discussed in more detail in section 5.2 .
+Since this application will be developed to be used on Android devices, the application must be downloaded from Play Store. The user interfaces of the application will be discussed in more detail in section 5.2 .
 
 ## 5.2 Screen Definitions
 
