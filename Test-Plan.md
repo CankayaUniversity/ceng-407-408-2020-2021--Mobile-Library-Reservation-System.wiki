@@ -123,6 +123,67 @@ After the user chooses a library from the list and clicks the Continue button. U
 #### 6.4.1.3 Make Reservation(MR.MR_BTN)
 After the user chooses an empty table for reservation, clicks the Make Reservation Button. Then,  a QR is created for the reservation by the system.
 
+### 6.4.2 Test Cases
+
+## 6.5 List Reservation (LR)
+
+### 6.5.1 Subfeatures to be tested
+
+#### 6.5.1.1 Library Member (LR.LM)
+After clicking the List Reservation button the user directs the List Reservation Page which includes all reservation information of the user made.
+
+#### 6.5.1.2 Librarian(LR.LB)
+After clicking the List Reservation button the librarian directs the List Reservation Page which includes all reservation information of the user made for the librarian’s library.
+
+#### 6.5.1.3 QR Code (LR.QR)
+User clicks the QR button near the reservation and accesses the QR Code page which includes the QR Code of the reservation. This QR code should include library, time and table information of the reservation.
+
+#### 6.5.1.4 Cancel Reservation (LR.CR)
+User clicks the “ X” button near the reservation and a warning appears on the page. It asks the user whether to cancel the reservation or not. If a user wants to cancel a reservation, the reservation will be canceled and the table and time slot will be empty in the database.
+
+### 6.5.2 Test Cases
+
+## 6.6 Admin Main Menu (AMM)
+
+
+### 6.6.1 Subfeatures to be tested
+
+#### 6.6.1.1 List Libraries (AMM.LL_BTN)
+After clicking the list libraries button, the admin is directed to the library list page that includes all libraries .
+
+#### 6.6.1.2 Delete Library (AMM.DL_BTN)
+It is the process of deleting a library from the system of the administrator user. In order to delete the library, click on yes or no option after selecting the library name to be deleted.	
+
+#### 6.6.1.3 Add Library (AMM.AL_BTN)
+It is the process of deleting a library from the system of the administrator user. In order to delete the library, click on yes or no option after selecting the library name to be deleted.
+
+#### 6.6.1.4 Save Changes (AMM.SC_BTN)
+It is the process of changing the status of the existing library in the admin system. A specific date and time slot must be entered to change the status of the current library in the system. Later, the user must select one of the open and closed options in the status bar. If all information is entered and clicked Save changes button, changes are saved to the system.
+### 6.6.2 Test Cases
+
+# 7 Detailed Test Cases
+
+## 7.1  SI.AU.01
+
+## 7.2 SI.AU.02
+
+## 7.3  MR.C_BTN.01
+
+## 7.4 MR.C_BTN.02
+
+## 7.5 MR.MR_BTN.01
+
+## 7.6 AMM.DL_BTN.01
+
+
+
+
+
+
+
+
+
+
 
 
 
