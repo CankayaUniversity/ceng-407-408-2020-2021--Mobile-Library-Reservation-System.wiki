@@ -191,8 +191,8 @@ It is the process of deleting a library from the system of the administrator use
 It is the process of changing the status of the existing library in the admin system. A specific date and time slot must be entered to change the status of the current library in the system. Later, the user must select one of the open and closed options in the status bar. If all information is entered and clicked Save changes button, changes are saved to the system.
 ### 6.6.2 Test Cases
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-6.6.2-1.PNG)
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-6.6.2-2.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.6.2-1.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.6.2-2.PNG)
 
 # 7 Detailed Test Cases
 
