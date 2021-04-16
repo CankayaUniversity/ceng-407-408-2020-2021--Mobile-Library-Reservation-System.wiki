@@ -84,6 +84,7 @@ This document includes test cases for login, registration, library listing, rese
 The graphical user interface(GUI) of Mobile Library Reservation System  contains 17 pages, which the users( library member, librarian and admin) will use to interact with the application. In general, we classify the pages as Sign In(SI), Sign Up(SU), Make Reservation(MR) , List Reservation(LR), Continue(C), Search Table(ST), List Libraries(LL), Add Libraries(AL), Save Changes(SC)  and the User Information(UI) pages. Brief descriptions of all the major features to be tested are listed in below. Major feature there will be a Test Design Specification added at the end of this document.
 
 ## 2.1 Initial Page (IP)
+The start page contains basic buttons to interact with the application such as sign up and sign in.
 
 ## 2.2 Sign Up (SU) 
 Library members enter an email and password. Then clicks the Sign Up button, and the account should be successfully created.
@@ -99,6 +100,7 @@ Library Members click on the Make Reservation button from the library member mai
 After clicking the List Reservation button the user directs the List Reservation Page which includes all reservation information of the user made.
 
 ## 2.6 Admin Main Menu (AMM) 
+Admin main menu includes functions such as adding, deleting, updating and listing libraries.
 
 # 3 FEATURES NOT TO BE TESTED
 
