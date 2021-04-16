@@ -164,19 +164,29 @@ It is the process of changing the status of the existing library in the admin sy
 
 # 7 Detailed Test Cases
 
+
 ## 7.1  SI.AU.01
+
 
 ## 7.2 SI.AU.02
 
+
 ## 7.3  MR.C_BTN.01
+
 
 ## 7.4 MR.C_BTN.02
 
+
 ## 7.5 MR.MR_BTN.01
+
 
 ## 7.6 AMM.DL_BTN.01
 
+
 ## 7.7  AMM.DL_BTN.02
+
+
+## 7.8 AMM.DL_BTN.02
 
 
 
