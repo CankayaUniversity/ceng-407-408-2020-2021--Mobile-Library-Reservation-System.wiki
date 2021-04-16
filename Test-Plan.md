@@ -47,6 +47,50 @@ The graphical user interface(GUI) of Mobile Library Reservation System  contains
 
 ## 2.1 Initial Page (IP)
 
+## 2.2 Sign Up (SU) 
+Library members enter an email and password. Then clicks the Sign Up button, and the account should be successfully created.
+
+## 2.3 Sign In (SI) 
+Users(library member, librarian or admin) enter their email and password. After clicking the Sign In button, the library member directs to the library member menu, librarian directs to librarian menu and admin directs to admin menu.
+
+
+## 2.4 Make Reservation (MR)
+Library Members click on the Make Reservation button from the library member main page. Then the user directs to the Make Reservation page. On this page, users choose a library and click the Continue button. Then, choose the date and time slot to filter empty seats in the library. If reservation is completed in a correct way, the system creates an QR code for the reservation.
+
+## 2.5 List Reservation (LR)
+After clicking the List Reservation button the user directs the List Reservation Page which includes all reservation information of the user made.
+
+## 2.6 Admin Main Menu (AMM) 
+
+# 3 FEATURES NOT TO BE TESTED
+List all the features not to be tested and explain why?
+
+# 4 ITEM PASS/FAIL CRITERIA
+The criteria to decide when a test case passes and when it fails.
+
+## 4.1 Exit Criteria
+Under what conditions the testing of the product is considered successful is explained below. 
+* 100% of the test cases are executed
+* 95% of the test cases passed
+* All High and Medium Priority test cases passed
+
+# 5 REFERENCES
+
+# 6 TEST DESIGN SPECIFICATIONS
+
+## 6.1Initial Page (IP)
+### 6.1.1 Subfeatures to be tested
+
+
+
+
+
+
+
+
+
+
+
 
 
 
