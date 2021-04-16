@@ -167,7 +167,6 @@ ORS: Online Reservation System
 
 QR: Quick Response
 
-IOS: IPhone/iPad OS
 
 OC: Online Chat
 
@@ -199,7 +198,7 @@ Mobile Library Reservation System is a mobile application which aims to serve on
 
 ### 2.1.2 User Interfaces
 
-User interfaces will be provided for the IOS and Android mobile operating systems. 
+User interfaces will be provided for the Android mobile operating systems. 
  
 #### 2.1.2.1 Initial Screen
 
@@ -251,11 +250,11 @@ Librarians can access this screen by logging in from the "Sign In" screen. The f
 
 ### 2.1.3 Hardware Interfaces
 
-For the use of Mobile Library Reservation System, a mobile phone that can run the current versions of IOS and Android mobile operating systems is required.
+For the use of Mobile Library Reservation System, a mobile phone that can run the current versions of Android mobile operating systems is required.
 
 ### 2.1.4 Software Interfaces 
 
-* IOS or Android operating system
+* Android operating system
 * Kotlin
 * Firebase 
 
@@ -265,7 +264,7 @@ In order to use the Mobile Library Reservation System, users must have any acces
 
 ### 2.1.6 Memory Constraints 
 
-The Mobile Library Reservation System can be accessed from any phone that is connected to the internet and supports IOS or Android.
+The Mobile Library Reservation System can be accessed from any phone that is connected to the internet and supports Android.
 
 ### 2.1.7 Operations 
 
@@ -328,7 +327,7 @@ All user will have the appropriate hardware and software configuration stated in
 
 ### 2.5.2 Assumptions 
 
-The system users use should support IOS and Android System.
+The system users use should support Android System.
 
 Each assigned QR code is personal and cannot be assigned to someone else.
 
@@ -565,7 +564,7 @@ Functions in this section are common  for library members, librarians and admin.
 
 ## 3.3 Performance Requirements 
 
-A mobile phone or tablet that can run the current versions of IOS and Android operating systems is recommended for good use. In addition, internet access is required to use and download the application.
+A mobile phone or tablet that can run the current versions of Android operating systems is recommended for good use. In addition, internet access is required to use and download the application.
 
 ## 3.4 Security Requirements 
 
@@ -590,7 +589,7 @@ It has a user-friendly interface that is easy to use.
 
 ### 3.6.3 Availability 
 
-Mobile Library Reservation System will be available in the App Store for mobile phones with IOS operating system and in Google Play Store for mobile phones with Android operating system. Internet access is required to access these shopping applications from mobile phones.
+Mobile Library Reservation System will be available in the Google Play Store for mobile phones with Android operating system. Internet access is required to access these shopping applications from mobile phones.
 
 ### 3.6.4 Security
 
@@ -606,7 +605,7 @@ The system will not have an adaptive feature.
 
 ### 3.6.7 Portability 
 
-The product will be specially designed for mobile phones. It will be supported by all operating systems found on mobile phones. In other words, our online MLRS application will be portable on all mobile phones with IOS or Android operating systems.
+The product will be specially designed for mobile phones. It will be supported by all operating systems found on mobile phones. In other words, our online MLRS application will be portable on all mobile phones with Android operating systems.
 
 ## 3.7 Other Requirements 
  
