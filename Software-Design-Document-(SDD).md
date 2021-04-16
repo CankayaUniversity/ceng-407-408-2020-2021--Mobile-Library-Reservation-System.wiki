@@ -346,7 +346,7 @@ Since this application will be developed to be used on IOS and Android devices, 
 
 #### 5.2.1.1 Home Page
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/UI_Initial.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_Initial.PNG)
 
                                  Figure 7  :  Home UI
 
