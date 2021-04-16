@@ -195,7 +195,7 @@ This section describes the general factors affecting MLRS and their requirements
 
 ### 2.1.1 System Interfaces
 
-Mobile Library Reservation System is a cross-platform mobile application which aims to serve online library reservation for users. This mobile application works on both iOS and Android devices. Filtering, firebase realtime database management and mobile application emulators play an important role in the development of this application. Information of library members, librarians and admins will be kept on the database.
+Mobile Library Reservation System is a mobile application which aims to serve online library reservation for users. This mobile application works on Android devices. Filtering, firebase realtime database management and mobile application emulators play an important role in the development of this application. Information of library members, librarians and admins will be kept on the database.
 
 ### 2.1.2 User Interfaces
 
