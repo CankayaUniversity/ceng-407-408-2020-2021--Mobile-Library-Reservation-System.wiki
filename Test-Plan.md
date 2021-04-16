@@ -116,7 +116,7 @@ The Sign In button directs the user to the Sign In page.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.1.2.PNG)
 
 
-## 6.2 Sign In (SU)
+## 6.2 Sign Up (SU)
 
 ### 6.2.1 Subfeatures to be tested
 
