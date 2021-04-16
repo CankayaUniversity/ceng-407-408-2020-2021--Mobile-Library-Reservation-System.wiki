@@ -112,7 +112,9 @@ The Sign Up button directs the user to the Sign Up page.
 #### 6.1.1.2 Sign In (IP.SI_BTN)
 The Sign In button directs the user to the Sign In page.
 
-###  6.1.2 Test Cases
+###  6.1.2 Test Cases 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.1.2.PNG)
+
 
 ## 6.2 Sign In (SU)
 
@@ -122,6 +124,7 @@ The Sign In button directs the user to the Sign In page.
 Admin and  Librarian are registered in the system by the admin, but the library member must be registered in the system.
 
 ### 6.2.2 Test Cases
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.2.2.PNG)
 
 
 ## 6.3  Sign In (SI)
@@ -131,6 +134,7 @@ Admin and  Librarian are registered in the system by the admin, but the library 
 All users are required to login to the system. Users log in with email and password.
 
 ### 6.3.2 Test Cases
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.3.2.PNG)
 
 
 
@@ -148,6 +152,7 @@ After the user chooses a library from the list and clicks the Continue button. U
 After the user chooses an empty table for reservation, clicks the Make Reservation Button. Then,  a QR is created for the reservation by the system.
 
 ### 6.4.2 Test Cases
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.4.2.PNG)
 
 ## 6.5 List Reservation (LR)
 
@@ -166,6 +171,7 @@ User clicks the QR button near the reservation and accesses the QR Code page whi
 User clicks the “ X” button near the reservation and a warning appears on the page. It asks the user whether to cancel the reservation or not. If a user wants to cancel a reservation, the reservation will be canceled and the table and time slot will be empty in the database.
 
 ### 6.5.2 Test Cases
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.5.2.PNG)
 
 ## 6.6 Admin Main Menu (AMM)
 
@@ -184,6 +190,7 @@ It is the process of deleting a library from the system of the administrator use
 #### 6.6.1.4 Save Changes (AMM.SC_BTN)
 It is the process of changing the status of the existing library in the admin system. A specific date and time slot must be entered to change the status of the current library in the system. Later, the user must select one of the open and closed options in the status bar. If all information is entered and clicked Save changes button, changes are saved to the system.
 ### 6.6.2 Test Cases
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.6.2.PNG)
 
 # 7 Detailed Test Cases
 
