@@ -63,7 +63,8 @@ After clicking the List Reservation button the user directs the List Reservation
 ## 2.6 Admin Main Menu (AMM) 
 
 # 3 FEATURES NOT TO BE TESTED
-List all the features not to be tested and explain why?
+
+Technical work related to the hardware of the mobile device will not be tested. Features such as reading the qr code, whether the device for reading the qr code is working or not, and whether the internet connection is working will not be tested during the test scenario.
 
 # 4 ITEM PASS/FAIL CRITERIA
 The criteria to decide when a test case passes and when it fails.
@@ -174,6 +175,8 @@ It is the process of changing the status of the existing library in the admin sy
 ## 7.5 MR.MR_BTN.01
 
 ## 7.6 AMM.DL_BTN.01
+
+## 7.7  AMM.DL_BTN.02
 
 
 
