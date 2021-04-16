@@ -33,9 +33,23 @@ Date: 16/04/2021
 [4.ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-item-passfail-criteria)
 * [4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#41-exit-criteria)
 
+[5.REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#5-references)
 
+[6. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#6-test-design-specifications)
 
+* [6.1 Initial Page (IP)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#61-initial-page-ip)
 
+* [6.2 Sign In (SU))]https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#62-sign-up-su)
+
+* [6.3 Sign In (SI)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#63--sign-in-si)
+
+* [6.4 Make Reservation (MR) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#64-make-reservation-mr)
+
+* [6.5 List Reservation (LR) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#65-list-reservation-lr)
+
+* [6.6 Admin Main Menu (AMM)]https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#66-admin-main-menu-amm)
+
+[7.DETAILED TEST CASE](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#7-detailed-test-cases)
 
 
 
@@ -100,6 +114,11 @@ Under what conditions the testing of the product is considered successful is exp
 * All High and Medium Priority test cases passed
 
 # 5 REFERENCES
+
+Group9_SRS_V1.0, March 29, 2021 
+
+Group9_SDD_V1.0, March 29, 2021 
+
 
 # 6 TEST DESIGN SPECIFICATIONS
 
