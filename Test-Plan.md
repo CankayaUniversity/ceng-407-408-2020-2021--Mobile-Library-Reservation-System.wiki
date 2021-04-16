@@ -15,7 +15,7 @@ Date: 16/04/2021
 <!--Links-->
 
 [1 Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#1-introduction)
-* [1.1 Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#11-Version Control)
+* [1.1 Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#11-VersionControl)
 
 
 
