@@ -221,6 +221,27 @@ It is the process of changing the status of the existing library in the admin sy
 ## 7.12 AMM.SC_BTN.02
 
 
+## 7.13 LR.LM.01
+
+
+## 7.14 LR.LB.01
+
+
+## 7.15 LR.QR.01
+
+
+## 7.16 LR.CR.01
+
+
+## 7.17 LR.CR.02
+
+
+## 7.18 MR.MR_BTN.01
+
+
+## 7.19 MR.MR_BTN.02
+
+
 
 
 
