@@ -58,7 +58,8 @@ In this document, we aim to test the functionality of the mobile application pag
 This document includes test cases for login, registration, library listing, reservation,  table selection, filtering time slot information, library addition/deletion, QR code for reservation and user information pages. Each page and its functions will be examined in detail. This document explains test requirements, test cases, pass/fail criteria and detailed test cases. The aim of the  document is explaining what will be tested  and how test cases will be performed.
 
 ## 1.4 Terminology
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan/images408-TestCase/Terminology.PNG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/Terminology.PNG)
 
 
 
