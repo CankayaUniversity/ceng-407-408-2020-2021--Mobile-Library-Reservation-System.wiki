@@ -189,7 +189,7 @@ It is the process of changing the status of the existing library in the admin sy
 
 
 ## 7.1  SI.AU.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SI.AU.01.PNG)
 
 ## 7.2 SI.AU.02
 
