@@ -39,7 +39,7 @@ Date: 16/04/2021
 
 * [6.1 Initial Page (IP)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#61-initial-page-ip)
 
-* [6.2 Sign In (SU))]https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#62-sign-up-su)
+* [6.2 Sign In (SU)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#62-sign-up-su)
 
 * [6.3 Sign In (SI)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#63--sign-in-si)
 
@@ -47,7 +47,7 @@ Date: 16/04/2021
 
 * [6.5 List Reservation (LR) ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#65-list-reservation-lr)
 
-* [6.6 Admin Main Menu (AMM)]https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#66-admin-main-menu-amm)
+* [6.6 Admin Main Menu (AMM)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#66-admin-main-menu-amm)
 
 [7.DETAILED TEST CASE](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#7-detailed-test-cases)
 
