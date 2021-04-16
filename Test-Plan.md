@@ -22,7 +22,15 @@ Date: 16/04/2021
 
 [2.FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#2-FEATURES-TO-BE-TESTED)
 * [2.1 Initial Page (IP)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#21-Initial-Page(IP))
-
+* [2.2 Sign Up (SU)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#22-Sign-Up(SU))
+* [2.3 Sign In (SI)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#23-Sign-In(SI))
+* [2.4 Make Reservation (MR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#24-Make-Reservation(MR))
+* [2.5 List Reservation (LR)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#25-List-Reservation(LR))
+* [2.6 Admin Main Menu (AMM)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#26-Admin-Main-Menu(AMM))
+[3.FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-FEATURES-NOT-TO-BE-TESTED)
+[4.ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-ITEM PASS/FAIL-CRITERIA)
+* [4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#41-Exit- CriteriaPage)
+[5.REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#5-REFERENCES)
 
 
 
@@ -194,6 +202,13 @@ It is the process of changing the status of the existing library in the admin sy
 
 
 ## 7.8 AMM.DL_BTN.02
+
+
+## 7.9 AMM.AL_BTN.01
+
+
+## 7.10 AMM.AL_BTN.02
+
 
 
 
