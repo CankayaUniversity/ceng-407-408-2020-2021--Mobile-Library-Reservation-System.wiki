@@ -19,7 +19,7 @@ Date: 16/04/2021
 * [1.2  Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#12-Overview)
 * [1.3  Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#13-Scope)
 * [1.4 Terminology](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#14-Terminology)
-* [1.3  Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#13-Scope)
+
 [2 FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#2-FEATURES TO BE TESTED)
 * [2.1 Initial Page (IP)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#21-Initial Page (IP))
 
