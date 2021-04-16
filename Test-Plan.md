@@ -191,59 +191,63 @@ It is the process of changing the status of the existing library in the admin sy
 ## 7.1  SI.AU.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SI.AU.01.PNG)
 
-## 7.2 SI.AU.02
+## 7.2 SI.AU.02   
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SI.AU.02.PNG)
 
 
 ## 7.3  MR.C_BTN.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.C_BTN.01.PNG)
 
 ## 7.4 MR.C_BTN.02
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.C_BTN.02.PNG)
 
 
-## 7.5 MR.MR_BTN.01
+## 7.5 MR.ST_BTN.01
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.ST_BTN.01.PNG)
 
-## 7.6 AMM.DL_BTN.01
+## 7.6 MR.ST_BTN.02
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.ST_BTN.02.PNG)
 
-
-## 7.7  AMM.DL_BTN.02
-
+## 7.7  AMM.DL_BTN.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.DL_BTN.01.PNG)
 
 ## 7.8 AMM.DL_BTN.02
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.DL_BTN.02.PNG)
 
 ## 7.9 AMM.AL_BTN.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.AL_BTN.01.PNG)
 
 ## 7.10 AMM.AL_BTN.02
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.AL_BTN.02.PNG)
 
 ## 7.11 AMM.SC_BTN.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.SC_BTN.01.PNG)
 
 ## 7.12 AMM.SC_BTN.02
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.SC_BTN.02.PNG)
 
 ## 7.13 LR.LM.01
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.LM.01.PNG)
 ## 7.14 LR.LB.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.LB.01.PNG)
 
 ## 7.15 LR.QR.01
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.QR.01.PNG)
 ## 7.16 LR.CR.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.CR.01.PNG)
 
 ## 7.17 LR.CR.02
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.CR.02.PNG)
 
 ## 7.18 MR.MR_BTN.01
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.MR_BTN.01.PNG)
 
 ## 7.19 MR.MR_BTN.02
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.MR_BTN.02.PNG)
 
 
 
