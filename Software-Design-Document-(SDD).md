@@ -314,7 +314,7 @@ Every user of this application must have the appropriate software and hardware c
 
 # 3. Architecture
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/Architecture.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/Architecture.JPG)
 
                                  Figure 6 : Architecture Design
 
