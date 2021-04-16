@@ -18,3 +18,25 @@ Date: 16/04/2021
 * [1.1 Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#11-Version Control)
 
 
+
+# 1 Introduction 
+
+This test plan has been created to organize the testing processes to be applied for the Mobile Library Reservation System application. This document has been prepared in order to create a common language among the team members on the features to be tested or not, details about the test cases, workflow and methods planned to be tested.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
