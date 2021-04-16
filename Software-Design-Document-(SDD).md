@@ -309,7 +309,7 @@ All these issues are discussed in the sections below.
 
 ## 2.5 Assumptions and Dependencies
 
-Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 and iOS 14.3 .
+Every user of this application must have the appropriate software and hardware configuration stated in previous sections. Appropriate software configurations are Android 9.0 .
 
 
 # 3. Architecture
