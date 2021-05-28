@@ -40,12 +40,14 @@ This page is the third stage of making reservations for library members. On this
 ## 8) Library Member QR Code Page
 Library Members can see the QR codes and reservation information of their reservations on this page. By clicking on the MAIN MENU option, users can return to the Menu Page specific to library members. Unique QR code is created  for each reservation.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_qrKod.JPG)
+
 
 ## 9) Library Member List Reservations Page
 In this page, library members can see the list of reservations they have made before. Next to the reservations, there is a QR code for these reservations and a cross option to delete the reservation.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_qrKod.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+
 
 ## 10) Admin Menu Page
 It is a special menu page for the admin user. On this page, there are options for adding a new library, listing existing libraries in the system and editing user-specific profiles. The "EXIT" button on the page allows you to return to the sign in page.
