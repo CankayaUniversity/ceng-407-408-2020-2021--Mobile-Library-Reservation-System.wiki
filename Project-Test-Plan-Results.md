@@ -1,4 +1,4 @@
-# Test Results
+# Test Plan Results
 ## Individual Test Results
 ### Tables of Individual Test Results
 
