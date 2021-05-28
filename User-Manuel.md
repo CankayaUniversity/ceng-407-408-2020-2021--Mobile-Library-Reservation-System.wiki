@@ -35,7 +35,7 @@ This page is the second stage of making reservations for library members. The li
 ## 7) Library Member Choose Table Page      
 This page is the third stage of making reservations for library members. On this page, the user selects one of the available green tables. Tables in red cannot be selected. The user moves to the next page by clicking the "MAKE RESERVATION" button.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_MakeReservation_ChooseTable.PNG)
 
 ## 8) Library Member QR Code Page
 Library Members can see the QR codes and reservation information of their reservations on this page. By clicking on the MAIN MENU option, users can return to the Menu Page specific to library members. Unique QR code is created  for each reservation.
@@ -45,22 +45,22 @@ Library Members can see the QR codes and reservation information of their reserv
 ## 9) Library Member List Reservations Page
 In this page, library members can see the list of reservations they have made before. Next to the reservations, there is a QR code for these reservations and a cross option to delete the reservation.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_qrKod.JPG)
 
 ## 10) Admin Menu Page
 It is a special menu page for the admin user. On this page, there are options for adding a new library, listing existing libraries in the system and editing user-specific profiles. The "EXIT" button on the page allows you to return to the sign in page.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/admin_menu.JPG)
 
 ## 11) Admin Add Library Page
 Using this page, the admin can add a new library to the system. To add a library, it is sufficient to press the "ADD" button after entering the library name, library address and library capacity information.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/ad_addlib.JPG)
 
 ## 12) Librarian Menu Page
 After logging into the system, Librarian can access its own menu. There are two options in this menu. These options are to list all library members' reservations and edit the user-specific profile. The "EXIT" button on the page allows you to return to the sign in page.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/librarian_menu.JPG)
 
 
 
