@@ -53,6 +53,8 @@ Using this page, the admin can add a new library to the system. To add a library
 ## 12) Librarian Menu Page
 After logging into the system, Librarian can access its own menu. There are two options in this menu. These options are to list all library members' reservations and edit the user-specific profile. The "EXIT" button on the page allows you to return to the sign in page.
 
+------------RESİM--------
+
 
 
 
