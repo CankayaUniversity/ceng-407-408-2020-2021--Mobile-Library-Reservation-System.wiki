@@ -9,28 +9,28 @@ Admin and librarian do not need to be registered to the system. Their registrati
 Library Members can register by entering email and password. In order to check the correctness of the password, the confirm password part must match the password part and must be at least 6 digits.
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/signUp.JPG)
 
 ## 3) Sign In Page
 Admin, Library Member and Librarian must enter their registered email and password to log into the system. According to the control made here, admin is directed to the Admin Main Page, library member is directed to Library Member Main Page and librarian is directed to the Librarian Main Page.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/login.JPG)
 
 
 ## 4) Library Member Menu Page 
 A Library Member is the person who uses the service provided by the libraries. It is a menu page for Library members. On this page, there are options for making reservations, listing existing reservations in the system and editing the user-specific profile. The "EXIT" button on the page allows you to return to the sign in page.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_menu.JPG)
 
 ## 5) Library Member List Libraries Page
 This page is the first page where library members start making reservations by choosing the library they want. There are library reservation rules to inform users about the punishment, QR code usage and maximum reservation numbers at the same time.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_listLib.JPG)
 
 ## 6) Library Member Select Date and Time Slot Page
 This page is the second stage of making reservations for library members. The library information selected on the first page to make a reservation is at the top of the page. For the continuation of the reservation, a suitable date must be entered and a suitable time slot option must be selected. By clicking the SEARCH TABLE button, the third stage of the reservation is passed.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lm_SeDateTime.JPG)
 
 ## 7) Library Member Choose Table Page      
 This page is the third stage of making reservations for library members. On this page, the user selects one of the available green tables. Tables in red cannot be selected. The user moves to the next page by clicking the "MAKE RESERVATION" button.
