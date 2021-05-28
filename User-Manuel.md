@@ -3,7 +3,7 @@
 After the user downloads the application from the Play Store, the user launches the application by clicking the application icon from the phone's home screen. This is the first page of the application. If the user wants to log in with their own account, they must click the Sign In button. If a user wants to create a new user registration, he must continue by clicking the Sign Up button.
 Admin and librarian do not need to be registered to the system. Their registration information is made directly to the code file. Library members need to create a new account if they don't have an existing account.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/first_page.JPG)
 
 ## 2) Sign Up Page
 Library Members can register by entering email and password. In order to check the correctness of the password, the confirm password part must match the password part and must be at least 6 digits.
