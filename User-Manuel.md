@@ -35,6 +35,7 @@ This page is the second stage of making reservations for library members. The li
 ## 7) Library Member Choose Table Page      
 This page is the third stage of making reservations for library members. On this page, the user selects one of the available green tables. Tables in red cannot be selected. The user moves to the next page by clicking the "MAKE RESERVATION" button.
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/choose_tableJPG.JPG)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/UI_LibraryMember_MakeReservation_ChooseTable.PNG)
 
 ## 8) Library Member QR Code Page
