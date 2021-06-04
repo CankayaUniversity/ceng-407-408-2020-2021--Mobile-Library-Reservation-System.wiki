@@ -14,7 +14,7 @@
 
 * DR. SERDAR ARSLAN
 
-Date: 0/06/2021
+Date: 04/06/2021
 
                                  TABLE OF CONTENTS
 
@@ -84,23 +84,24 @@ Date: 0/06/2021
 [5. TEST PLAN
  ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#4-software-design-document)
 
+* [5.1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#1-introduction)
 
-[5.1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#1-introduction)
+* [5.2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#2-FEATURES-TO-BE-TESTED)
 
-[5.2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#2-FEATURES-TO-BE-TESTED)
+* [5.3. FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-features-not-to-be-tested)
 
-[5.3. FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#3-features-not-to-be-tested)
+* [5.4. ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-item-passfail-criteria)
 
-[5.4. ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#4-item-passfail-criteria)
+* [5.5 REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#5-references)
 
-[5.5 REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#5-references)
+* [5.6. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#6-test-design-specifications)
 
-[5.6. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#6-test-design-specifications)
+* [5.7. DETAILED TEST CASE](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#7-detailed-test-cases)
 
-[5.7. DETAILED TEST CASE](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#7-detailed-test-cases)
+[ 6. TEST RESULTS
+]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion)
 
-
-[ 5.CONCLUSION
+[7. CONCLUSION
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion)
 
 [REFERENCES ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#references)
