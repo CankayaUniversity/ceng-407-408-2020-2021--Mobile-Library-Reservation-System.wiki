@@ -440,7 +440,7 @@ Users must be registered to use the system. If the user is not registered in the
 
 ### 3.2.2 Product Functions
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/LibraryMember.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images407-LR-SRS-SDD/LibraryMember.PNG)
 
                                 Figure 1: Flow for Library Member 
 
