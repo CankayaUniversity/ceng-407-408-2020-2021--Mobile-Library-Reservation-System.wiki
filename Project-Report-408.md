@@ -1087,14 +1087,7 @@ Since this application will be developed to be used on IOS and Android devices, 
                                  Figure 47 : Database Diagram
 
 
-# 5.CONCLUSION  
-        
-We created LR, SRS and SDD documents for the project we will do in Ceng 407 course. We conducted a literature search for our project in the LR document. We learned about similar projects and compared them with our project. We determined the roles of each user in the SRS document. In addition, we have explained the areas of use of the project in detail in this document. We designed special screens for users in the SDD document. We have explained the features on these user screens. We have designed various diagrams with functions that users can do on these screens. In addition, we have designed various diagrams in the code part of our project in this document. We are planning to implement our project in Ceng 408 course.
-
-
-
-
-                                     
+                                    
 
 
 # 1 Introduction 
@@ -1351,6 +1344,12 @@ It is the process of changing the status of the existing library in the admin sy
 ## Exit Criteria
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/last_2.JPG)
+
+
+# 7. CONCLUSION  
+        
+We created LR, SRS and SDD documents for the project we will do in Ceng 407 course. We conducted a literature search for our project in the LR document. We learned about similar projects and compared them with our project. We determined the roles of each user in the SRS document. In addition, we have explained the areas of use of the project in detail in this document. We designed special screens for users in the SDD document. We have explained the features on these user screens. We have designed various diagrams with functions that users can do on these screens. In addition, we have designed various diagrams in the code part of our project in this document. We are planning to implement our project in Ceng 408 course.
+
 
 
 # REFERENCES
