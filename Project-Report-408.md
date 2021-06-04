@@ -77,17 +77,14 @@ Date: 04/06/2021
 * [ 4.6.PROCESS DESIGN
 ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#46process-design)
 
-* [4.7.DATABASE DESIGN
- ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
+* [4.7.DATABASE DESIGN]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#47database-design)
 
-<!--Links-->
-[5. TEST PLAN
- ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#5-test-plan
+[5. TEST PLAN]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#5-test-plan
 )
 
 * [5.1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#51-introduction)
 
-* [5.2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Test-Plan#2-FEATURES-TO-BE-TESTED)
+* [5.2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#52-features-to-be-tested)
 
 * [5.3. FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#53-features-not-to-be-tested)
 
@@ -97,13 +94,11 @@ Date: 04/06/2021
 
 * [5.6. DETAILED TEST CASE](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#56-detailed-test-cases)
 
-[ 6. TEST RESULTS
-]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#6-test-plan-results)
+[ 6. TEST RESULTS]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#6-test-plan-results)
 
-[7. CONCLUSION
-]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#5conclusion)
+[7. CONCLUSION]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#7-conclusion)
 
-[REFERENCES ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report#references)
+[REFERENCES ]( https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/wiki/Project-Report-408#references)
 
 
 
