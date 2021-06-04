@@ -8,6 +8,9 @@
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/ptr_3.JPG)
 
+### Summary of Test Results
+### All of the test cases have been executed and evaluated.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/last_1.JPG)
 
 ## Exit Criteria
