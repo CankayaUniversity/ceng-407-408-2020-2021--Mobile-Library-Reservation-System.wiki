@@ -1140,172 +1140,172 @@ Under what conditions the testing of the product is considered successful is exp
 * All High and Medium Priority test cases passed
 
 
-## 5.6 TEST DESIGN SPECIFICATIONS
+## 5.5 TEST DESIGN SPECIFICATIONS
 
-### 5.6.1 Initial Page (IP)
+### 5.5.1 Initial Page (IP)
 
-#### 5.6.1.1 Subfeatures to be tested
+#### 5.5.1.1 Subfeatures to be tested
 
-##### 5.6.1.1.1 Sign Up (IP.SU_BTN)
+##### 5.5.1.1.1 Sign Up (IP.SU_BTN)
 The Sign Up button directs the user to the Sign Up page.
 
-##### 5.6.1.1.2 Sign In (IP.SI_BTN)
+##### 5.5.1.1.2 Sign In (IP.SI_BTN)
 The Sign In button directs the user to the Sign In page.
 
-#### 5.6.1.2 Test Cases 
+#### 5.5.1.2 Test Cases 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.1.2.PNG)
 
 
-### 5.6.2 Sign Up (SU)
+### 5.5.2 Sign Up (SU)
 
-#### 5.6.2.1 Subfeatures to be tested
+#### 5.5.2.1 Subfeatures to be tested
 
-##### 5.6.2.1.1 Library Member (SU.LM)
+##### 5.5.2.1.1 Library Member (SU.LM)
 Admin and  Librarian are registered in the system by the admin, but the library member must be registered in the system.
 
-#### 5.6.2.2 Test Cases
+#### 5.5.2.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.2.2.PNG)
 
 
-### 5.6.3  Sign In (SI)
+### 5.5.3  Sign In (SI)
 
-#### 5.6.3.1 Subfeatures to be tested
-##### 5.6.3.1.1 All Users (SI.AU)
+#### 5.5.3.1 Subfeatures to be tested
+##### 5.5.3.1.1 All Users (SI.AU)
 All users are required to login to the system. Users log in with email and password.
 
-#### 5.6.3.2 Test Cases
+#### 5.5.3.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.3.2.PNG)
 
 
 
-### 5.6.4 Make Reservation (MR)
+### 5.5.4 Make Reservation (MR)
 
-#### 5.6.4.1 Subfeatures to be tested
+#### 5.5.4.1 Subfeatures to be tested
 
-##### 5.6.4.1.1 Continue (MR.C_BTN)
+##### 5.5.4.1.1 Continue (MR.C_BTN)
 In the Make Reservation page, a library list appears to users. Users should choose a library from the list then click the Continue button to choose date and time slot.
 
-##### 5.6.4.1.2 Search Table (MR.ST_BTN)
+##### 5.5.4.1.2 Search Table (MR.ST_BTN)
 After the user chooses a library from the list and clicks the Continue button. Users should select date and time slots. Then the user clicks the Search Table button to scan empty tables.
 
-##### 5.6.4.1.3 Make Reservation(MR.MR_BTN)
+##### 5.5.4.1.3 Make Reservation(MR.MR_BTN)
 After the user chooses an empty table for reservation, clicks the Make Reservation Button. Then,  a QR is created for the reservation by the system.
 
-#### 5.6.4.2 Test Cases
+#### 5.5.4.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.4.2.PNG)
 
-### 5.6.5 List Reservation (LR)
+### 5.5.5 List Reservation (LR)
 
-#### 5.6.5.1 Subfeatures to be tested
+#### 5.5.5.1 Subfeatures to be tested
 
-##### 5.6.5.1.1 Library Member (LR.LM)
+##### 5.5.5.1.1 Library Member (LR.LM)
 After clicking the List Reservation button the user directs the List Reservation Page which includes all reservation information of the user made.
 
-##### 5.6.5.1.2 Librarian(LR.LB)
+##### 5.5.5.1.2 Librarian(LR.LB)
 After clicking the List Reservation button the librarian directs the List Reservation Page which includes all reservation information of the user made for the librarian’s library.
 
-##### 5.6.5.1.3 QR Code (LR.QR)
+##### 5.5.5.1.3 QR Code (LR.QR)
 User clicks the QR button near the reservation and accesses the QR Code page which includes the QR Code of the reservation. This QR code should include library, time and table information of the reservation.
 
-##### 5.6.5.1.4 Cancel Reservation (LR.CR)
+##### 5.5.5.1.4 Cancel Reservation (LR.CR)
 User clicks the “ X” button near the reservation and a warning appears on the page. It asks the user whether to cancel the reservation or not. If a user wants to cancel a reservation, the reservation will be canceled and the table and time slot will be empty in the database.
 
-#### 5.6.5.2 Test Cases
+#### 5.5.5.2 Test Cases
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.5.2.PNG)
 
-### 5.6.6 Admin Main Menu (AMM)
+### 5.5.6 Admin Main Menu (AMM)
 
 
-#### 5.6.6.1 Subfeatures to be tested
+#### 5.5.6.1 Subfeatures to be tested
 
-##### 5.6.6.1.1 List Libraries (AMM.LL_BTN)
+##### 5.5.6.1.1 List Libraries (AMM.LL_BTN)
 After clicking the list libraries button, the admin is directed to the library list page that includes all libraries .
 
-##### 5.6.6.1.2 Delete Library (AMM.DL_BTN)
+##### 5.5.6.1.2 Delete Library (AMM.DL_BTN)
 It is the process of deleting a library from the system of the administrator user. In order to delete the library, click on yes or no option after selecting the library name to be deleted.	
 
-##### 5.6.6.1.3 Add Library (AMM.AL_BTN)
+##### 5.5.6.1.3 Add Library (AMM.AL_BTN)
 It is the process of deleting a library from the system of the administrator user. In order to delete the library, click on yes or no option after selecting the library name to be deleted.
 
-##### 5.6.6.1.4 Save Changes (AMM.SC_BTN)
+##### 5.5.6.1.4 Save Changes (AMM.SC_BTN)
 It is the process of changing the status of the existing library in the admin system. A specific date and time slot must be entered to change the status of the current library in the system. Later, the user must select one of the open and closed options in the status bar. If all information is entered and clicked Save changes button, changes are saved to the system.
-#### 5.6.6.2 Test Cases
+#### 5.5.6.2 Test Cases
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.6.2-1.PNG)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/6.6.2-2.PNG)
 
-## 5.7 Detailed Test Cases
+## 5.6 Detailed Test Cases
 
 
-### 5.7.1  SU.LM.01
+### 5.6.1  SU.LM.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SU.LM.01.PNG)
 
-### 5.7.2 SU.LM.02  
+### 5.6.2 SU.LM.02  
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SU.LM.02.PNG)
 
-### 5.7.3 SI.AU.01
+### 5.6.3 SI.AU.01
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SI.AU.01.PNG)
 
-### 5.7.4 SI.AU.02
+### 5.6.4 SI.AU.02
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/SI.AU.02.PNG)
 
-### 5.7.5  MR.C_BTN.01
+### 5.6.5  MR.C_BTN.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.C_BTN.01.PNG)
 
-### 5.7.6 MR.C_BTN.02
+### 5.6.6 MR.C_BTN.02
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.C_BTN.02.PNG)
 
 
-### 5.7.7 MR.ST_BTN.01
+### 5.6.7 MR.ST_BTN.01
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.ST_BTN.01.PNG)
 
-### 5.7.8 MR.ST_BTN.02
+### 5.6.8 MR.ST_BTN.02
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.ST_BTN.02.PNG)
 
-### 5.7.9  AMM.DL_BTN.01
+### 5.6.9  AMM.DL_BTN.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.DL_BTN.01.PNG)
 
-### 5.7.10 AMM.DL_BTN.02
+### 5.6.10 AMM.DL_BTN.02
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.DL_BTN.02.PNG)
 
-### 5.7.11 AMM.AL_BTN.01
+### 5.6.11 AMM.AL_BTN.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.AL_BTN.01.PNG)
 
-### 5.7.12 AMM.AL_BTN.02
+### 5.6.12 AMM.AL_BTN.02
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.AL_BTN.02.PNG)
 
-### 5.7.13 AMM.SC_BTN.01
+### 5.6.13 AMM.SC_BTN.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.SC_BTN.01.PNG)
 
-### 5.7.14 AMM.SC_BTN.02
+### 5.6.14 AMM.SC_BTN.02
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/AMM.SC_BTN.02.PNG)
 
-### 5.7.15 LR.LM.01
+### 5.6.15 LR.LM.01
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.LM.01.PNG)
 
-### 5. 7.16 LR.LB.01
+### 5. 6.16 LR.LB.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.LB.01.PNG)
 
-### 5.7.17 LR.QR.01
+### 5.6.17 LR.QR.01
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.QR.01.PNG)
 
-### 5.7.18 LR.CR.01
+### 5.6.18 LR.CR.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.CR.01.PNG)
 
-### 5.7.19 LR.CR.02
+### 5.6.19 LR.CR.02
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/LR.CR.02.PNG)
 
-### 5.7.20 MR.MR_BTN.01
+### 5.6.20 MR.MR_BTN.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.MR_BTN.01.PNG)
 
-### 5.7.21 MR.MR_BTN.02
+### 5.6.21 MR.MR_BTN.02
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.MR_BTN.02.PNG)
 
 
