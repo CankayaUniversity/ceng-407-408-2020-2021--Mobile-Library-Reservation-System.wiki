@@ -46,7 +46,7 @@ Library Members can see the QR codes and reservation information of their reserv
 ## 9) Library Member List Reservations Page
 In this page, library members can see the list of reservations they have made before. Next to the reservations, there is a QR code for these reservations and a cross option to delete the reservation.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main//images408-UserManual/UI_LibraryMember_ReservationList%20.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main//images408-UserManual/lm_resList.JPG)
 
 
 ## 10) Admin Menu Page
