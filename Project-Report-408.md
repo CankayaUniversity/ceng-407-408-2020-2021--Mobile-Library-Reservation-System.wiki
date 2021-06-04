@@ -204,6 +204,24 @@ Figure 46: ER Diagram
 
 Figure 47: Database Diagram
 
+Figure 48: Version Control
+
+Figure 49: Terminology
+
+Figure 50: Test Case-Initial Page (IP)
+
+Figure 51: Test Case Sign Up (SU)
+
+Figure 52: Test Case-Sign In (SI)
+
+Figure 53: Test Case-Make Reservation (MR)
+
+Figure 54: Test Case-List Reservation (LR)
+
+Figure 55: Test Case-Admin Main Menu (AMM)
+
+Figure 56: Detailed Test Cases
+
 
 # 1. INTRODUCTION
 
