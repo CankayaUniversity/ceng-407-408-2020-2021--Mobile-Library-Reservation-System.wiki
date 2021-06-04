@@ -1311,6 +1311,26 @@ It is the process of changing the status of the existing library in the admin sy
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-TestCase/MR.MR_BTN.02.PNG)
 
 
+# 8. Test Plan Results
+## Individual Test Results
+### Tables of Individual Test Results
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/ptr_1.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/ptr_2.JPG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/ptr_3.JPG)
+
+### Summary of Test Results
+### All of the test cases have been executed and evaluated.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/last_1.JPG)
+
+## Exit Criteria
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408_projectTestResult/last_2.JPG)
+
+
 # REFERENCES
 
 [1] QR Code https://en.wikipedia.org/wiki/QR_code
