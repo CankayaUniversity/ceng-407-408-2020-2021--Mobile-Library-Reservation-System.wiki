@@ -1337,8 +1337,9 @@ It is the process of changing the status of the existing library in the admin sy
 
 # 7. CONCLUSION  
         
-We created LR, SRS and SDD documents for the project we will do in Ceng 407 course. We conducted a literature search for our project in the LR document. We learned about similar projects and compared them with our project. We determined the roles of each user in the SRS document. In addition, we have explained the areas of use of the project in detail in this document. We designed special screens for users in the SDD document. We have explained the features on these user screens. We have designed various diagrams with functions that users can do on these screens. In addition, we have designed various diagrams in the code part of our project in this document. We are planning to implement our project in Ceng 408 course.
+This document is library reservation review using qr code in easy way. We started our project by examining similar examples made in the past. With all these researches, we tried to identify the deficiencies of the projects and complete them in our own project. First of all, we decided on the platform of our project. This project is a mobile application project. We collected information about the use of QR codes and reservations. During the construction of the project, the requirements that we previously determined have changed. We added the libraries to our project using a database. We used Firebase platform as database. We uploaded every stage of the project to GitHub pages. The construction of our project took 5 months. We found the errors we detected in the first version and edited in the final version.
 
+As a result, this project has been a useful project that allows people to make online reservations wherever they want without waiting in line. Due to the resources we have, we have limited the number of library reservations and the number of libraries. However, in the future, after improving the conditions at hand, we can expand these areas and make it an online library reservation system that can be applied all over the world.
 
 
 # REFERENCES
