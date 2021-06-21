@@ -59,19 +59,17 @@ Using this page, the admin can add a new library to the system. To add a library
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/ad_addlib.JPG)
 
-## 12) Admin Changes Library Status
-
-## 13) Admin List Libraries
+## 12) Admin List Libraries
 Admin see all reservations of all users in this page. This page has a button. The button name is "MAIN MENU". When admin clicks this button, admin returns to admin main menu.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/ad_listlib.JPG)
 
-## 14) Librarian Menu Page
+## 13) Librarian Menu Page
 After logging into the system, Librarian can access its own menu. There are two options in this menu. These options are to list all library members' reservations and edit the user-specific profile. The "EXIT" button on the page allows you to return to the sign in page.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/librarian_menu.JPG)
 
-## 15) Librarian List Reservations
+## 14) Librarian List Reservations
 Librarians see all reservations of all users in this page. This page has a button. The button name is "MAIN MENU". When librarian clicks this button, librarian returns to libraian main menu.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021--Mobile-Library-Reservation-System/blob/main/images408-UserManual/lb_resList.JPG)
